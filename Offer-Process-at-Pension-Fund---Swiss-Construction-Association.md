@@ -25,6 +25,7 @@ The value proposition canvas is a tool for the definition of the solutions to be
 The customers of the new offering process are Swiss companies from the construction sector, independent of their size (from one-man start-up companies to large corporations). It does not matter if they are members or the SCA or not. The process mainly focuses on potential new customers, although it also applies to existing clients. Yet, the latter already have a login to the customer portal and therefore possibly already have a personal contact person known to them. The companies like to make use of the online channel and thus be time and location independent, and look for smart possibilities for the contacting.
 
 ### Customer profile
+This section deals with the right side of the value proposition canvas; the customer profile. Hereinafter, the three elements of the customer profile (customer jobs, pains, gains) are further elaborated.
 
 **Customer jobs**
 * _Manage pension solution of workforce_: Mostly the human resource department of a company has to take care of the pension solution of the personnel. This includes all the administration, both with the pension fund and the employees.
@@ -39,7 +40,25 @@ The customers of the new offering process are Swiss companies from the construct
 * _Specialist knowledge required_: The pension fund business is not an everyday business and requires specific professional skills.
 * _Administrative effort_: Insurance-related matters entail a great deal of administrative work, for example due to many forms.
 
-
 ### Value map
+This section deals with the left side of the value proposition canvas; the value map. This paragraph looks at the value map with its three aspects (products & services, gain creators, pain relievers).
+
+**Products & Services**
+* _Online contact form for quote requests on website_: In addition to the existing e-mail and telephone channels, contact is now offered via an online form on the website.
+* _Personalised offer for ideal pension solution_: The new, largely automated offering process allows for a personalised procedure that is customised to the client.
+
+**Gain Creators**
+* _Wide product spectrum_: The SCA pension fund offers abroad variety of different pension plans (multiple basic and supplementary plans). 
+* _Improved economic efficiency_: Attractive price-quality ratio, convenient and reduction of administrative work. Fewer queries due to standardised structure of the SCA pension fund
+* _Sector-specific solution_: The pensions plans of the SCA pension fund cover all conceivable peculiarities and needs, developments and challenges, opportunity and risk structures typical of the construction industry.
+* _Flexibility_: accessible anytime & anywhere_: The online form can be reached at any time and from anywhere, which provides great flexibility.
+* _Short response time_: The automated process steps result in only short response times for the customers.
+
+**Pain Relievers**
+* _Tailored, automated offer & advice_: Individualised offering and advisory based on profile of clients
+* _Customer-friendly, convenient offering process_: Comfortable, hassle-free customer experience and easy handling of requests
+* _Easy contact_: Top customer service through smooth process
+
+
 
 ## To-be Process
