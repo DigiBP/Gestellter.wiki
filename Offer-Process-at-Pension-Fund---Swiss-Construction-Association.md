@@ -23,6 +23,21 @@ The customers of the new offering process are Swiss companies from the construct
 
 ### Customer profile
 
+Customer jobs	Description
+Manage pension solution of workforce	Mostly the human resource department of a company has to take care of the pension solution of the personnel. This includes all the administration, both with the pension fund and the employees.
+Find best offer with minimal effort	In order to optimise costs, it is important to identify the most suitable offer for the company with as little effort as possible.
+Table 1: Customer jobs
+Gains	Description
+Long-term stability & security	A pension solution stands for long-term stability and security in a major issue: retirement provision.
+Employer branding	A good pension fund solution can strengthen the company's own brand and let present itself to potential applicants as a suitable and attractive employer.
+Table 2: Gains
+Pains	Description
+Time-consuming & cost-intensive	Dealing with social security matters is both time-consuming and costly.
+Specialist knowledge required	The pension fund business is not an everyday business and requires specific professional skills.
+Administrative effort	Insurance-related matters entail a great deal of administrative work, for example due to many forms.
+Table 3: Pain
+
+
 ### Value map
 
 ## To-be Process
