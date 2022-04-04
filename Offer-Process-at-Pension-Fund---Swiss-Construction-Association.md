@@ -6,3 +6,23 @@ Team "Gestellter" consists of the following members
 * Yesim Ruf
 * Noushim Tamari
 
+The project is about the following topic respectively process: "client acquisition at the Swiss Construction Association Pension Fund".
+
+## Introduction
+
+## Organisation Presentation
+The use case originates from the organisation “Swiss Construction Association Pension Fund” (SCA) where a team member is working. The purpose of the SCA Pension Fund is to provide occupational benefits according to the Federal Law on Occupational Retirement, Survivors' and Disability Pension Plans.
+The SCA Pension Fund was established in the year 1980 by the SCA in order to take account of the exceptional exertions and dangers to which construction workers are exposed and to close the corresponding regulatory and risk deficits of conventional pension funds. The SCA Pension Fund is an autonomous joint foundation independent of any association, which companies in the construction industry can join – SCA members as well as non-members. The SCA Pension Fund is tailored to the specific needs of companies and employees in the construction industry. With six pension plans and five supplementary plans, it covers a wide range of the of the concerns of their insured members. The SCA Pension Fund relies on the services of “consimo” which is the SBC-affiliated competence centre in the extended social insurance sector for the support of companies and employees from the construction industry, in order to achieve maximum efficiency and quality in all social aspects. The SCA Pension Fund has its office in Zurich, Switzerland. As of the year 2020, 276 companies were members of the pension fund. It has 3390 insured persons and 1891 pension recipients.
+The Swiss Construction Association (SCA), for its part, is committed to a strong Swiss construction industry and provides added value to its member companies by providing professional services, ensuring up-to-date education, promoting the reputation of the construction industry and influencing the political and economic framework conditions.
+
+## As-is Process
+
+## Value Proposition Canvas
+The value proposition canvas is a tool for the definition of the solutions to be offered to customers. It consists of two parts: on the right side, the customer profile – customer segment – with the customer jobs, pains and gains; and on the left side the value map – value proposition – with the products and services, gain creators and pain relievers.
+The customers of the new offering process are Swiss companies from the construction sector, independent of their size (from one-man start-up companies to large corporations). It does not matter if they are members or the SCA or not. The process mainly focuses on potential new customers, although it also applies to existing clients. Yet, the latter already have a login to the customer portal and therefore possibly already have a personal contact person known to them. The companies like to make use of the online channel and thus be time and location independent, and look for smart possibilities for the contacting.
+
+### Customer profile
+
+### Value map
+
+## To-be Process
