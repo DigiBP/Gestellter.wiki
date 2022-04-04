@@ -22,7 +22,7 @@ The value proposition canvas is a tool for the definition of the solutions to be
 
 Value_Proposition_Canvas.jpg
 
-
+![Test](Value_Proposition_Canvas.jpg)
 
 The customers of the new offering process are Swiss companies from the construction sector, independent of their size (from one-man start-up companies to large corporations). It does not matter if they are members or the SCA or not. The process mainly focuses on potential new customers, although it also applies to existing clients. Yet, the latter already have a login to the customer portal and therefore possibly already have a personal contact person known to them. The companies like to make use of the online channel and thus be time and location independent, and look for smart possibilities for the contacting.
 
