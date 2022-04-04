@@ -1,6 +1,6 @@
 # Welcome to the Gestellter wiki!
 
-Team "Gestellter" consists of the following members
+This wiki page is created by four students from the MSc in Business Information Systems program in the context of the module Digitalisation of Business Processes. Team "Gestellter" consists of the following members:
 * Jason Amstutz
 * Manuela Kaufmann
 * Yesim Ruf
@@ -9,6 +9,8 @@ Team "Gestellter" consists of the following members
 The project is about the following topic respectively process: "client acquisition at the Swiss Construction Association Pension Fund".
 
 ## Introduction
+General introduction + background information of use case (incl. involved actors)
+
 
 ## Organisation Presentation
 The use case originates from the organisation “Swiss Construction Association Pension Fund” (SCA) where a team member is working. The purpose of the SCA Pension Fund is to provide occupational benefits according to the Federal Law on Occupational Retirement, Survivors' and Disability Pension Plans.
@@ -16,6 +18,10 @@ The SCA Pension Fund was established in the year 1980 by the SCA in order to tak
 The Swiss Construction Association (SCA), for its part, is committed to a strong Swiss construction industry and provides added value to its member companies by providing professional services, ensuring up-to-date education, promoting the reputation of the construction industry and influencing the political and economic framework conditions.
 
 ## As-is Process
+Describe current state of the process
+Section for identified problem 
+
+
 
 ## Value Proposition Canvas
 The value proposition canvas is a tool for the definition of the solutions to be offered to customers. It consists of two parts: on the right side, the customer profile – customer segment – with the customer jobs, pains and gains; and on the left side the value map – value proposition – with the products and services, gain creators and pain relievers.
@@ -62,3 +68,16 @@ This section deals with the left side of the value proposition canvas; the value
 
 
 ## To-be Process
+Describe future state of the digital business process
+Also point out economic aspects (new customer acquisition, etc.)
+
+### Accompanying mesures
+However, a digitised offering process alone is not the sole saviour. Roughly described, the following actions could be taken to support the new process:
+* Increased marketing activities, for example placement of advertisements or use the reputation of the partner SCA to reach a larger audience (e.g. in training and education)
+* Increase visibility, for example through the cooperation with sales mediators or by connecting to comparison platforms/marketplaces
+
+This should result in an increase of process efficiency and in higher sales of their pension fund products. Of course, this also requires investments on the part of the company in the medium or long term (e.g. employment of additional staff for the administration and consultancy).
+
+
+
+## Conclusion
