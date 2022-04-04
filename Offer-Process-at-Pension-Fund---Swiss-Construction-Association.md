@@ -6,7 +6,7 @@ This wiki page is created by four students from the MSc in Business Information 
 * Yesim Ruf
 * Noushim Tamari
 
-The project is about the following topic respectively process: "client acquisition at the Swiss Construction Association Pension Fund".
+The project is about the following topic respectively process: "Client Acquisition at the Swiss Construction Association Pension Fund".
 
 ## Introduction
 General introduction + background information of use case (incl. involved actors)
