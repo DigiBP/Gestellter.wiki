@@ -19,23 +19,25 @@ The Swiss Construction Association (SCA), for its part, is committed to a strong
 
 ## Value Proposition Canvas
 The value proposition canvas is a tool for the definition of the solutions to be offered to customers. It consists of two parts: on the right side, the customer profile – customer segment – with the customer jobs, pains and gains; and on the left side the value map – value proposition – with the products and services, gain creators and pain relievers.
+
+
+
 The customers of the new offering process are Swiss companies from the construction sector, independent of their size (from one-man start-up companies to large corporations). It does not matter if they are members or the SCA or not. The process mainly focuses on potential new customers, although it also applies to existing clients. Yet, the latter already have a login to the customer portal and therefore possibly already have a personal contact person known to them. The companies like to make use of the online channel and thus be time and location independent, and look for smart possibilities for the contacting.
 
 ### Customer profile
 
-Customer jobs	Description
-Manage pension solution of workforce	Mostly the human resource department of a company has to take care of the pension solution of the personnel. This includes all the administration, both with the pension fund and the employees.
-Find best offer with minimal effort	In order to optimise costs, it is important to identify the most suitable offer for the company with as little effort as possible.
-Table 1: Customer jobs
-Gains	Description
-Long-term stability & security	A pension solution stands for long-term stability and security in a major issue: retirement provision.
-Employer branding	A good pension fund solution can strengthen the company's own brand and let present itself to potential applicants as a suitable and attractive employer.
-Table 2: Gains
-Pains	Description
-Time-consuming & cost-intensive	Dealing with social security matters is both time-consuming and costly.
-Specialist knowledge required	The pension fund business is not an everyday business and requires specific professional skills.
-Administrative effort	Insurance-related matters entail a great deal of administrative work, for example due to many forms.
-Table 3: Pain
+**Customer jobs**
+* _Manage pension solution of workforce_: Mostly the human resource department of a company has to take care of the pension solution of the personnel. This includes all the administration, both with the pension fund and the employees.
+* _Find best offer with minimal effort_: In order to optimise costs, it is important to identify the most suitable offer for the company with as little effort as possible.
+
+**Gains**
+* _Long-term stability & security_: A pension solution stands for long-term stability and security in a major issue: retirement provision.
+* _Employer branding_: A good pension fund solution can strengthen the company's own brand and let present itself to potential applicants as a suitable and attractive employer.
+
+**Pains**
+* _Time-consuming & cost-intensive_: Dealing with social security matters is both time-consuming and costly.
+* _Specialist knowledge required_: The pension fund business is not an everyday business and requires specific professional skills.
+* _Administrative effort_: Insurance-related matters entail a great deal of administrative work, for example due to many forms.
 
 
 ### Value map
