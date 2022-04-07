@@ -8,7 +8,7 @@ This wiki page is created by four students from the MSc in Business Information 
 
 The project is about the following topic respectively process: "Client Acquisition at the Swiss Construction Association Pension Fund".
 
-## Introduction
+## Introduction / Description of use case
 General introduction + background information of use case (incl. involved actors)
 
 
@@ -23,6 +23,10 @@ Section for identified problem
 
 ![As-is Process Model](https://github.com/DigiBP/Gestellter/blob/966f6d2bf39ef43d5ac77f0d85c51b86b1f2d570/As-is%20process.PNG)
 
+### Potential for digitalisation
+Based on the practical experience and the modelled as-is process, some digitalisation potential has been identified. These can be roughly described as follows:
+
+* _A_: M
 
 ## Value Proposition Canvas
 The value proposition canvas is a tool for the definition of the solutions to be offered to customers. It consists of two parts: on the right side, the customer profile – customer segment – with the customer jobs, pains and gains; and on the left side the value map – value proposition – with the products and services, gain creators and pain relievers.
