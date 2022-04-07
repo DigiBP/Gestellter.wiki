@@ -21,6 +21,7 @@ The Swiss Construction Association (SCA), for its part, is committed to a strong
 Describe current state of the process
 Section for identified problem 
 
+![As-is Process Model](https://github.com/DigiBP/Gestellter/blob/966f6d2bf39ef43d5ac77f0d85c51b86b1f2d570/As-is%20process.PNG)
 
 
 ## Value Proposition Canvas
