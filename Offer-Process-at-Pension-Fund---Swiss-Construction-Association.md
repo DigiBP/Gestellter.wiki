@@ -39,7 +39,7 @@ This section deals with the right side of the value proposition canvas; the cust
 
 **Gains**
 * _Long-term stability & security_: A pension solution stands for long-term stability and security in a major issue: retirement provision.
-* _Employer branding_: A good pension fund solution can strengthen the company's own brand and let present itself to potential applicants as a suitable and attractive employer.
+* _Employer branding_: A good pension fund solution can strengthen the company's own brand and let present itself to potential applicants as a suitable and attractive employer. In the highly competitive recruitment of qualified professionals, extraordinary social benefits can prove to be a decisive competitive advantage.
 
 **Pains**
 * _Time-consuming & cost-intensive_: Dealing with social security matters is both time-consuming and costly.
