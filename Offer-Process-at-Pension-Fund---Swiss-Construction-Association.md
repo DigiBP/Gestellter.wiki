@@ -26,7 +26,9 @@ Section for identified problem
 ### Potential for digitalisation
 Based on the practical experience and the modelled as-is process, some digitalisation potential has been identified. These can be roughly described as follows:
 
-* _A_: M
+* _Decision table_: acceptance guidelines
+* _Chatbot_: offer request, pension plan determination
+
 
 ## Value Proposition Canvas
 The value proposition canvas is a tool for the definition of the solutions to be offered to customers. It consists of two parts: on the right side, the customer profile – customer segment – with the customer jobs, pains and gains; and on the left side the value map – value proposition – with the products and services, gain creators and pain relievers.
