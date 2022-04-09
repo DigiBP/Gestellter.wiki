@@ -11,8 +11,8 @@ The project is about the following topic respectively process: "**Digitalisation
 ## Introduction / Description of use case
 General introduction + background information of use case (incl. involved actors)
 
-Offer Process at Pension Fund Swiss Construction Association
-At the current stage, customers can contact the pension fund by post, telephone or e-mail using the contact details published on the homepage. In addition to information about the organisations and their services, there is a general contact form for any questions, messages or comments. In addition, tab containing the presentation of the various pension plans includes another form with which a non-binding offer can be requested.
+Currently, the Swiss Construction Association Pension Fund has a rather reactive approach when it comes to the client acquisition process. This refers particularly to the offering process for potential new clients. At the current stage, customers can contact the pension fund by post, telephone or e-mail using the contact details published on the homepage. In addition to information about the organisations and their services, there is a general contact form for any questions, messages or comments. In addition, tab containing the presentation of the various pension plans includes another form with which a non-binding offer can be requested.
+
 In order to meet today's customer expectations and to adopt a more proactive approach, the client acquisition process should be modified. This should lead to a more direct address of the customers and ultimately lead to the generation of additional new customer acquisitions.
 
 ## Organisation Presentation
