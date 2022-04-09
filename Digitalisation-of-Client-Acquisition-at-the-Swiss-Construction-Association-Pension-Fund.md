@@ -26,7 +26,7 @@ Section for identified problem
 ![As-is Process Model](https://github.com/DigiBP/Gestellter/blob/966f6d2bf39ef43d5ac77f0d85c51b86b1f2d570/As-is%20process.PNG)
 
 ### Potential for digitalisation
-Based on the practical experience and the modelled as-is process, some digitalisation potential has been identified. These can be roughly described as follows:
+Based on the practical experience and the modelled as-is process, some digitalisation potential has been identified. These digitalisation opportunities can be roughly described as follows:
 
 * _Decision table_: acceptance guidelines
 * _Chatbot_: offer request, pension plan determination
