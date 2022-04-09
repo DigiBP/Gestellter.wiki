@@ -34,8 +34,9 @@ Involved actors: clerk at SCA + customer
 ### Potential for digitalisation
 Based on the practical experience and the modelled as-is process, some digitalisation potential has been identified. These digitalisation opportunities can be roughly described as follows:
 
-* _Decision table_: acceptance guidelines
 * _Chatbot_: offer request, pension plan determination
+* _Decision tables_: pension plan determination, acceptance guidelines
+* _Google sheet_: pension plan determination, acceptance guidelines
 
 Reactive --> proactive, interactive
 
