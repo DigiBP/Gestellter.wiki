@@ -34,8 +34,8 @@ Involved actors: clerk at SCA + customer
 ### Potential for digitalisation
 Based on the practical experience and the modelled as-is process, some digitalisation potential has been identified. These digitalisation opportunities can be roughly described as follows:
 
-* _Chatbot_: An assistant in the form of a chatbot is to be set up at the beginning of the process in order to address the homepage visitor directly and help him/her find information. This should lead to an interactive dialogue (effective, proactive customer communication). It also includes questions regarding the determination of the appropriate pension plan for the client - a central element in the offering process.
-* _Decision tables_: The pension fund has defined certain acceptance guidelines under which criteria and conditions the company is willing to submit an offer to a potential new policyholder.
+* _Chatbot_: An assistant in the form of a chatbot is to be set up (at the beginning of the process as a trigger for all the subsequent steps) in order to address the homepage visitor directly and help him/her find information. This should lead to an interactive dialogue (effective, proactive customer communication). It also includes questions regarding the determination of the appropriate pension plan for the client - a central element in the offering process.
+* _Decision tables_: The pension fund has defined certain acceptance guidelines under which criteria and conditions the company is willing to submit an offer to a potential new policyholder. This logic is going to be depicted in a corresponding decision table for an automatic processing.
 * _Google sheet_: The relevant data from the interaction with the client via the chatbot (customer contact details, pension plan, policy inception, etc.) is to be sotred in a Google sheet which is linked to the company's own database for the further process around the preparation of the offer.
 
 
