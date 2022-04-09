@@ -12,7 +12,7 @@ The project is about the following topic respectively process: "**Digitalisation
 
 Currently, the [Swiss Construction Association Pension Fund](https://www.pensionskasse-sbv.ch/) has a rather reactive approach when it comes to the client acquisition process. This refers particularly to the offering process for potential new clients. At the current stage, customers can contact the pension fund by post, telephone or e-mail using the contact details published on the homepage. In addition to information about the organisations and their services, there is a general contact form for any questions, messages or comments. In addition, a tab containing the presentation of the various pension plans includes another form with which a non-binding offer can be requested.
 
-In order to meet today's customer expectations and to adopt a more proactive approach, the client acquisition process should be modified. This should lead to a more direct address of the customers and ultimately lead to the generation of additional new customer acquisitions.
+In order to meet today's customer expectations and to adopt a more proactive approach, the client acquisition process should be modified. This should lead to a more direct address of the customers and ultimately lead to the generation of additional new customer acquisitions. The process is mainly aimed at potential new customers - for existing customers there is a specific customer portal with largely defined contact persons.
 
 The current process leads to employees having to perform certain repetitive work activities on the part of the pension fund, which could basically be digitalised and automated at the same time. This saves time, costs and results in a better customer service experience.
 
@@ -34,11 +34,10 @@ Involved actors: clerk at SCA + customer
 ### Potential for digitalisation
 Based on the practical experience and the modelled as-is process, some digitalisation potential has been identified. These digitalisation opportunities can be roughly described as follows:
 
-* _Chatbot_: offer request, pension plan determination
-* _Decision tables_: pension plan determination, acceptance guidelines
-* _Google sheet_: pension plan determination, acceptance guidelines
+* _Chatbot_: An assistant in the form of a chatbot is to be set up at the beginning of the process in order to address the homepage visitor directly and help him/her find information. This should lead to an interactive dialogue (effective, proactive customer communication). It also includes questions regarding the determination of the appropriate pension plan for the client - a central element in the offering process.
+* _Decision tables_: The pension fund has defined certain acceptance guidelines under which criteria and conditions the company is willing to submit an offer to a potential new policyholder.
+* _Google sheet_: The relevant data from the interaction with the client via the chatbot (customer contact details, pension plan, policy inception, etc.) is to be sotred in a Google sheet which is linked to the company's own database for the further process around the preparation of the offer.
 
-Reactive --> proactive, interactive
 
 ## Value Proposition Canvas
 The value proposition canvas is a tool for the definition of the solutions to be offered to customers. It consists of two parts: on the right side, the customer profile – customer segment – with the customer jobs, pains and gains; and on the left side the value map – value proposition – with the products and services, gain creators and pain relievers.
