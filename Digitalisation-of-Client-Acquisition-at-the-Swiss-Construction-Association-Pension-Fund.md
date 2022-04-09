@@ -9,11 +9,14 @@ This wiki page is created by four students from the MSc in Business Information 
 The project is about the following topic respectively process: "**Digitalisation of Client Acquisition at the Swiss Construction Association Pension Fund**".
 
 ## Introduction / Description of use case
-General introduction + background information of use case (incl. involved actors)
 
-Currently, the Swiss Construction Association Pension Fund has a rather reactive approach when it comes to the client acquisition process. This refers particularly to the offering process for potential new clients. At the current stage, customers can contact the pension fund by post, telephone or e-mail using the contact details published on the homepage. In addition to information about the organisations and their services, there is a general contact form for any questions, messages or comments. In addition, tab containing the presentation of the various pension plans includes another form with which a non-binding offer can be requested.
+Currently, the [Swiss Construction Association Pension Fund](https://www.pensionskasse-sbv.ch/) has a rather reactive approach when it comes to the client acquisition process. This refers particularly to the offering process for potential new clients. At the current stage, customers can contact the pension fund by post, telephone or e-mail using the contact details published on the homepage. In addition to information about the organisations and their services, there is a general contact form for any questions, messages or comments. In addition, a tab containing the presentation of the various pension plans includes another form with which a non-binding offer can be requested.
 
 In order to meet today's customer expectations and to adopt a more proactive approach, the client acquisition process should be modified. This should lead to a more direct address of the customers and ultimately lead to the generation of additional new customer acquisitions.
+
+The current process leads to employees having to perform certain repetitive work activities on the part of the pension fund, which could basically be digitalised and automated at the same time. This saves time, costs and results in a better customer service experience.
+
+Finally, the purpose of this case is to demonstrate digitalisation possibilities in the current client acquisition process at the pension fund and suggest how such a solution could look like by shedding light on selected process steps.
 
 ## Organisation Presentation
 The use case originates from the organisation “Swiss Construction Association Pension Fund” (SCA) where a team member is working. The purpose of the SCA Pension Fund is to provide occupational benefits according to the Federal Law on Occupational Retirement, Survivors' and Disability Pension Plans.
@@ -23,6 +26,8 @@ The Swiss Construction Association (SCA), for its part, is committed to a strong
 ## As-is Process
 Describe current state of the process
 Section for identified problem 
+
+Involved actors: clerk at SCA + customer
 
 ![As-is Process Model](https://github.com/DigiBP/Gestellter/blob/966f6d2bf39ef43d5ac77f0d85c51b86b1f2d570/As-is%20process.PNG)
 
