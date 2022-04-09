@@ -73,7 +73,7 @@ This section deals with the left side of the value proposition canvas; the value
 * _Wide product spectrum_: The SCA pension fund offers abroad variety of different pension plans (multiple basic and supplementary plans). 
 * _Improved economic efficiency_: Attractive price-quality ratio, convenient and reduction of administrative work. Fewer queries due to standardised structure of the SCA pension fund
 * _Sector-specific solution_: The pensions plans of the SCA pension fund cover all conceivable peculiarities and needs, developments and challenges, opportunity and risk structures typical of the construction industry.
-* _Flexibility_: accessible anytime & anywhere_: The online form can be reached at any time and from anywhere, which provides great flexibility.
+* _Flexibility: accessible anytime & anywhere_: The online form can be reached at any time and from anywhere, which provides great flexibility.
 * _Short response time_: The automated process steps result in only short response times for the customers.
 
 **Pain Relievers**
