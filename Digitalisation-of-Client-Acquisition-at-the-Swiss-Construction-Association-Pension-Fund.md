@@ -13,7 +13,7 @@ General introduction + background information of use case (incl. involved actors
 
 Offer Process at Pension Fund Swiss Construction Association
 At the current stage, customers can contact the pension fund by post, telephone or e-mail using the contact details published on the homepage. In addition to information about the organisations and their services, there is a general contact form for any questions, messages or comments. In addition, tab containing the presentation of the various pension plans includes another form with which a non-binding offer can be requested.
-
+In order to meet today's customer expectations and to adopt a more proactive approach, the client acquisition process should be modified. This should lead to a more direct address of the customers and ultimately lead to the generation of additional new customer acquisitions.
 
 ## Organisation Presentation
 The use case originates from the organisation “Swiss Construction Association Pension Fund” (SCA) where a team member is working. The purpose of the SCA Pension Fund is to provide occupational benefits according to the Federal Law on Occupational Retirement, Survivors' and Disability Pension Plans.
