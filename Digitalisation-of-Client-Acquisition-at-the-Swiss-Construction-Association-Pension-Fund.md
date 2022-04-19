@@ -85,6 +85,8 @@ This section deals with the left side of the value proposition canvas; the value
 * _Easy contact_: Top customer service through smooth process
 
 
+## Assumptions
+
 
 ## To-be Process
 Describe future state of the digital business process
