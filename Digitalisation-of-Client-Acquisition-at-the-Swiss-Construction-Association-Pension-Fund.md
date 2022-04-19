@@ -85,8 +85,9 @@ This section deals with the left side of the value proposition canvas; the value
 * _Easy contact_: Top customer service through smooth process
 
 
-## Assumptions
-
+## Assumptions / Starting point
+* We start from the fact that the company data (information about workforce) is fully provided by the customer by filling out the therefore designed form.
+* In practice, a large range of possible constellations are conceivable. For this protect, this cirumstance is simplified by focusing on two showcases: one use case which depicts the "happy path" and the other which reflects the "unhappy path". The data used for this purpose is purely exemplary in nature and is fictitious.
 
 ## To-be Process
 Describe future state of the digital business process
