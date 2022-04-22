@@ -99,13 +99,15 @@ Potential new client (exclusion of existing ones)?
 Describe future state of the digital business process
 Also point out economic aspects (new customer acquisition, etc.)
 
-### Accompanying mesures
+### Accompanying Mesures
 However, a digitised offering process alone is not the sole saviour. Roughly described, the following actions could be taken to support the new process:
 * Increased marketing activities, for example placement of advertisements or use the reputation of the partner SCA to reach a larger audience (e.g. in training and education)
 * Increase visibility, for example through the cooperation with sales mediators or by connecting to comparison platforms/marketplaces
 
 This should result in an increase of process efficiency and in higher sales of their pension fund products. Of course, this also requires investments on the part of the company in the medium or long term (e.g. employment of additional staff for the administration and consultancy).
 
+
+## Digital Data and Process Analytics
 
 
 ## Conclusion
