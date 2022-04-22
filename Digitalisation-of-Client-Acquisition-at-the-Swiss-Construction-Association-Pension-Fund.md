@@ -8,7 +8,7 @@ This wiki page is created by four students from the MSc in Business Information 
 
 The project is about the following topic respectively process: "**Digitalisation of Client Acquisition at the Swiss Construction Association Pension Fund**".
 
-## Introduction / Description of use case
+## Introduction / Scenario Description
 
 Currently, the [Swiss Construction Association Pension Fund](https://www.pensionskasse-sbv.ch/) has a rather reactive approach when it comes to the client acquisition process. This refers particularly to the offering process for potential new clients. At the current stage, customers can contact the pension fund by post, telephone or e-mail using the contact details published on the homepage. In addition to information about the organisations and their services, there is a general contact form for any questions, messages or comments. In addition, a tab containing the presentation of the various pension plans includes another form with which a non-binding offer can be requested.
 
@@ -19,7 +19,7 @@ The current process leads to employees having to perform certain repetitive work
 Finally, the purpose of this case is to demonstrate digitalisation possibilities in the current client acquisition process at the pension fund and suggest how such a solution could look like by shedding light on selected process steps.
 
 ## Organisation Presentation
-The use case originates from the organisation “Swiss Construction Association Pension Fund” (SCA) where a team member is working. The purpose of the SCA Pension Fund is to provide occupational benefits according to the Federal Law on Occupational Retirement, Survivors' and Disability Pension Plans.
+The use case described above originates from the organisation “Swiss Construction Association Pension Fund” (SCA) where a team member is working. The purpose of the SCA Pension Fund is to provide occupational benefits according to the Federal Law on Occupational Retirement, Survivors' and Disability Pension Plans.
 
 The SCA Pension Fund was established in the year 1980 by the SCA in order to take account of the exceptional exertions and dangers to which construction workers are exposed and to close the corresponding regulatory and risk deficits of conventional pension funds. The SCA Pension Fund is an autonomous joint foundation independent of any association, which companies in the construction industry can join – SCA members as well as non-members. The SCA Pension Fund is tailored to the specific needs of companies and employees in the construction industry. With six pension plans and five supplementary plans, it covers a wide range of the of the concerns of their insured members. The SCA Pension Fund relies on the services of “consimo” which is the SBC-affiliated competence centre in the extended social insurance sector for the support of companies and employees from the construction industry, in order to achieve maximum efficiency and quality in all social aspects. The SCA Pension Fund has its office in Zurich, Switzerland. As of the year 2020, 276 companies were members of the pension fund. It has 3390 insured persons and 1891 pension recipients.
 
