@@ -106,6 +106,8 @@ However, a digitised offering process alone is not the sole saviour. Roughly des
 
 This should result in an increase of process efficiency and in higher sales of their pension fund products. Of course, this also requires investments on the part of the company in the medium or long term (e.g. employment of additional staff for the administration and consultancy).
 
+## Service Integration
+
 
 ## Digital Data and Process Analytics
 
