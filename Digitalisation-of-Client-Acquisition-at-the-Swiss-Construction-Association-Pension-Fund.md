@@ -26,7 +26,7 @@ The SCA Pension Fund was established in the year 1980 by the SCA in order to tak
 The Swiss Construction Association (SCA), for its part, is committed to a strong Swiss construction industry and provides added value to its member companies by providing professional services, ensuring up-to-date education, promoting the reputation of the construction industry and influencing the political and economic framework conditions.
 
 ## As-is Process
-There are two actors involved in the outlined process: on the one hand the customer who is interested in an offer, and on the other hand employees of the SCA Pension Fund. As the SCA Pension Fund is a small enterprise with only a few employees where, for the most part, the principle "everyone does everything" applies, the departements respectively roles are not further specified. The current process can be described as follows:
+There are two actors involved in the outlined process: on the one hand the customer who is interested in an offer, and on the other hand employees of the SCA Pension Fund. As the SCA Pension Fund is a small enterprise with only a few employees where, for the most part, the principle "everyone does everything" applies, the departements respectively roles are not further specified (i.e. no separate lanes). The current process can be described as follows:
 
 ![As-is Process Model](https://github.com/DigiBP/Gestellter/blob/966f6d2bf39ef43d5ac77f0d85c51b86b1f2d570/As-is%20process.PNG)
 
@@ -40,8 +40,8 @@ One could argue that the whole process starts with the provision of the informat
 Based on the practical experience and the modelled as-is process, some digitalisation potential has been identified. These digitalisation opportunities can be roughly described as follows:
 
 * _Chatbot_: An assistant in the form of a chatbot is to be set up (at the beginning of the process as a trigger for all the subsequent steps) in order to address the homepage visitor directly and help him/her find information. This should lead to an interactive dialogue (effective, proactive customer communication). It also includes questions regarding the determination of the appropriate pension plan for the client - a central element in the offering process. The chatbot is based on a branched question catalogue with predefined answer options for automated decision-making and the finding of a suitable pension plan.
-* _Decision tables_: The pension fund has defined certain acceptance guidelines under which criteria and conditions the company is willing to submit an offer to a potential new policyholder. This logic is going to be depicted in a corresponding decision table for an automatic processing and decision-making if these criteria are fulfilled.
-* _Google sheet_: The relevant data from the interaction with the client via the chatbot (customer contact details, pension plan, policy inception, etc.) is to be sotred in a Google sheet which is linked to the company's own database for the further process around the preparation of the offer.
+* _Google sheet_: The relevant data from the interaction with the client via the chatbot (customer contact details, pension plan, policy inception, etc.) is to be stored in a Google sheet which is linked to the company's own database for the further process around the preparation of the offer. This also applies to the employee data, which is entered in a form.
+* _Decision tables_: The pension fund has defined certain acceptance guidelines under which criteria and conditions the company is willing to submit an offer to a potential new policyholder. This logic is going to be depicted in a corresponding decision table for an automatic processing and decision-making if these criteria are fulfilled. The processing of the data entered in the form is calculated in the background and converted into the required format.
 
 
 ## Value Proposition Canvas
