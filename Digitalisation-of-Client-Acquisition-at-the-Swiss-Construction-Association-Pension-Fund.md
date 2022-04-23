@@ -16,7 +16,7 @@ In order to meet today's customer expectations and to adopt a more proactive app
 
 The current process leads to employees having to perform certain repetitive work activities on the part of the pension fund, which could basically be digitalised and automated at the same time. The relief from administrative duties saves time, costs and results in a better customer service experience.
 
-Finally, the purpose of this case is to demonstrate digitalisation possibilities in the current client acquisition process at the pension fund, make use of some innovative tools and suggest how such a solution could look like by shedding light on selected process steps.
+Finally, the purpose of this case is to demonstrate digitalisation possibilities in the current client acquisition process at the pension fund, make use of some modern, innovative tools and suggest how such a solution could look like by shedding light on selected process steps.
 
 ## Organisation Presentation
 The use case described above originates from the organisation “Swiss Construction Association Pension Fund” (SCA) where a team member is working. The purpose of the SCA Pension Fund is to provide occupational benefits according to the Federal Law on Occupational Retirement, Survivors' and Disability Pension Plans.
