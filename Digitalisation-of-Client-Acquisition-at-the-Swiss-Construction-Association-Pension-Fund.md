@@ -100,7 +100,17 @@ Describe future state of the digital business process
 
 Also point out economic aspects (new customer acquisition, etc.)
 
-### Accompanying Mesures
+
+### Chatbot
+
+
+### Forms
+
+
+### Decision Table
+
+
+### Accompanying Measures
 However, a digitised offering process alone is not the sole saviour. Roughly described, the following actions could be taken to support the new process:
 * Increased marketing activities, for example placement of advertisements or use the reputation of the partner SCA to reach a larger audience (e.g. in training and education)
 * Increase visibility, for example through the cooperation with sales mediators or by connecting to comparison platforms/marketplaces
