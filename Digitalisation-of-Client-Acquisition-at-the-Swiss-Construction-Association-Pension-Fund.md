@@ -26,7 +26,7 @@ The SCA Pension Fund was established in the year 1980 by the SCA in order to tak
 The Swiss Construction Association (SCA), for its part, is committed to a strong Swiss construction industry and provides added value to its member companies by providing professional services, ensuring up-to-date education, promoting the reputation of the construction industry and influencing the political and economic framework conditions.
 
 ## As-is Process
-There are two actors involved in the outlined process: on the one hand the customer who is interested in an offer, and on the other hand employees of the SCA Pension Fund. The current process can be described as follows:
+There are two actors involved in the outlined process: on the one hand the customer who is interested in an offer, and on the other hand employees of the SCA Pension Fund. As the SCA Pension Fund is a small enterprise with only a few employees where, for the most part, the principle "everyone does everything" applies, the departements respectively roles are not further specified. The current process can be described as follows:
 
 ![As-is Process Model](https://github.com/DigiBP/Gestellter/blob/966f6d2bf39ef43d5ac77f0d85c51b86b1f2d570/As-is%20process.PNG)
 
@@ -97,6 +97,7 @@ Potential new client (exclusion of existing ones)?
 
 ## To-be Process
 Describe future state of the digital business process
+
 Also point out economic aspects (new customer acquisition, etc.)
 
 ### Accompanying Mesures
