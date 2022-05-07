@@ -120,7 +120,8 @@ This should result in an increase of process efficiency and in higher sales of t
 ## Service Integration
 
 
-## Digital Data and Process Analytics
+## Further Comments
+As the present use case does not encompass discovery activities that are suitable for process mining, the subject of "process analytics" has not been covered.
 
 
 ## Conclusion
