@@ -123,5 +123,7 @@ This should result in an increase of process efficiency and in higher sales of t
 ## Further Comments
 As the present use case does not encompass discovery activities that are suitable for process mining, the subject of "process analytics" has not been covered.
 
+## Limitations and ideas for further development
+* In our project, we start from the principle that the customer is interested in an offer. Therefore, that chatbot is mainly limited to the support for finding the suitable pension plan or link to a respective contact form. Accordingly, it is imaginable to further expand the scope of the chabot and integrate traditional Q&A-functions at a later stage.
 
 ## Conclusion
