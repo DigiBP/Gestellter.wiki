@@ -4,7 +4,6 @@ This wiki page is created by four students from the MSc in Business Information 
 * Jason Amstutz
 * Manuela Kaufmann
 * Yesim Ruf
-* Noushim Tamari
 
 The project is about the following topic respectively process: "**Digitalisation of Client Acquisition at the Swiss Construction Association Pension Fund**".
 
