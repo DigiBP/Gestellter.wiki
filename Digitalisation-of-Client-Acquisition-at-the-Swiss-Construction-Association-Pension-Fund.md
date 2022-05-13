@@ -89,7 +89,7 @@ This section deals with the left side of the value proposition canvas; the value
 ## Assumptions / Starting point
 As the whole client acquisition process is too comprehensive to cover in the context of this project, certain assumptions have been made.
 * We start from the fact that the company data (information about workforce) is fully provided by the customer by filling out the therefore designed form.
-* We presume that the potential customer is contacting us regarding a request for a quote via chatbot. For any other type of request, a different form of contact is to be used.
+* We presume that the potential customer is contacting us regarding a request for a quote via chatbot. For any other type of request, a different form of contact is to be used. Additionally, as the SCA pension fund only insures companies which are active in the main or ancillary construction sector, we assume that only clients from the construction industry visit the website and submite a quote request.
 * In practice, a large range of possible constellations are conceivable. For this project, this cirumstance is simplified by focusing on two showcases: one use case which depicts the "happy path" and the other which reflects the "unhappy path". The data used for this purpose is purely exemplary in nature and is fictitious.
 
 Potential new client (exclusion of existing ones)?
