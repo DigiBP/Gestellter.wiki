@@ -115,6 +115,7 @@ Contact form with the required data from the customer for contacting
 However, a digitised offering process alone is not the sole saviour. Roughly described, the following actions could be taken to support the new process:
 * Increased marketing activities, for example placement of advertisements or use the reputation of the partner SCA to reach a larger audience (e.g. in training and education)
 * Increase visibility, for example through the cooperation with sales mediators or by connecting to comparison platforms/marketplaces
+* Change management: although it is a rather modest change in the process, a "champion" should be defined internally who provides a little course on what changes for the employees. This way, possible "holdouts" or "critics" can be intercepted and accompanied early on so that the new process quickly establishes itself.
 
 This should result in an increase of process efficiency and in higher sales of their pension fund products. Of course, this also requires investments on the part of the company in the medium or long term (e.g. employment of additional staff for the administration and consultancy).
 
