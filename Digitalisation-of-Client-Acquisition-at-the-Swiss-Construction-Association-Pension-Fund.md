@@ -116,7 +116,7 @@ Enter screenshot...
 In addition to the fields described above (under contact form), this sheet contains further parameters that must be filled in for the rest of the offering process.
 
 ### Decision Table
-
+For check of acceptance guidelines
 
 ### Accompanying Measures
 However, a digitised offering process alone is not the sole saviour. Roughly described, the following actions could be taken to support the new process:
