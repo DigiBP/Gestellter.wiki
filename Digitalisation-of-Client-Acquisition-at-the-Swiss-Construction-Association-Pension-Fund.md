@@ -112,6 +112,7 @@ Tree-structure, button-based
 A contact form was created in which data from the customer for contacting is requested. These are different fields respectively variables such as the company name and its address, the employee name and his/her contact details as well as optionally a message.
 
 Enter screenshot...
+Näher beschreiben: Google sheet im Hintergrund speichert Daten, Benachrichtigung nach Versand, Bestätigung per E-Mail, etc.
 
 ### Employee details sheet
 In addition to the fields described above (under contact form), this sheet contains further parameters that must be filled in for the rest of the offering process.
