@@ -108,7 +108,7 @@ Mainly for the purpose of determining the suitable pension plan, a conversationa
 Tree-structure, button-based
 
 ### Contact form
-A contact form was created in which data from the customer for contacting is requested. These are the company name and its address, the employee name and his/her contact details as well as optionally a message.
+A contact form was created in which data from the customer for contacting is requested. These are different fields respectively variables such as the company name and its address, the employee name and his/her contact details as well as optionally a message.
 
 Enter screenshot...
 
