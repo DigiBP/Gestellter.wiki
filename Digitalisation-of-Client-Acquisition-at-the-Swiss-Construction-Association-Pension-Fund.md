@@ -104,6 +104,7 @@ The created website only contains one single tab which is directly related to th
 
 ### Chatbot
 Mainly for the purpose of determining the suitable pension plan, a conversational interface was used. For the sake of simplicity, two pension plans (construction cadre 1 & 2) were not considered because they are exceptional plans for which a lot of additional adjustments would have been necessary.
+First, we thought of using a DMN decision table to do so, but a Chatbot seemed to be more appropriate because of the dynamic user-machine interaction.
 
 Tree-structure, button-based
 
@@ -118,6 +119,9 @@ In addition to the fields described above (under contact form), this sheet conta
 ### Decision Table
 For check of acceptance guidelines
 
+Enter screenshot... (evtl. auch Inhalt von Excel)
+
+
 ### Accompanying Measures
 However, a digitised offering process alone is not the sole saviour. Roughly described, the following actions could be taken to support the new process:
 * Increased marketing activities, for example placement of advertisements or use the reputation of the partner SCA to reach a larger audience (e.g. in training and education)
@@ -127,13 +131,13 @@ However, a digitised offering process alone is not the sole saviour. Roughly des
 This should result in an increase of process efficiency and in higher sales of their pension fund products. Of course, this also requires investments on the part of the company in the medium or long term (e.g. employment of additional staff for the administration and consultancy).
 
 ## Service Integration
-
+Make
 
 ## Further Comments
 As the as-is process of the present use case does not provide access to an appropriate event log and therefore does not encompass discovery, conformance or enhancement activities that are suitable for process mining, the subject of "process analytics" has not been covered.
 
 ## Limitations and ideas for further development
-* In our project, we start from the principle that the customer is interested in an offer. Therefore, that chatbot is mainly limited to the support for finding the suitable pension plan or link to a respective contact form. Accordingly, it is imaginable to further expand the scope of the chabot and integrate traditional Q&A-functions at a later stage. This functionality could likewise contribute to client acquisition which is handled digitally in a self-service manner.
+* In our project, we start from the principle that the customer is interested in an offer. Therefore, that chatbot is mainly limited to the support for finding the suitable pension plan or link to a respective contact form. Accordingly, it is imaginable to further expand the scope of the chabot and integrate traditional Q&A-functions at a later stage. This FAQ-functionality could likewise contribute to client acquisition which is handled digitally in a self-service manner.
 
 ## Conclusion
 
