@@ -107,8 +107,13 @@ Mainly for the purpose of determining the suitable pension plan, a conversationa
 
 Tree-structure, button-based
 
-### Forms
-Contact form with the required data from the customer for contacting
+### Contact form
+A contact form was created in which data from the customer for contacting is requested. These are the company name and its address, the employee name and his/her contact details as well as optionally a message.
+
+Enter screenshot...
+
+### Employee details sheet
+In addition to the fields described above (under contact form), this sheet contains further parameters that must be filled in for the rest of the offering process.
 
 ### Decision Table
 
