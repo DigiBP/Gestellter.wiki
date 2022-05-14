@@ -99,6 +99,8 @@ Describe future state of the digital business process
 
 Also point out economic aspects (new customer acquisition, etc.)
 
+### Website
+The created website only contains one single tab which is directly related to the main purpose of the outlined project: the chatbot functionality which triggers the subsequent process steps.
 
 ### Chatbot
 Mainly for the purpose of determining the suitable pension plan, a conversational interface was used. For the sake of simplicity, two pension plans (construction cadre 1 & 2) were not considered because they are exceptional plans for which a lot of additional adjustments would have been necessary.
