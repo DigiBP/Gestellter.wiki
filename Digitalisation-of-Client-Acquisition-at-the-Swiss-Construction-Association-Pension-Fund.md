@@ -123,6 +123,11 @@ For check of acceptance guidelines
 
 Enter screenshot... (evtl. auch Inhalt von Excel)
 
+## Service Integration
+Make
+
+## Further Comments
+As the as-is process of the present use case does not provide access to an appropriate event log and therefore does not encompass discovery, conformance or enhancement activities that are suitable for process mining, the subject of "process analytics" has not been covered.
 
 ### Accompanying Measures
 However, a digitised offering process alone is not the sole saviour. Roughly described, the following actions could be taken to support the new process:
@@ -132,13 +137,7 @@ However, a digitised offering process alone is not the sole saviour. Roughly des
 
 This should result in an increase of process efficiency and in higher sales of their pension fund products. Of course, this also requires investments on the part of the company in the medium or long term (e.g. employment of additional staff for the administration and consultancy).
 
-## Service Integration
-Make
-
-## Further Comments
-As the as-is process of the present use case does not provide access to an appropriate event log and therefore does not encompass discovery, conformance or enhancement activities that are suitable for process mining, the subject of "process analytics" has not been covered.
-
-## Limitations and ideas for further development
+### Limitations and ideas for further development
 * In our project, we start from the principle that the customer is interested in an offer. Therefore, that chatbot is mainly limited to the support for finding the suitable pension plan or link to a respective contact form. Accordingly, it is imaginable to further expand the scope of the chabot and integrate traditional Q&A-functions at a later stage. This FAQ-functionality could likewise contribute to client acquisition which is handled digitally in a self-service manner.
 
 ## Conclusion
