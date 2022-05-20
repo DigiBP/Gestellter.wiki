@@ -46,7 +46,7 @@ Based on the practical experience and the modelled as-is process, some digitalis
 ## Value Proposition Canvas
 The value proposition canvas is a tool for the definition of the solutions to be offered to customers. It consists of two parts: on the right side, the customer profile – customer segment – with the customer jobs, pains and gains; and on the left side the value map – value proposition – with the products and services, gain creators and pain relievers.
 
-![Value Proposition Canvas](https://github.com/DigiBP/Gestellter/blob/9979918d2005af7706f74a01ddeef6d41e4c6469/VPC.PNG)
+![Value Proposition Canvas](https://github.com/DigiBP/Gestellter/blob/ea48f763b99101b2b86a6b479b0d5f396aedba31/VPC.PNG)
 
 The customers of the new offering process are Swiss companies from the construction sector, independent of their size (from one-man start-up companies to large corporations). It does not matter if they are members or the SCA or not. The process mainly focuses on potential new customers, although it also applies to existing clients. Yet, the latter already have a login to the customer portal and therefore possibly already have a personal contact person known to them. The companies like to make use of the online channel and thus be time and location independent, and look for smart possibilities for the contacting.
 
