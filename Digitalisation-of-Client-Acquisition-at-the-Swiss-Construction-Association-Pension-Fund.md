@@ -65,6 +65,7 @@ This section deals with the right side of the value proposition canvas; the cust
 * _Time-consuming & cost-intensive_: Dealing with social security matters is both time-consuming and costly.
 * _Specialist knowledge required_: The pension fund business is not an everyday business and requires specific professional skills.
 * _Administrative effort_: Insurance-related matters entail a great deal of administrative work, for example due to many forms.
+* _Dependent on opening hours_: XXX.
 
 ### Value map
 This section deals with the left side of the value proposition canvas; the value map. This paragraph looks at the value map with its three aspects (products & services, gain creators, pain relievers).
@@ -81,10 +82,10 @@ This section deals with the left side of the value proposition canvas; the value
 * _Short response time_: The automated process steps result in only short response times for the customers.
 
 **Pain Relievers**
-* _Tailored, automated offer & advice_: Individualised offering and advisory based on profile of clients
-* _Customer-friendly, convenient offering process_: Comfortable, hassle-free user experience and easy handling of requests
-* _Easy contact_: Top customer service through smooth process
-
+* _Tailored, automated offer & advice_: Individualised offering and advisory based on profile of clients.
+* _Customer-friendly, convenient offering process_: Comfortable, hassle-free user experience and easy handling of requests.
+* _Easy contact_: Top customer service through smooth process.
+* _24/7 available_: XXX.
 
 ## Assumptions / Starting point
 As the whole client acquisition process is too comprehensive to cover in the context of this project, certain assumptions have been made.
