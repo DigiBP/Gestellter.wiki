@@ -108,6 +108,7 @@ Mainly for the purpose of determining the suitable pension plan, a conversationa
 First, we thought of using a DMN decision table to do so, but a Chatbot seemed to be more appropriate because of the dynamic user-machine interaction.
 
 Tree-structure, button-based
+--> Begründung weshalb Voiceflow statt Dialogflow (no intents + entities)
 
 ### Contact form
 A contact form was created in which data from the customer for contacting is requested. These are different fields respectively variables such as the company name and its address, the employee name and his/her contact details as well as optionally a message.
