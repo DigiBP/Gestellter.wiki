@@ -121,7 +121,7 @@ In addition to the fields described above (under contact form), this sheet conta
 
 ### Decision Table
 For check of acceptance guidelines
-Transformationstabelle zur Prüfung der Annahmerichtlinien 
+Transformationstabelle zur Prüfung der Annahmerichtlinien /  transformation-file which helps interpreting the data from the employee details form for the check of the acceptance guidelines
 Enter screenshot... (evtl. auch Inhalt von Excel)
 
 ## Service Integration
