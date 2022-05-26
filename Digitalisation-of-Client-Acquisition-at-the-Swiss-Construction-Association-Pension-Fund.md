@@ -147,10 +147,10 @@ This should result in an increase of process efficiency and in higher sales of t
 ## Conclusion
 
 ## Artefacts, Applications and Accesses
-* Link to homepasge: 
+* Link to homepage: [Homepage](https://sites.google.com/view/pk-sbv/startseite)
 * Link to chatbot (Voiceflow): [Chatbot](https://creator.voiceflow.com/prototype/628ec4efcd1de39bb6e5243e) 
 * Link to employee details sheet: [Employee details sheet](https://docs.google.com/spreadsheets/d/1UbJIDbSVwGORuc2aGRxuiKVC9CMLmD1a2011K3id-RE/edit?usp=sharing)
 * Link to Camunda engine
-* Link to Make scenario
+* Link to Make scenarios
 * Link to presentation slides
 * ...
