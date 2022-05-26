@@ -107,6 +107,9 @@ The created website only contains one single tab which is directly related to th
 Mainly for the purpose of determining the suitable pension plan, a conversational interface was used. For the sake of simplicity, two pension plans (construction cadre 1 & 2) were not considered because they are exceptional plans for which a lot of additional adjustments would have been necessary.
 First, we thought of using a DMN decision table to do so, but a Chatbot seemed to be more appropriate because of the dynamic user-machine interaction.
 
+We decided to create a chat assistant using Voiceflow. Voiceflow offers conversational assistants and provides a no-code chatbot functionality. It is reliant on the interaction with buttons, i.e. closed prompts.
+The chatbot which was set up consists of multiple blocks with certain predefined response options. There are different branches with complex structures in flowchart form.
+
 Tree-structure, button-based
 --> Begründung weshalb Voiceflow statt Dialogflow (no intents + entities)
 
