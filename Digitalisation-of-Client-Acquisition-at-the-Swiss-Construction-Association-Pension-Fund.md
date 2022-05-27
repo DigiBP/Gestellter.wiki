@@ -154,7 +154,7 @@ This should result in an increase of process efficiency and in higher sales of t
 * Link to Make scenarios: [Make](https://eu1.make.com/67672/scenarios?folder=all&tab=all)
 * Link to As-is process:
 * Link to To-be process:
-* Link to Value proposition canvas: [VPC]https://github.com/DigiBP/Gestellter/blob/master/VPC.PNG
+* Link to Value proposition canvas: [VPC](https://github.com/DigiBP/Gestellter/blob/master/VPC.PNG)
 * Link to presentation slides:
 * ...
 
