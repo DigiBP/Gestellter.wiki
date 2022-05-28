@@ -1,6 +1,5 @@
 # Welcome to the Gestellter wiki!
-
-This wiki page is created by four students from the MSc in Business Information Systems program in the context of the module Digitalisation of Business Processes. Team "Gestellter" consists of the following members:
+This wiki page is created by three students from the Master study programme in Business Information Systems in the context of the module Digitalisation of Business Processes. Team "Gestellter" consists of the following members:
 * Jason Amstutz
 * Manuela Kaufmann
 * Yesim Ruf
@@ -8,10 +7,9 @@ This wiki page is created by four students from the MSc in Business Information 
 The project is about the following topic respectively process: "**Digitalisation of Client Acquisition at the Swiss Construction Association Pension Fund**".
 
 ## Introduction / Scenario Description
+Currently, the [Swiss Construction Association Pension Fund](https://www.pensionskasse-sbv.ch/) has a rather reactive approach when it comes to client acquisition. This refers particularly to the offering process for potential new clients. At the current stage, customers can contact the pension fund by post, telephone or e-mail using the contact details published on the website. In addition to the information about the organisation and their services (i.e. pension plans), there is a general contact form for any questions, messages or comments.
 
-Currently, the [Swiss Construction Association Pension Fund](https://www.pensionskasse-sbv.ch/) has a rather reactive approach when it comes to the client acquisition process. This refers particularly to the offering process for potential new clients. At the current stage, customers can contact the pension fund by post, telephone or e-mail using the contact details published on the website. In addition to information about the organisations and their services, there is a general contact form for any questions, messages or comments. In addition, a tab containing the presentation of the various pension plans includes another form with which a non-binding offer can be requested.
-
-In order to meet today's customer expectations and to adopt a more proactive approach, the client acquisition process should be modified. This should lead to a more direct address of the customers and ultimately lead to the generation of additional new customer acquisitions. The process is mainly aimed at potential new customers - for existing customers there is offered a specific customer portal with largely defined contact persons.
+In order to meet today's customer expectations and adopt a more proactive approach, the client acquisition process should be modified. This should lead to a more direct address of the customer and ultimately induce the generation of additional new customer acquisitions. The process is mainly aimed at potential new customers - for existing customers there is offered a specific customer portal and thus a different communication channel.
 
 The current process leads to employees having to perform certain repetitive work activities on the part of the pension fund, which could basically be digitalised and automated at the same time. The relief from administrative duties saves time, costs and results in a better customer service experience.
 
