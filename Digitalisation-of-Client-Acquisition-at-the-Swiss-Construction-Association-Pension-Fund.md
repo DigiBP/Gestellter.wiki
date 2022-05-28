@@ -1,10 +1,11 @@
-# Welcome to the Gestellter wiki!
-This wiki page is created by three students from the Master study programme in Business Information Systems in the context of the module Digitalisation of Business Processes. Team "Gestellter" consists of the following members:
+# Welcome to the Gestellter Wiki!
+This Wiki page is created by three students from the Master study programme in Business Information Systems in the context of the module Digitalisation of Business Processes. Team "Gestellter" consists of the following members:
 * Jason Amstutz
 * Manuela Kaufmann
 * Yesim Ruf
 
 The project is about the following topic respectively process: "**Digitalisation of Client Acquisition at the Swiss Construction Association Pension Fund**".
+
 
 ## Introduction / Scenario Description
 Currently, the [Swiss Construction Association Pension Fund](https://www.pensionskasse-sbv.ch/) has a rather reactive approach when it comes to client acquisition. This refers particularly to the offering process for potential new clients. At the current stage, customers can contact the pension fund by post, telephone or e-mail using the contact details published on the website. In addition to the information about the organisation and their services (i.e. pension plans), there is a general contact form for any questions, messages or comments.
@@ -13,17 +14,19 @@ In order to meet today's customer expectations and adopt a more proactive approa
 
 The current process leads to employees having to perform certain repetitive work activities on the part of the pension fund, which could basically be digitalised and automated at the same time. The relief from administrative duties saves time, costs and results in a better customer service experience.
 
-Finally, the purpose of this case is to demonstrate digitalisation possibilities in the current client acquisition process at the pension fund, make use of some modern, innovative tools and suggest how such a solution could look like by shedding light on selected process steps.
+Finally, the purpose of this scenario is to demonstrate digitalisation possibilities in the current client acquisition process at the pension fund, make use of some modern, innovative tools and suggest how such a solution could look like by shedding light on selected process steps.
+
 
 ## Organisation Presentation
-The use case described above originates from the organisation “Swiss Construction Association Pension Fund” (SCA) where a team member is working. The purpose of the SCA Pension Fund is to provide occupational benefits according to the Federal Law on Occupational Retirement, Survivors' and Disability Pension Plans.
+The use case described above originates from the organisation “Swiss Construction Association Pension Fund” (SCA) where a team member is working. The purpose of the SCA pension fund is to provide occupational benefits according to the Federal Law on Occupational Retirement, Survivors' and Disability Pension Plans (= BVG).
 
-The SCA Pension Fund was established in the year 1980 by the SCA in order to take account of the exceptional exertions and dangers to which construction workers are exposed and to close the corresponding regulatory and risk deficits of conventional pension funds. The SCA Pension Fund is an autonomous joint foundation independent of any association, which companies in the construction industry can join – SCA members as well as non-members. The SCA Pension Fund is tailored to the specific needs of companies and employees in the construction industry. The SCA Pension Fund has a wide product spectrum and a broad variety of different plans: with six basic and five supplementary pension plans, it covers a wide range of the concerns of their insured members. The SCA Pension Fund relies on the services of “consimo” which is the SBC-affiliated competence centre in the extended social insurance sector for the support of companies and employees from the construction industry, in order to achieve maximum efficiency and quality in all social aspects. The SCA Pension Fund has its office in Zurich, Switzerland. As of the year 2020, 276 companies were members of the pension fund. It has 3390 insured persons and 1891 pension recipients.
+The SCA pension fund was established in the year 1980 by the SCA in order to take account of the exceptional exertions and dangers to which construction workers are exposed and to close the corresponding regulatory and risk deficits of conventional pension funds. The SCA pension fund is an autonomous joint foundation independent of any association, which companies in the construction industry can join – SCA members as well as non-members. The SCA pension fund is tailored to the specific needs of companies and employees in the construction industry. The SCA pension fund has a wide product spectrum and a broad variety of different plans: with six basic and five supplementary pension plans, it covers a wide range of concerns of their insured members. The SCA pension fund relies on the services of “consimo” which is the SCA-affiliated competence centre in the extended social insurance sector for the support of companies and employees from the construction industry, in order to achieve maximum efficiency and quality in all social aspects. The SCA pension fund has its office in Zurich, Switzerland. As of the year 2020, 276 companies were members of the pension fund. It has 3390 insured persons and 1891 pension recipients. The SCA pension fund is a small enterprise with only a few employees in which - for the most part - the principle "everyone does everything" applies.
 
-The Swiss Construction Association (SCA), for its part, is committed to a strong Swiss construction industry and provides added value to its member companies by providing professional services, ensuring up-to-date education, promoting the reputation of the construction industry and influencing the political and economic framework conditions.
+The SCA, for its part, is committed to a strong Swiss construction industry and provides added value to its member companies by providing professional services, ensuring up-to-date education, promoting the reputation of the construction industry and influencing the political and economic framework conditions.
+
 
 ## As-is Process
-Two parties are involved in the outlined process: on the one hand the customer who is interested in an offer, and on the other hand employees of the SCA Pension Fund. As the SCA Pension Fund is a small enterprise with only a few employees where, for the most part, the principle "everyone does everything" applies, the departements respectively roles are not further specified (i.e. no separate lanes). The current process can be described as follows:
+Two parties are involved in the outlined process: on the one hand the customer who is interested in an offer, and on the other hand employees of the SCA pension fund - more precisely the clerks as wells as the manager. The current process can be described as follows:
 
 ![As-is Process Model](https://github.com/DigiBP/Gestellter/blob/966f6d2bf39ef43d5ac77f0d85c51b86b1f2d570/As-is%20process.PNG) HIER NOCH DEN NEUEN PROZESS EINFÜGEN
 
@@ -42,7 +45,7 @@ Based on the practical experience and the modelled as-is process, some digitalis
 
 
 ## Value Proposition Canvas
-The value proposition canvas is a tool for the definition of the solutions to be offered to customers. It consists of two parts: on the right side, the customer profile – customer segment – with the customer jobs, pains and gains; and on the left side the value map – value proposition – with the products and services, gain creators and pain relievers.
+The value proposition canvas is a tool for the definition of the solutions to be offered to customers. It consists of two parts: on the right side, the customer profile – customer segment – with the customer jobs, pains and gains; and on the left side, the value map – value proposition – with the products and services, gain creators and pain relievers.
 
 ![Value Proposition Canvas](https://github.com/DigiBP/Gestellter/blob/ea48f763b99101b2b86a6b479b0d5f396aedba31/VPC.PNG)
 
