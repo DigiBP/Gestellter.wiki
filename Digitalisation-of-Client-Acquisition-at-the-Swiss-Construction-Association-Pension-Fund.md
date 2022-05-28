@@ -10,7 +10,7 @@ The project is about the following topic respectively process: "**Digitalisation
 ## Introduction / Scenario Description
 Currently, the [Swiss Construction Association Pension Fund](https://www.pensionskasse-sbv.ch/) has a rather reactive approach when it comes to client acquisition. This refers particularly to the offering process for potential new clients. At the current stage, customers can contact the pension fund by post, telephone or e-mail using the contact details published on the website. In addition to the information about the organisation and their services (i.e. pension plans), there is a general contact form for any questions, messages or comments.
 
-In order to meet today's customer expectations and adopt a more proactive approach, the client acquisition process should be modified. This should lead to a more direct address of the customer and ultimately induce the generation of additional new customer acquisitions. The process is mainly aimed at potential new customers - for existing customers there is offered a specific customer portal and thus a different communication channel.
+In order to meet today's customer expectations and adopt a more proactive approach, the client acquisition process should be modified. This should lead to a more direct address of the customer and ultimately induce the generation of additional new customer acquisitions. The process is aimed at potential new customers - for existing customers there is offered a login to a specific customer portal and thus a different communication channel, possibly with a personal contact person known to them. 
 
 The current process leads to employees having to perform certain repetitive work activities on the part of the pension fund, which could basically be digitalised and automated at the same time. The relief from administrative duties saves time, costs and results in a better customer service experience.
 
@@ -49,27 +49,27 @@ The value proposition canvas is a tool for the definition of the solutions to be
 
 ![Value Proposition Canvas](https://github.com/DigiBP/Gestellter/blob/ea48f763b99101b2b86a6b479b0d5f396aedba31/VPC.PNG)
 
-The customers of the new offering process are Swiss companies from the construction sector, independent of their size (from one-man start-up companies to large corporations). It does not matter if they are members or the SCA or not. The process mainly focuses on potential new customers, although it also applies to existing clients. Yet, the latter already have a login to the customer portal and therefore possibly already have a personal contact person known to them. The companies like to make use of the online channel and thus be time and location independent, and look for smart possibilities for the contacting.
+The customers of the new offering process are Swiss companies from the construction sector - independent of their size (from one-person start-up companies to large corporations). It does not matter if they are SCA members or not. The process focuses on potential new customers (although it could largely also apply to existing clients). The companies like to make use of the online channel and thus be time and location independent, and look for smart possibilities for contacting.
 
 ### Customer profile
-This section deals with the right side of the value proposition canvas; the customer profile. Hereinafter, the three elements of the customer profile (customer jobs, pains, gains) are further elaborated.
+This section deals with the right side of the value proposition canvas: the customer profile. Hereinafter, the three elements of the customer profile (customer jobs, pains, gains) are further elaborated.
 
 **Customer jobs**
 * _Manage pension solution of workforce_: Mostly the human resource department of a company has to take care of the pension solution of the personnel. This includes all the administration, both with the pension fund and the employees.
-* _Find best offer with minimal effort_: In order to optimise costs, it is important to identify the most suitable offer for the company with as little effort as possible.
+* _Find best offer with minimal effort_: In order to optimise costs, it is important to identify the most suitable and economic offer for the company with as little effort as possible.
 
 **Gains**
-* _Long-term stability & security_: A pension solution stands for long-term stability and security in a major issue: retirement provision.
-* _Employer branding_: A good pension fund solution can strengthen the company's own brand and let present itself to potential applicants as a suitable and attractive employer. In the highly competitive recruitment of qualified professionals, extraordinary social benefits can prove to be a decisive competitive advantage.
+* _Long-term stability & security_: A pension solution stands for long-term stability and security in a major issue: the retirement provision.
+* _Employer branding_: A good pension fund solution can strengthen the company's own brand and let present itself to potential applicants as suitable and attractive employer. In the highly competitive recruitment of qualified professionals, extraordinary social benefits can prove to be a decisive competitive advantage.
 
 **Pains**
 * _Time-consuming & cost-intensive_: Dealing with social security matters is both time-consuming and costly.
-* _Specialist knowledge required_: The pension fund business is not an everyday business and requires specific professional skills.
+* _Specialist knowledge required_: The pension fund business is not an everyday business and requires specific professional skills and knowledge about the matter.
 * _Administrative effort_: Insurance-related matters entail a great deal of administrative work, for example due to many forms.
-* _Dependent on opening hours_: Currently, the potential customer is bound to the business hours when contacting the pension fund, which is usually by telephone, and is therefore not quite as flexible.
+* _Dependent on opening hours_: Potential customers are bound to the business hours when contacting a pension fund, which usually takes place by telephone, and is therefore not quite as flexible.
 
 ### Value map
-This section deals with the left side of the value proposition canvas; the value map. This paragraph looks at the value map with its three aspects (products & services, gain creators, pain relievers).
+This section deals with the left side of the value proposition canvas: the value map. This paragraph looks at the value map with its three aspects (products & services, gain creators, pain relievers).
 
 **Products & Services**
 * _Online contact form for quote requests on website_: In addition to the existing e-mail and telephone channels, contact is now offered via an online form on the website.
