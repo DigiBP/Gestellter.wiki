@@ -120,6 +120,7 @@ Tree-structure, button-based
 A Google sheet for entering the employee details for a quotation request has been set up.
 
 **Worksheet "Employee detail for quotation"**
+
 The first part of the sheet ("Questions about the company") is about the data from the customer that is needed for the contacting. These are different fields respectively variables such as the company name and its address, the employee name and his/her contact details, questions about a start-up, the start data as well as the pension plan.
 
 In addition to the fields described above, the sheet contains further parameters that must be filled in so that the SCA pension fund can check the offer request. The section "Employee details" contains all the relevant information about the workforce - from the data of birth to their annual salary. If there are any current absences due to illness, a separate table is forseen. The same applies for existing pension cases, for which a separate table is provided for each, so disability pension cases as well as old-age pension cases.
@@ -128,6 +129,7 @@ Enter screenshots...
 Näher beschreiben: Klick auf Schaltfläche, Auslösung eines Mails,Benachrichtigung nach Versand, Bestätigung per E-Mail, etc.
 
 **Worksheet "Acceptance_guidelines"**
+
 The second worksheet, containing several transformation calculations, is used in order to check the acceptance guidelines based on the data entered on the previous worksheet and helps interpreting the data.
 
 Enter screenshots...
