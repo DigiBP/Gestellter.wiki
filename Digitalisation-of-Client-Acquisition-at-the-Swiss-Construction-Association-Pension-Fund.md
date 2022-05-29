@@ -55,7 +55,7 @@ The customers of the new offering process are Swiss companies from the construct
 This section deals with the right side of the value proposition canvas: the customer profile. Hereinafter, the three elements of the customer profile (customer jobs, pains, gains) are further elaborated.
 
 **Customer jobs**
-* _Manage pension solution of workforce_: Mostly the human resource department of a company has to take care of the pension solution of the personnel. This includes all the administration, both with the pension fund and the employees.
+* _Manage pension solution of workforce_: Mostly the human resource department of a company has to take care of the pension solution of the personnel. This includes all the administration, both with the pension fund and the employees (e.g. change personal and salary data of insured persons, record entries/leavings and other changes).
 * _Find best offer with minimal effort_: In order to optimise costs, it is important to identify the most suitable and economic offer for the company with as little effort as possible.
 
 **Gains**
