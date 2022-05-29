@@ -108,17 +108,12 @@ The created [website](https://sites.google.com/d/17T7d9yWTEcHjgx9z0W_mvNM_6SzRd_
 It is conceivable that the created website would replace the [pension plans tab](https://www.pensionskasse-sbv.ch/de/vorsorgeplaene.html) on the current homepage.
 
 ### Chatbot
-Mainly for the purpose of determining the suitable pension plan, a [conversational interface](https://creator.voiceflow.com/prototype/628ec4efcd1de39bb6e5243e) was used. 
-First, we thought of using a DMN decision table to do so, but a Chatbot seemed to be more appropriate because of the dynamic user-machine interaction.
-
-We decided to create a chat assistant using Voiceflow. Voiceflow offers conversational assistants and provides a no-code chatbot functionality. It is reliant on the interaction with buttons, i.e. closed prompts.
-The chatbot which was set up consists of multiple blocks with certain predefined response options. There are different branches with complex structures in flowchart form.
+Mainly for the purpose of assisting the user in the determination of the suitable pension plan, a [conversational interface](https://creator.voiceflow.com/prototype/628ec4efcd1de39bb6e5243e) was used. First, we thought of using a DMN decision table to do so, but a Chatbot seemed to be more appropriate because of the dynamic user-machine interaction. There exist three main branches: 1. the customer likes to get the help in finding the suitable pension plus and consequently a list of questions is asked; 2. the customer already knows the pension plan for which he/she would like an offer and is transferred directly to the employee details sheet; and 3. the customer has another request and thus reference is made to a contact form andother contact options.
 
 ![Chatbot](https://github.com/DigiBP/Gestellter/blob/0eabfc65216b77a046effd9093747f507a721472/Chatbot.PNG)
 
+We decided to create a chat assistant using Voiceflow. Voiceflow offers conversational assistants and provides a no-code chatbot functionality. It is reliant on the interaction with buttons, i.e. closed prompts. The chatbot which was set up consists of multiple blocks with certain predefined response options. There are different branches with a rather complex tree-structure in flowchart form. Additionally, no intents and entitites had to be created. This are also the reasons why we used Voiceflow over Dialogflow.
 
-Tree-structure, button-based
---> Begründung weshalb Voiceflow statt Dialogflow (no intents + entities)
 
 Printscreen Struktur Voiceflow einfügen
 
