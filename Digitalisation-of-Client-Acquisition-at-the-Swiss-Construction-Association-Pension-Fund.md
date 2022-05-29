@@ -111,7 +111,7 @@ Mainly for the purpose of assisting the user in the determination of the suitabl
 
 ![Chatbot](https://github.com/DigiBP/Gestellter/blob/0eabfc65216b77a046effd9093747f507a721472/Chatbot.PNG)
 
-We decided to create a chat assistant using Voiceflow. Voiceflow offers conversational assistants and provides a no-code chatbot functionality. It is reliant on the interaction with buttons, i.e. closed prompts. The chatbot which was set up consists of multiple blocks with certain predefined response options. There are different branches with a rather complex tree-structure in flowchart form. Additionally, no intents and entitites had to be created. This are also the reasons why we used Voiceflow over Dialogflow.
+We decided to create a chat assistant using Voiceflow. Voiceflow offers conversational assistants and provides a no-code chatbot functionality. It is reliant on the interaction with buttons, i.e. closed prompts. The chatbot which was set up consists of multiple blocks with certain predefined response options. There are different branches with a rather complex tree-structure in flowchart form. Additionally, no intents and entitites had to be created. These are also the reasons why we used Voiceflow over Dialogflow as chatbot tool.
 
 
 Printscreen Struktur Voiceflow einfügen
@@ -130,10 +130,12 @@ Näher beschreiben: Klick auf Schaltfläche, Auslösung eines Mails,Benachrichti
 
 **Worksheet "Acceptance_guidelines"**
 
-The second worksheet, containing several transformation calculations, is used in order to check the acceptance guidelines based on the data entered on the previous worksheet and helps interpreting the data. Inititally, we intended to create a DMN decision table to do so, but because of the complex calculation logic based on defined fields, we opted to incorporate the decision logic with the possible outcomes in a separare worksheet of the Google sheet and to transmit these colours (green, orange, red) by creating a Make scenario to the Camunda engine.
+The second worksheet, containing several transformation calculations, is used in order to check the acceptance guidelines based on the employee data entered on the previous worksheet and helps interpreting the data. The centrepiece is the calculation of the proportion regarding the age structure. 
 
 Enter screenshots...
 Auf Berechnung zu Farben grün/orange/rot eingehen
+
+Inititally, we intended to create a DMN decision table to do so, but because of the complex calculation logic based on defined fields, we opted to incorporate the decision logic with the possible outcomes in a separare worksheet of the Google sheet and to transmit these colours (green, orange, red) by creating a Make scenario to the Camunda engine. Thereby, the check of the acceptance guidelines also takes place automatically.
 
 
 ## Service Integration
