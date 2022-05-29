@@ -72,21 +72,21 @@ This section deals with the right side of the value proposition canvas: the cust
 This section deals with the left side of the value proposition canvas: the value map. This paragraph looks at the value map with its three aspects (products & services, gain creators, pain relievers).
 
 **Products & Services**
-* _Online contact form for quote requests on website_: In addition to the existing e-mail and telephone channels, contact is now offered via an online form on the website.
+* _Online contacting for quote requests on website_: In addition to the existing e-mail and telephone channels, contact is now offered via a chatbot and the offer form linked to it.
 * _Personalised offer for ideal pension solution_: The new, largely automated offering process allows for a personalised procedure that is customised to the client.
 
 **Gain Creators**
 * _Higher volume of customer inquiries_: By digitizing the process, potentially more customer inquiries can be handled, because the processing is less personnel-intensive. 
-* _Improved economic efficiency_: Attractive price-quality ratio, convenient and reduction of administrative work. Fewer queries to be processed manually due to standardised structure of the SCA pension fund.
+* _Improved economic efficiency_: Attractive price-quality ratio, convenient and reduction of administrative work. Fewer queries to be processed manually due to standardised structure.
 * _Sector-specific solution_: The pensions plans of the SCA pension fund cover all conceivable peculiarities and needs, developments and challenges, opportunity and risk structures typical of the construction industry.
-* _Flexibility: accessible anytime & anywhere_: The online form can be reached at any time and from anywhere, which provides great flexibility.
-* _Short response time_: The automated process steps result in only short response times for the customers.
+* _Flexibility: accessible anytime & anywhere_: The online tool for contacting can be reached at any time and from anywhere, which provides great flexibility.
+* _Short response time_: The automated process steps result in short response times for the customers.
 
 **Pain Relievers**
 * _Tailored, automated offer & advice_: Individualised offering and advisory based on profile of clients.
 * _Customer-friendly, convenient offering process_: Comfortable, hassle-free user experience and easy handling of requests.
 * _Easy contact_: Top customer service through smooth process.
-* _24/7 available_: A request can be placed online around the clock. The time restriction with regard to finding a suitable pension plan no longer applies.
+* _24/7 available_: Request can be placed online around the clock. The time restriction with regard to finding a suitable pension plan no longer applies.
 
 ## Assumptions / Starting point
 As the whole client acquisition process is too comprehensive to cover in the context of this project, certain assumptions have been made.
