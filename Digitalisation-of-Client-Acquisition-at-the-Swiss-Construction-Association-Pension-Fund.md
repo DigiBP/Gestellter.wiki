@@ -123,7 +123,7 @@ Tree-structure, button-based
 Printscreen Struktur Voiceflow einfügen
 
 ### Employee details sheet
-A Google sheet for entering the employee details for a quotation request has been set up.
+A [Google sheet](https://docs.google.com/spreadsheets/d/1UbJIDbSVwGORuc2aGRxuiKVC9CMLmD1a2011K3id-RE/edit#gid=0) for entering the employee details for a quotation request has been set up.
 
 **Worksheet "Employee detail for quotation"**
 
