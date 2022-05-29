@@ -114,9 +114,12 @@ First, we thought of using a DMN decision table to do so, but a Chatbot seemed t
 We decided to create a chat assistant using Voiceflow. Voiceflow offers conversational assistants and provides a no-code chatbot functionality. It is reliant on the interaction with buttons, i.e. closed prompts.
 The chatbot which was set up consists of multiple blocks with certain predefined response options. There are different branches with complex structures in flowchart form.
 
+![Chatbot](https://github.com/DigiBP/Gestellter/blob/0eabfc65216b77a046effd9093747f507a721472/Chatbot.PNG)
+
+
 Tree-structure, button-based
 --> Begründung weshalb Voiceflow statt Dialogflow (no intents + entities)
-
+Printscreens
 
 ### Employee details sheet
 A Google sheet for entering the employee details for a quotation request has been set up.
