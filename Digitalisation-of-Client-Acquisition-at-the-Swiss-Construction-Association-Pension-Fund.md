@@ -104,11 +104,11 @@ Also point out economic aspects (new customer acquisition, etc.)
 
 
 ### Website
-The created [website](https://sites.google.com/d/17T7d9yWTEcHjgx9z0W_mvNM_6SzRd_8k/p/1Br9NP5OTh5-Ccfu2wCOR989GN19tVhEq/edit?authuser=1) only contains one single tab which is directly related to the main purpose of the outlined project: the chatbot functionality which triggers the subsequent process steps.
+The created [website](https://sites.google.com/d/17T7d9yWTEcHjgx9z0W_mvNM_6SzRd_8k/p/1Br9NP5OTh5-Ccfu2wCOR989GN19tVhEq/edit?authuser=1) only contains one single tab which is directly related to the main purpose of the outlined project: the chatbot functionality which triggers the subsequent process steps. On the website, nine different pension plans are presented. For the sake of simplicity, two pension plans (construction cadre 1 & 2) were not considered because they are exceptional plans for which a lot of additional adjustments would have been necessary.
 It is conceivable that the created website would replace the [pension plans tab](https://www.pensionskasse-sbv.ch/de/vorsorgeplaene.html) on the current homepage.
 
 ### Chatbot
-Mainly for the purpose of determining the suitable pension plan, a conversational interface was used. For the sake of simplicity, two pension plans (construction cadre 1 & 2) were not considered because they are exceptional plans for which a lot of additional adjustments would have been necessary.
+Mainly for the purpose of determining the suitable pension plan, a conversational interface was used. 
 First, we thought of using a DMN decision table to do so, but a Chatbot seemed to be more appropriate because of the dynamic user-machine interaction.
 
 We decided to create a chat assistant using Voiceflow. Voiceflow offers conversational assistants and provides a no-code chatbot functionality. It is reliant on the interaction with buttons, i.e. closed prompts.
