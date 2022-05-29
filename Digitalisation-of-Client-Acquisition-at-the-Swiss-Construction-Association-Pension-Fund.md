@@ -97,6 +97,10 @@ As the whole client acquisition process is too comprehensive to cover in the con
 * As part of the data are sensitive (especially personal employee data such as the salary or retirement assets), the process foresees the set up of a login in a portal in order to guarantee data security and a confidential handling of the data. However, this sub-process is not detailed further on, like all other sub-processes as well (e.g. feedback process). The login generation takes place after the interaction with the chatbot respectively the forwardning to the employee details sheet, which can be access in the portal.
 
 ## To-be Process
+Like in the as-is process, two participants are involved in the to-be process: the potential new customer who is interested in an offer, and the SCA pension fund with a separate lane for the clerk as well as the manager. The future state process can be described as follows:
+
+
+
 Describe future state of the digital business process
 
 Also point out economic aspects (new customer acquisition, etc.)
