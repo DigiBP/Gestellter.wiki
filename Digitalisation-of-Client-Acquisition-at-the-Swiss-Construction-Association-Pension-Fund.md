@@ -95,6 +95,7 @@ As the whole client acquisition process is too comprehensive to cover in the con
 * In practice, a large range of possible constellations are conceivable. For this project, this cirumstance is simplified by focusing on two showcases: one use case which depicts the "happy path" and the other which reflects the "unhappy path". The data used for this purpose is purely exemplary in nature, is fictitious and already pre-existent.
 * Our process focuses exclusively on potential new clients, so we do not target existing ones. This is first because our project case is named "client acquisition" and second a customer portal exist for existing customers for which contact channels are somewhat different (direct contact instead of using the chatbot).
 * As part of the data are sensitive (especially personal employee data such as the salary or retirement assets), the process foresees the set up of a login in a portal in order to guarantee data security and a confidential handling of the data. However, this sub-process is not detailed further on, like all other sub-processes as well (e.g. feedback process). The login generation takes place after the interaction with the chatbot respectively the forwardning to the employee details sheet, which can be access in the portal.
+* Etwas sagen, wieso kein Decision Table
 
 ## To-be Process
 Describe future state of the digital business process
@@ -114,14 +115,22 @@ The chatbot which was set up consists of multiple blocks with certain predefined
 Tree-structure, button-based
 --> Begründung weshalb Voiceflow statt Dialogflow (no intents + entities)
 
-### Contact form
-A contact form was created in which data from the customer for contacting is requested. These are different fields respectively variables such as the company name and its address, the employee name and his/her contact details as well as optionally a message.
-
-Enter screenshot...
-Näher beschreiben: Google sheet im Hintergrund speichert Daten, Benachrichtigung nach Versand, Bestätigung per E-Mail, etc.
 
 ### Employee details sheet
-In addition to the fields described above (under contact form), this sheet contains further parameters that must be filled in for the rest of the offering process.
+A Google sheet for entering the employee details for a quotation request has been set up.
+
+**Worksheet "Employee detail for quotation"**
+The first part of the sheet ("Questions about the company") is about the data from the customer that is needed for the contacting. These are different fields respectively variables such as the company name and its address, the employee name and his/her contact details, questions about a start-up, the start data as well as the pension plan.
+
+In addition to the fields described above, the sheet contains further parameters that must be filled in so that the SCA pension fund can check the offer request. The section "Employee details" contains all the relevant information about the workforce - from the data of birth to their annual salary. If there are any current absences due to illness, a separate table is forseen. The same applies for existing pension cases, for which a separate table is provided for each, so disability pension cases as well as old-age pension cases.
+
+Enter screenshots...
+Näher beschreiben: Klick auf Schaltfläche, Auslösung eines Mails,Benachrichtigung nach Versand, Bestätigung per E-Mail, etc.
+
+**Worksheet "Acceptance_guidelines"**
+The second worksheet, containing several transformation calculations, is used in order to check the acceptance guidelines based on the data entered on the previous worksheet and helps interpreting the data.
+
+Enter screenshots...
 
 ### Decision Table
 For check of acceptance guidelines
