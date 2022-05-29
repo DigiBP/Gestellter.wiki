@@ -134,10 +134,6 @@ The second worksheet, containing several transformation calculations, is used in
 
 Enter screenshots...
 
-### Decision Table
-For check of acceptance guidelines
-Transformationstabelle zur Prüfung der Annahmerichtlinien /  transformation-file which helps interpreting the data from the employee details form for the check of the acceptance guidelines
-Enter screenshot... (evtl. auch Inhalt von Excel)
 
 ## Service Integration
 Make
