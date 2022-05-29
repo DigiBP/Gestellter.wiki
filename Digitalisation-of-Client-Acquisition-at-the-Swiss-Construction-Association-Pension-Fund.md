@@ -119,7 +119,8 @@ The chatbot which was set up consists of multiple blocks with certain predefined
 
 Tree-structure, button-based
 --> Begründung weshalb Voiceflow statt Dialogflow (no intents + entities)
-Printscreens
+
+Printscreen Struktur Voiceflow einfügen
 
 ### Employee details sheet
 A Google sheet for entering the employee details for a quotation request has been set up.
