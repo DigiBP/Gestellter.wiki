@@ -144,6 +144,7 @@ Inititally, we intended to create a DMN decision table to do so, but because of 
 
 ## Service Integration
 Make
+automated workflow
 
 ## Further Comments
 As the as-is process of the present use case does not provide access to an appropriate event log and therefore does not encompass discovery, conformance or enhancement activities that are suitable for process mining, the subject of "process analytics" has not been covered.
