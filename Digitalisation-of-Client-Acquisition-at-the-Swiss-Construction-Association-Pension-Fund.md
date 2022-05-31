@@ -39,7 +39,7 @@ One could argue that the whole process starts with the provision of the informat
 ### Potential for digitalisation
 Based on the practical experience and the modelled as-is process, some digitalisation potential has been identified. These digitalisation opportunities can be roughly described as follows:
 
-* _Chatbot_: An assistant in the form of a chatbot is to be set up (at the beginning of the process as a trigger for all the subsequent steps) in order to address the website visitor directly and help him/her find information. This should lead to an interactive dialogue (effective, proactive customer communication). It also includes questions regarding the determination of the appropriate pension plan for the client - a central element in the offering process. The chatbot is based on a branched question catalogue with predefined answer options for automated decision-making and the finding of a suitable pension plan.
+* _Chatbot_: An assistant in the form of a chatbot is to be set up (at the beginning of the process as a trigger for all the subsequent steps) in order to address the website visitor directly and help him/her find information. This should lead to an interactive dialogue (effective, proactive customer communication). It also includes questions regarding the determination of the appropriate pension plan for the client - a central element in the offering process. The chatbot is based on a branched question catalogue with predefined answer options for automated decision-making and the finding of a suitable pension plan. With the chatbot, we seek to automate the process of making an offer.
 * _Google sheet_: The relevant data from the interaction with the client via the chatbot (customer contact details, pension plan, policy inception, etc.) is to be stored in a Google sheet which is linked to the company's own database for the further process around the preparation of the offer. This also applies to the employee data, which is entered in a form.
 * _Decision tables_: The pension fund has defined certain acceptance guidelines under which criteria and conditions the company is willing to submit an offer to a potential new policyholder. This logic is going to be depicted in a corresponding decision table for an automatic processing and decision-making if these criteria are fulfilled. The processing of the data entered in the form is calculated in the background and converted into the required format.
 
@@ -92,7 +92,7 @@ This section deals with the left side of the value proposition canvas: the value
 As the whole client acquisition process is too comprehensive to cover in the context of this project, certain assumptions have been made.
 * Our process focuses exclusively on potential new clients, so we do not target existing ones. This is first because our project case is named "client acquisition" and second a customer portal exist for existing customers for which contact channels are somewhat different (direct contact instead of using the chatbot).
 * We presume that the potential customer is contacting us regarding a request for a quote via chatbot. Additionally, as the SCA pension fund only insures companies which are active in the main or ancillary construction sector, we assume that only clients from the construction industry visit the website and submit a quote request by using the designated sheet.
-* In practice, a large range of possible constellations are conceivable. For this project, this cirumstance is simplified by focusing on two showcases: one use case which depicts the "happy path" and the other which reflects the "unhappy path". The data used for this purpose is purely exemplary in nature, is fictitious and already pre-existent.
+* In practice, a large range of possible constellations are conceivable. For this project, this cirumstance is simplified by focusing on only one single showcase. The data used for this purpose is purely exemplary in nature, is fictitious and already pre-existent (see employee details sheet). Accordingly, the part where the customer is filling out the form is skipped.
 
 ## To-be Process
 Like in the as-is process, two participants are involved in the to-be process: the potential new customer who is interested in an offer, and the SCA pension fund with a separate lane for the clerk as well as the manager. The future state process can be described as follows:
@@ -110,6 +110,8 @@ It is conceivable that the created website would replace the [pension plans tab]
 
 ### Chatbot
 Mainly for the purpose of assisting the user in the determination of the suitable pension plan, a [conversational interface](https://creator.voiceflow.com/prototype/628ec4efcd1de39bb6e5243e) was used. First, we thought of using a DMN decision table to do so, but a Chatbot seemed to be more appropriate because of the dynamic user-machine interaction. There exist three main branches: 1. the customer likes to get the help in finding the suitable pension plus and consequently a list of questions is asked; 2. the customer already knows the pension plan for which he/she would like an offer and is transferred directly to the employee details sheet; and 3. the customer has a different type of request and thus reference is made to an [existing contact form](https://www.pensionskasse-sbv.ch/de/kontakt.html) for questions, messages and suggestions and other contact options.
+
+For the used showcase, we mainly shed light on the second path where an interaction takes place with the chatbot to assist the user in finding the suitable pension plan. At the end of this conservation with the customer through the chatbot, a link to the Google sheet is provided. The customer is then asked to enter all the required data. These data are needed for internal processes of the SCA pension fund (such as the check of acceptance guidelines and finally the creation of an offer). These internal processes have no direct connection to the pension plan determination and thus take place asynchronously. The customer is requested to transfer the output of the chatbot - the recommended pension plan - to the respective field in the referenced employee details sheet.
 
 ![Chatbot](https://github.com/DigiBP/Gestellter/blob/0eabfc65216b77a046effd9093747f507a721472/Chatbot.PNG)
 
@@ -147,6 +149,12 @@ Inititally, we intended to create a DMN decision table to do so, but because of 
 Make
 automated workflow
 
+### Start process
+...
+The information provided in the employee details sheet is made available to the SCA pension fund in an e-mail with a corresponding link to the file.
+
+Script in Google Sheet, ausgelöstes Mail an Outlook-Account der PK, Versand eines Bestätigungsmail basierend auf der extrahierten E-Mail Adresse gemäss Google Sheet, Erfassung eines Eintrags in Sheet «Offer Request», etc.
+
 ## Further Comments
 As the as-is process of the present use case does not provide access to an appropriate event log and therefore does not encompass discovery, conformance or enhancement activities that are suitable for process mining, the subject of "process analytics" has not been covered.
 
@@ -160,10 +168,11 @@ This should result in an increase of process efficiency and in higher sales of t
 
 ### Limitations and ideas for further development
 * In our project, we start from the principle that the customer is interested in an offer. Therefore, that chatbot is mainly limited to the support for finding the suitable pension plan or link to a respective contact form. Accordingly, it is imaginable to further expand the scope of the chabot and integrate traditional Q&A-functions at a later stage. This FAQ-functionality could likewise contribute to client acquisition which is handled digitally in a self-service manner.
-
-Sub-processes are not detailed further on.
+* Due to restrictions with Voiceflow, the presentation of the chatbot on the homepage does not appear in a very user-friendly form. In the future, it could be developed further so that the chatbot sign pops up automatically at the bottom right and so it is not anymore the customer who has to initialise the conversation.
 
 ## Conclusion
+Sub-processes are not detailed further on.
+
 
 ## Artefacts, Applications and Accesses
 * Link to homepage: [Homepage](https://sites.google.com/d/17T7d9yWTEcHjgx9z0W_mvNM_6SzRd_8k/p/1Br9NP5OTh5-Ccfu2wCOR989GN19tVhEq/edit?authuser=1)
