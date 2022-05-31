@@ -94,7 +94,6 @@ As the whole client acquisition process is too comprehensive to cover in the con
 * We presume that the potential customer is contacting us regarding a request for a quote via chatbot. For any other type of request, a different form of contact is to be used. Additionally, as the SCA pension fund only insures companies which are active in the main or ancillary construction sector, we assume that only clients from the construction industry visit the website and submite a quote request.
 * In practice, a large range of possible constellations are conceivable. For this project, this cirumstance is simplified by focusing on two showcases: one use case which depicts the "happy path" and the other which reflects the "unhappy path". The data used for this purpose is purely exemplary in nature, is fictitious and already pre-existent.
 * Our process focuses exclusively on potential new clients, so we do not target existing ones. This is first because our project case is named "client acquisition" and second a customer portal exist for existing customers for which contact channels are somewhat different (direct contact instead of using the chatbot).
-* As part of the data are sensitive (especially personal employee data such as the salary or retirement assets), the process foresees the set up of a login in a portal in order to guarantee data security and a confidential handling of the data. However, this sub-process is not detailed further on, like all other sub-processes as well (e.g. feedback process). The login generation takes place after the interaction with the chatbot respectively the forwardning to the employee details sheet, which can be access in the portal.
 
 ## To-be Process
 Like in the as-is process, two participants are involved in the to-be process: the potential new customer who is interested in an offer, and the SCA pension fund with a separate lane for the clerk as well as the manager. The future state process can be described as follows:
@@ -132,6 +131,9 @@ In addition to the fields described above, the sheet contains further parameters
 Enter screenshots...
 Näher beschreiben: Klick auf Schaltfläche, Auslösung eines Mails,Benachrichtigung nach Versand, Bestätigung per E-Mail, etc.
 
+As part of the data are sensitive (especially personal employee data such as the salary or retirement assets), a hint is made that the SCA pensions fund guarantees data security and a confidential handling of the data.
+
+
 **Worksheet "Acceptance_guidelines"**
 
 The second worksheet, containing several transformation calculations, is used in order to check the acceptance guidelines based on the employee data entered on the previous worksheet and helps interpreting the data. The centrepiece is the calculation of the proportion regarding the age structure. 
@@ -159,6 +161,8 @@ This should result in an increase of process efficiency and in higher sales of t
 
 ### Limitations and ideas for further development
 * In our project, we start from the principle that the customer is interested in an offer. Therefore, that chatbot is mainly limited to the support for finding the suitable pension plan or link to a respective contact form. Accordingly, it is imaginable to further expand the scope of the chabot and integrate traditional Q&A-functions at a later stage. This FAQ-functionality could likewise contribute to client acquisition which is handled digitally in a self-service manner.
+
+Sub-processes are not detailed further on.
 
 ## Conclusion
 
