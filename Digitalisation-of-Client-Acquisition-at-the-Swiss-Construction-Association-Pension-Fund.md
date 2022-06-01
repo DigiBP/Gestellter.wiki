@@ -142,8 +142,15 @@ At the end of this conservation with the customer through the chatbot, a link to
 
 We decided to create a chat assistant using Voiceflow. Voiceflow offers conversational assistants and provides a no-code chatbot functionality. It is reliant on the interaction with buttons, i.e. closed prompts. The chatbot which was set up consists of multiple blocks with certain predefined response options. There are different branches with a rather complex tree-structure in flowchart form. Additionally, no intents and entitites had to be created. These are also the reasons why we used Voiceflow over Dialogflow as chatbot tool.
 
+The structure of Voiceflow described above is shown below. It is clear that the text is not readable. The point is rather to show how the structure was represented in Voiceflow.
 
-Printscreen Struktur Voiceflow einfügen
+![Structure Voice Flow](https://github.com/DigiBP/Gestellter/blob/master/Structure%20Voice%20Flow.JPG)
+
+
+
+
+
+
 
 ### Employee details sheet
 A [Google sheet](https://docs.google.com/spreadsheets/d/1UbJIDbSVwGORuc2aGRxuiKVC9CMLmD1a2011K3id-RE/edit#gid=0) for entering the employee details for a quotation request has been set up.
