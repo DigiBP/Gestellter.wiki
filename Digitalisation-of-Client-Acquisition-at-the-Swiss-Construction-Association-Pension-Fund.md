@@ -28,7 +28,7 @@ The SCA, for its part, is committed to a strong Swiss construction industry and 
 ## As-is Process
 Two parties are involved in the outlined process: on the one hand the customer who is interested in an offer, and on the other hand employees of the SCA pension fund - more precisely the clerks as wells as the manager. The current process can be described as follows:
 
-![https://github.com/DigiBP/Gestellter/blob/master/Final%20As%20is%20process.png)
+![As is process](https://github.com/DigiBP/Gestellter/blob/master/Final%20As%20is%20process.png)
 
 Currently, the process starts with a request for a quote from the customer, which can be made via different channels (email, telephone, contact forms on the website, post). Mainly the e-mail channel is used. An employee of the SCA pension fund then contacts the customer and presents the range of pension plans. If the customer does not show interest in an offer afterwards, the feedback cycle takes place and the offer process is closed. In the optimal case, however, interest in an offer can be aroused. Then, various documents are requested from the customer in order to continue the process (e.g. claims experience with previous insurers, employee details such as national insurance number, salary and age, etc.). In most cases, these documents must be requested by the customer from their previous insurer or downloaded from a customer portal, which takes some time. The SCA employee therefore enters a pending item to track the receipt of the required documents (deadline of 14 days).
 
