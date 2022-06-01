@@ -116,7 +116,12 @@ Also point out economic aspects (new customer acquisition, etc.)
 
 
 ### Website
-The created [website](https://sites.google.com/d/17T7d9yWTEcHjgx9z0W_mvNM_6SzRd_8k/p/1Br9NP5OTh5-Ccfu2wCOR989GN19tVhEq/edit?authuser=1) only contains one single tab which is directly related to the main purpose of the outlined project: the chatbot functionality which triggers the subsequent process steps. On the website, nine different pension plans are presented. For the sake of simplicity, two pension plans (construction cadre 1 & 2) were not considered because they are exceptional plans for which a lot of additional adjustments would have been necessary. The nine plans are divided into three sections: "Basic insurance" (BVG 1 to 3), "Extended basic insurance" (U-BVG 1 to 3) and "Supplementary insurance" (Z-Plan 1 to 3). The respective tables allow a direct comparison between the different pension plans based on their specifications.
+The created [website](https://sites.google.com/d/17T7d9yWTEcHjgx9z0W_mvNM_6SzRd_8k/p/1Br9NP5OTh5-Ccfu2wCOR989GN19tVhEq/edit?authuser=1) only contains one single tab which is directly related to the main purpose of the outlined project: the chatbot functionality which triggers the subsequent process steps.
+
+Interested customers can get a first impression on the website. In addition, they have the opportunity to find the right product for them directly with the integrated chatbot.
+
+On the website, nine different pension plans are presented. For the sake of simplicity, two pension plans (construction cadre 1 & 2) were not considered because they are exceptional plans for which a lot of additional adjustments would have been necessary. The nine plans are divided into three sections: "Basic insurance" (BVG 1 to 3), "Extended basic insurance" (U-BVG 1 to 3) and "Supplementary insurance" (Z-Plan 1 to 3). The respective tables allow a direct comparison between the different pension plans based on their specifications.
+
 It is conceivable that the created website would replace the [pension plans tab](https://www.pensionskasse-sbv.ch/de/vorsorgeplaene.html) on the current homepage.
 
 ### Chatbot
@@ -147,22 +152,30 @@ The structure of Voiceflow described above is shown below. It is clear that the 
 ![Structure Voice Flow](https://github.com/DigiBP/Gestellter/blob/master/Structure%20Voice%20Flow.JPG)
 
 
-
-
-
-
-
 ### Employee details sheet
 A [Google sheet](https://docs.google.com/spreadsheets/d/1UbJIDbSVwGORuc2aGRxuiKVC9CMLmD1a2011K3id-RE/edit#gid=0) for entering the employee details for a quotation request has been set up.
 
 **Worksheet "Employee detail for quotation"**
 
-The first part of the sheet ("Questions about the company") is about the data from the customer that is needed for the contacting. These are different fields respectively variables such as the company name and its address, the employee name and his/her contact details, questions about a start-up, the start data as well as the pension plan.
+The first part of the sheet ("Questions about the company") is about the data from the customer that is needed for contacting. These are different fields respectively variables such as the company name and its address, the employee name and his/her contact details, questions whether the company is founded newly, the desired insurance start data as well as for which pension plan the quotation is for.
 
-In addition to the fields described above, the sheet contains further parameters that must be filled in so that the SCA pension fund can check the offer request. The section "Employee details" contains all the relevant information about the workforce - from the data of birth to their annual salary. If there are any current absences due to illness, a separate table is forseen. The same applies for existing pension cases, for which a separate table is provided for each, so disability pension cases as well as old-age pension cases.
+![employee detail sheet header](https://github.com/DigiBP/Gestellter/blob/master/employee%20details%20for%20quotation%20request_header.JPG)
 
-Enter screenshots...
-Näher beschreiben: Klick auf Schaltfläche, Auslösung eines Mails,Benachrichtigung nach Versand, Bestätigung per E-Mail, etc.
+In addition to the fields described above, the sheet contains further parameters that must be filled in so that the SCA pension fund can check the offer request. The section "employee details" contains all the relevant information about the workforce - from the data of birth to their annual salary. If there are any current absences due to illness, a separate table is forseen. The same applies for existing pension cases, for which a separate table is provided for each, so disability pension cases as well as old-age pension cases.
+
+![employee detail sheet part below](https://github.com/DigiBP/Gestellter/blob/master/employee%20details_part%20below.JPG)
+
+After filling in the requested information in the sheet employee details, the customer has the possibility to submit the form directly by pressing the button "submit offer request". By pressing the button an e-mail will be sent to offers.pksbv@outlook.com. The pension fund will then receive notification that a new request has been received. After clicking the button, the potential customer will receive a confirmation of receipt to the e-mail address he/she provided in the employee detail sheet. The text is as follows:
+
+Good day
+Thank you for submitting your offer request. Your request has been forwarded and will be processed as quickly as possible.
+In case of questions, please do not hesitate to contact us via e-mail ([pk.cp@consimo.ch](mailto:pk.cp@consimo.ch)) or phone (044 258 84 50).
+Best regards
+Your Swiss Construction Association Pension Fund
+
+The receipt of the request is documented in the Google Sheet (time stamp, e-mail address, company name). This is to serve the pension fund as an overview list of the requests received.
+
+![button submit offer request](https://github.com/DigiBP/Gestellter/blob/master/employee%20details_leave%20us%20a%20message.JPG)
 
 As part of the data are sensitive (especially personal employee data such as the salary or retirement assets), a hint is made that the SCA pensions fund guarantees data security and a confidential handling of the data.
 
@@ -181,7 +194,13 @@ Inititally, we intended to create a DMN decision table to do so, but because of 
 Make
 automated workflow
 
+
+
 ### Start process
+
+![Starting process Make](https://github.com/DigiBP/Gestellter/blob/master/Starting%20Process_Make.png)
+
+
 ...
 The information provided in the employee details sheet is made available to the SCA pension fund in an e-mail with a corresponding link to the file.
 
