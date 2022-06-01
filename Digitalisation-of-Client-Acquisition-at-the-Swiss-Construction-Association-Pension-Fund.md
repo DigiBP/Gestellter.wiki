@@ -34,7 +34,7 @@ Currently, the process starts with a request for a quote from the customer, whic
 
 After this period, when the requirements have not been provided, the customer is contacted where he is asked about the status and the interest is clarified. If this is no longer the case, the feedback cycle takes place. If however, the customer is still interested, the business case is rescheduled with a deadline of 10 days.
 
-At the end of the 10-day period, a check is made to see whether the documents have arrived. If not, the interest is again enquired with the client and again a 10-day deadline is set for the submission of the documents. If he/she is no longer interested, the feedback process is initiated. This loop can be repeated several times.
+At the end of the 10-day period, a check is made to see whether the documents have arrived. If not, the interest is again enquired with the client/customer and again a 10-day deadline is set for the submission of the documents. If he/she is no longer interested, the feedback process is initiated. This loop can be repeated several times.
 
 Once the documents are received, they are checked for completeness. If they are not complete, the missing items/documents are requested from the client and a deadline of 14 days is set. If these are not available after 14 days, the client will again be contacted. If the interest is still there, a deadline of 10 days is set before checking whether the requested documents have arrived. If the customer is no longer interested after the request, the feedback process is also initiated here. This loop can be repeated several times too.
 
