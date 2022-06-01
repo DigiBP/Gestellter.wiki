@@ -184,8 +184,9 @@ As part of the data are sensitive (especially personal employee data such as the
 
 The second worksheet, containing several transformation calculations, is used in order to check the acceptance guidelines based on the employee data entered on the previous worksheet and helps interpreting the data. The centrepiece is the calculation of the proportion regarding the age structure. 
 
-Enter screenshots...
-Auf Berechnung zu Farben grün/orange/rot eingehen
+The acceptance guidelines check whether a request for admission to the pension fund can be accepted or not. There are the categories "green", "orange" and "red". The ratio of pensioners and employees over 55 years of age to the remaining employees of a company is examined. The ratio of 1:4 (1 person to 4 active employees) must not be exceeded. So if less than 20% of the employees of a company are pensioners or 55+, the status "green" is assigned. If it is exactly 20%, the status changes to "orange" and if it is more than 20% of the workforce, the status is "red".
+
+Despite the "orange" or "red" status, employers have the option of being included in the pension fund. However, this requires a review by the manager, who can override the decision according to the acceptance criteria.
 
 Inititally, we intended to create a DMN decision table to do so, but because of the complex calculation logic based on defined fields, we opted to incorporate the decision logic with the possible outcomes in a separare worksheet of the Google sheet and to transmit these colours (green, orange, red) by creating a Make scenario to the Camunda engine. Thereby, the check of the acceptance guidelines also takes place automatically.
 
