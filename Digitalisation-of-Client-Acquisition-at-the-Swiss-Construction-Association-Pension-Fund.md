@@ -101,7 +101,12 @@ As the whole client acquisition process is too comprehensive to cover in the con
 * In practice, a large range of possible constellations are conceivable. For this project, this cirumstance is simplified by focusing on only one single showcase. The data used for this purpose is purely exemplary in nature, is fictitious and already pre-existent (see employee details sheet). Accordingly, the part where the customer is filling out the form is skipped.
 
 ## To-be Process
-Like in the as-is process, two participants are involved in the to-be process: the potential new customer who is interested in an offer, and the SCA pension fund with a separate lane for the clerk as well as the manager. The future state process can be described as follows:
+As in the as-is process, two roles are involved in the process: The first is the pension fund with the clerk and the manager. The other is the potential client who is interested in an offer.
+
+The future state process can be described as follows:
+
+![To be process](https://github.com/DigiBP/Gestellter/blob/master/Final%20To%20be%20process.png)
+
 
 
 
