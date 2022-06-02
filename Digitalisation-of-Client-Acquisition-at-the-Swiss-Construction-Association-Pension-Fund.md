@@ -220,6 +220,8 @@ Script in Google Sheet, ausgelöstes Mail an Outlook-Account der PK, Versand ein
 ## Further Comments
 As the as-is process of the present use case does not provide access to an appropriate event log and therefore does not encompass discovery, conformance or enhancement activities that are suitable for process mining, the subject of "process analytics" has not been covered.
 
++ auf Aspekt "Error handling" eingehen
+
 ### Accompanying Measures
 However, a digitised offering process alone is not the sole saviour. Roughly described, the following actions could be taken to support the new process:
 * Increased marketing activities, for example placement of advertisements or use the reputation of the partner SCA to reach a larger audience (e.g. in training and education)
