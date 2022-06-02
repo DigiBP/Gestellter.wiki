@@ -201,6 +201,14 @@ automated workflow
 
 ### Start process
 
+ACHTUNG DIESER ABLAUF IST BEREITS BEI SECTION "WORKSHEET EMPLOYEE DETAILS" BESCHRIEBEN. OBEN STRAFFER BESCHREIBEN UND HIER AUSFÜHREN ODER DOPPELT?
+
+After filling in the requested information in the sheet employee details, the customer has the possibility to submit the form directly by pressing the button "submit offer request". By pressing the button an e-mail will be sent to [offers.pksbv@outlook.com](mailto:offers.pksbv@outlook.com). The pension fund will then receive notification that a new request has been received. After clicking the button, the potential customer will receive a confirmation of receipt to the e-mail address he/she provided in the employee detail sheet. The text is as follows:
+
+Good day Thank you for submitting your offer request. Your request has been forwarded and will be processed as quickly as possible. In case of questions, please do not hesitate to contact us via e-mail ([pk.cp@consimo.ch](mailto:pk.cp@consimo.ch)) or phone (044 258 84 50). Best regards Your Swiss Construction Association Pension Fund
+
+The receipt of the request is documented in the Google Sheet (time stamp, e-mail address, company name). This is to serve the pension fund as an overview list of the requests received.
+
 ![Starting process Make](https://github.com/DigiBP/Gestellter/blob/master/Starting%20Process_Make.png)
 
 
