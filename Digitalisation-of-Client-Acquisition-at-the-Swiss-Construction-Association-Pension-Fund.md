@@ -107,7 +107,7 @@ The future state process can be described as follows:
 
 ![To be process](https://github.com/DigiBP/Gestellter/blob/master/Final%20To%20be%20process.png)
 
-
+The process starts with the offer request from the client. This is initialised by means of a chatbot (see also description of chatbot). This means that the customer is guided through the questionnaire so that a proposal for a suitable plan is presented to him directly. The customer is then forwarded directly to the employee details sheet. If the customer has a question that relates to another topic, he can fill out the existing contact form.
 
 
 Describe future state of the digital business process
