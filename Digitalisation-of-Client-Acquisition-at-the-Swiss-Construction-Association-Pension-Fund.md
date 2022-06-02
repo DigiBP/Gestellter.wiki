@@ -113,13 +113,9 @@ As soon as the customer presses "submit offer request", an e-mail is sent to the
 
 Regardless of whether only the first or also the second acceptance rating is carried out, the pension fund manager carries out the final check. In the next step, he makes the final decision as to whether the potential client is accepted into the pension fund or not. He thus has the option of manually overriding the automated ratings. The manager notes his decision and the reasons for it in the "offer request" sheet. The clerk then receives the information that the manager's reasoning has been carried out. The clerk then checks this. The manager's decision determines the subsequent course of action. Either the offer request is approved, which starts the sub-process "create and submit offer" and closes the case. Or the offer request was rejected. In this case, the client is informed of the negative decision by an automated e-mail. The case is then closed.
 
+From an economic perspective, the to-be-process created brings several advantages. On the one hand, the automated work steps can save staff resources. The time freed up can be used for other tasks. The bottom line is that automation can lead to a gain in efficiency.
 
-Describe future state of the digital business process
-
-Also point out economic aspects (new customer acquisition, etc.)
-
-
-
+Through the integration of the chatbot, the customer can then find out about the pension fund offers that are suitable for him or her whenever he or she has time. The opening hours of the pension fund from 08:00 in the morning to 17:00 in the evening overlap with the working hours of the construction companies. With the newly created possibility, enquiries can also be made easily and conveniently in the evening or at the weekend.
 
 ### Website
 The created [website](https://sites.google.com/d/17T7d9yWTEcHjgx9z0W_mvNM_6SzRd_8k/p/1Br9NP5OTh5-Ccfu2wCOR989GN19tVhEq/edit?authuser=1) only contains one single tab which is directly related to the main purpose of the outlined project: the chatbot functionality which triggers the subsequent process steps.
