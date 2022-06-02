@@ -219,6 +219,23 @@ The information provided in the employee details sheet is made available to the 
 
 Script in Google Sheet, ausgelöstes Mail an Outlook-Account der PK, Versand eines Bestätigungsmail basierend auf der extrahierten E-Mail Adresse gemäss Google Sheet, Erfassung eines Eintrags in Sheet «Offer Request», etc.
 
+## Acceptance Guidlines 2nd check
+
+![](https://github.com/DigiBP/Gestellter/blob/master/Acceptance%20Guidelines%202nd%20check.JPG)
+
+
+
+## Get acceptance status
+
+![](https://github.com/DigiBP/Gestellter/blob/master/Get%20acceptance%20status.JPG)
+
+
+## Send negative decision to customer
+
+![](https://github.com/DigiBP/Gestellter/blob/master/Send%20negative%20decision%20to%20customer.JPG)
+
+
+
 ## Further Comments
 As the as-is process of the present use case does not provide access to an appropriate event log and therefore does not encompass discovery, conformance or enhancement activities that are suitable for process mining, the subject of "process analytics" has not been covered.
 
