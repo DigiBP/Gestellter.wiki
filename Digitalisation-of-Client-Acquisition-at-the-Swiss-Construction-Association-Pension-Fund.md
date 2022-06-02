@@ -171,11 +171,7 @@ In addition to the fields described above, the sheet contains further parameters
 
 After filling in the requested information in the sheet employee details, the customer has the possibility to submit the form directly by pressing the button "submit offer request". By pressing the button an e-mail will be sent to offers.pksbv@outlook.com. The pension fund will then receive notification that a new request has been received. After clicking the button, the potential customer will receive a confirmation of receipt to the e-mail address he/she provided in the employee detail sheet. The text is as follows:
 
-Good day
-Thank you for submitting your offer request. Your request has been forwarded and will be processed as quickly as possible.
-In case of questions, please do not hesitate to contact us via e-mail ([pk.cp@consimo.ch](mailto:pk.cp@consimo.ch)) or phone (044 258 84 50).
-Best regards
-Your Swiss Construction Association Pension Fund
+![](https://github.com/DigiBP/Gestellter/blob/master/Screenshot%20new%20quotation%20request.JPG)
 
 The receipt of the request is documented in the Google Sheet (time stamp, e-mail address, company name). This is to serve the pension fund as an overview list of the requests received.
 
@@ -196,39 +192,34 @@ Inititally, we intended to create a DMN decision table to do so, but because of 
 
 
 ## Service Integration
-Make
-automated workflow
-
 
 
 ### Start process
 
-ACHTUNG DIESER ABLAUF IST BEREITS BEI SECTION "WORKSHEET EMPLOYEE DETAILS" BESCHRIEBEN. OBEN STRAFFER BESCHREIBEN UND HIER AUSFÜHREN ODER DOPPELT?
 
-After filling in the requested information in the sheet employee details, the customer has the possibility to submit the form directly by pressing the button "submit offer request". By pressing the button an e-mail will be sent to [offers.pksbv@outlook.com](mailto:offers.pksbv@outlook.com). The pension fund will then receive notification that a new request has been received. After clicking the button, the potential customer will receive a confirmation of receipt to the e-mail address he/she provided in the employee detail sheet. The text is as follows:
 
-Good day Thank you for submitting your offer request. Your request has been forwarded and will be processed as quickly as possible. In case of questions, please do not hesitate to contact us via e-mail ([pk.cp@consimo.ch](mailto:pk.cp@consimo.ch)) or phone (044 258 84 50). Best regards Your Swiss Construction Association Pension Fund
+The pension fund recieves notification that a new request has been received. After clicking the button, the potential customer will receive a confirmation of receipt to the e-mail address he/she provided in the employee detail sheet. The receipt of the request is documented in the Google Sheet (time stamp, e-mail address, company name, text).This is to serve the pension fund as an overview list of the requests received.
 
-The receipt of the request is documented in the Google Sheet (time stamp, e-mail address, company name). This is to serve the pension fund as an overview list of the requests received.
+![](https://github.com/DigiBP/Gestellter/blob/master/screenshot%20offer%20request.JPG)
 
 ![Starting process Make](https://github.com/DigiBP/Gestellter/blob/master/Starting%20Process_Make.png)
 
-
-...
-The information provided in the employee details sheet is made available to the SCA pension fund in an e-mail with a corresponding link to the file.
-
-Script in Google Sheet, ausgelöstes Mail an Outlook-Account der PK, Versand eines Bestätigungsmail basierend auf der extrahierten E-Mail Adresse gemäss Google Sheet, Erfassung eines Eintrags in Sheet «Offer Request», etc.
-
-### Acceptance Guidlines 2nd check
-
-![](https://github.com/DigiBP/Gestellter/blob/master/Acceptance%20Guidelines%202nd%20check.JPG)
-
-
-
 ### Get acceptance status
+
+The webhook triggers the process automatically and continuously checks whether new requests have been received in the e-mail account, which must be checked for acceptance status. As soon as the webhook recognizes a new email, the calculated status is extracted from cell A16 (status "green", "orange", "red") in the stored file "Acceptance Guidelines" and displayed as a user task in Camunda Engine "Show acceptance status".
+
+![](https://github.com/DigiBP/Gestellter/blob/master/acceptance%20status1.JPG)
+
+HIER NOCH EINEN SCREENSHOT EINFÜGEN VOM USER TASK AUS CAMUNDA ENGINE "SHOW ACCEPTANCE STATUS"
 
 ![](https://github.com/DigiBP/Gestellter/blob/master/Get%20acceptance%20status.JPG)
 
+
+### Acceptance Guidlines 2nd check
+
+In the Acceptance Guideline 2nd Check sub-scenario, the process is again automatically triggered if the first check produces the result "orange" or "red" status. Then, in the file "Acceptance Guideline", the calculation regarding the 2nd check is made (formulas are stored in the Excel sheet "Acceptance criteria"). The results are displayed in the Camunda Engine "Show acceptance status". For the second check, the lines A16 (result first check) and C16 (result second check) are taken from the Excel file "Acceptance Guidelines
+
+![](https://github.com/DigiBP/Gestellter/blob/master/Acceptance%20Guidelines%202nd%20check.JPG)
 
 ### Send negative decision to customer
 
