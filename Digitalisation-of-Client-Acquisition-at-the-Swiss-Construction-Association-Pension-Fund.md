@@ -114,7 +114,6 @@ Describe future state of the digital business process
 
 Also point out economic aspects (new customer acquisition, etc.)
 
-![To be process](https://github.com/DigiBP/Gestellter/blob/78dc640a3ad082b520db992e0ee221f934718072/To-be%20process.PNG)
 
 
 
