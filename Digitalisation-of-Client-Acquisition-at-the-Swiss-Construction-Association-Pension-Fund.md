@@ -226,7 +226,6 @@ In the Acceptance Guideline 2nd Check sub-scenario, the process is again automat
 ![](https://github.com/DigiBP/Gestellter/blob/master/Send%20negative%20decision%20to%20customer.JPG)
 
 
-
 ## Further Comments
 As the as-is process of the present use case does not provide access to an appropriate event log and therefore does not encompass discovery, conformance or enhancement activities that are suitable for process mining, the subject of "process analytics" has not been covered.
 
