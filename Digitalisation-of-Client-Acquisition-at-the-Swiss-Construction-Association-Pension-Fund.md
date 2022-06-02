@@ -114,6 +114,9 @@ Describe future state of the digital business process
 
 Also point out economic aspects (new customer acquisition, etc.)
 
+![To be process](https://github.com/DigiBP/Gestellter/blob/78dc640a3ad082b520db992e0ee221f934718072/To-be%20process.PNG)
+
+
 
 ### Website
 The created [website](https://sites.google.com/d/17T7d9yWTEcHjgx9z0W_mvNM_6SzRd_8k/p/1Br9NP5OTh5-Ccfu2wCOR989GN19tVhEq/edit?authuser=1) only contains one single tab which is directly related to the main purpose of the outlined project: the chatbot functionality which triggers the subsequent process steps.
