@@ -163,7 +163,7 @@ A [Google sheet](https://docs.google.com/spreadsheets/d/1UbJIDbSVwGORuc2aGRxuiKV
 
 The first part of the sheet ("Questions about the company") is about the data from the customer that is needed for contacting. These are different fields respectively variables such as the company name and its address, the employee name and his/her contact details, questions whether the company is founded newly, the desired insurance start data as well as for which pension plan the quotation is for.
 
-![employee detail sheet header](https://github.com/DigiBP/Gestellter/blob/master/employee%20details%20for%20quotation%20request_header.JPG)
+![employee detail sheet header](https://github.com/DigiBP/Gestellter/blob/e6d7c68e915e6cd4970439808978ea768fbe1458/Employeedetailsforquotationrequest.PNG)
 
 In addition to the fields described above, the sheet contains further parameters that must be filled in so that the SCA pension fund can check the offer request. The section "employee details" contains all the relevant information about the workforce - from the data of birth to their annual salary. If there are any current absences due to illness, a separate table is forseen. The same applies for existing pension cases, for which a separate table is provided for each, so disability pension cases as well as old-age pension cases.
 
