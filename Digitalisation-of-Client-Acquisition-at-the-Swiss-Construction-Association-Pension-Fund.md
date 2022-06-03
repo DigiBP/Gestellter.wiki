@@ -101,7 +101,7 @@ As the whole client acquisition process is too comprehensive to cover in the con
 * In practice, a large range of possible constellations are conceivable. For this project, this cirumstance is simplified by focusing on only one single showcase. The data used for this purpose is purely exemplary in nature, is fictitious and already pre-existent (see employee details sheet). Accordingly, the part where the customer is filling out the form is skipped.
 
 ## To-be Process
-As in the as-is process, three roles are involved in the process: The first is the pension fund with the clerk and the manager. The other is the potential client who is interested in an offer.
+As in the as-is process, three roles are involved in the process: The first is the pension fund with the clerk and the manager. The other is the potential client who is interested in an offer. In order to have an executable end-to-end process, different settings were made. This concerns in particular the definition of form fields for user tasks, set-up of an external implementation for service tasks, the formulation of execution listeners with the link to the webhook module of the respective make scenario and the record of expressions for the connecting arrows after gateways. 
 
 The future state process can be described as follows:
 
