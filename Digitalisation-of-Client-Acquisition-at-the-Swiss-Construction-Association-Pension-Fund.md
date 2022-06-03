@@ -229,7 +229,7 @@ In the Acceptance Guideline 2nd Check sub-scenario, the process is again automat
 ## Further Comments
 As the as-is process of the present use case does not provide access to an appropriate event log and therefore does not encompass discovery, conformance or enhancement activities that are suitable for process mining, the subject of "process analytics" has not been covered.
 
-+ auf Aspekt "Error handling" eingehen (internet funktioniert nicht, Problem mit Outlook --> wird von IT Abteilung gelöst)
+The topic of "error handling" has been left out. We mainly identified two possible sources of error. First, the internet connection does not work so that the transmission of offer requests has a bug and no receipts are registered at the pension fund. Second, there could be problems with the mail account which does not allow to proceed further with the transaction. Additionally, there could be an operating error on the side of the customer when interacting with the chatbot or filling in the offer request form. However, we part from the principle that the own IT department/service desk will take care of such possible issues that could arise and thus did not consider particular error handling elements in our process.
 
 ### Accompanying Measures
 However, a digitised offering process alone is not the sole saviour. Roughly described, the following actions could be taken to support the new process:
