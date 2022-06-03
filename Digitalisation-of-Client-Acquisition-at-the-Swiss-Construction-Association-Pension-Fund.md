@@ -192,6 +192,17 @@ Despite the "orange" or "red" status, employers have the option of being include
 Inititally, we intended to create a DMN decision table to do so, but because of the complex calculation logic based on defined fields, we opted to incorporate the decision logic with the possible outcomes in a separare worksheet of the Google sheet and to transmit these colours (green, orange, red) by creating a Make scenario to the Camunda engine. Thereby, the check of the acceptance guidelines also takes place automatically.
 
 
+### Sub-process "create and submit offer"
+
+If the offer request was approved by the pension fund manager, the respective is created and submitted to the customer. The «create and submit offer» is a subprocess which is modelled as call activity. As soon as the instance (token) reaches this task, the subprocess is called. The different activities are all performed by the clerk. The subprocess is mainly of exemplary character and presented in an abstracted form. Coarsely described, it consists of the following steps:
+1.	The clerk creates an offer according to the available information of the offer request.
+2.	The clerk sends the offer to customer.
+3.	After a certain period of time, the clerk checks whether the signed offer has been received.
+4.	If the signed offer was received, the affiliation contract is created by the clerk (“create affiliation contract”) and sent to the customer (“send affiliation contract”).
+5.	If no signed offer was received, the customer is contacted in his or her preferred way (e-mail or phone). Accordingly, the customer is called, or an email is sent to the customer. For the latter mode, a service task has been set up (“send Email to customer”) which automatically sends a message to the customer via mail. Then, it is check whether the customer is still interested in receiving an offer. If this is not the case anymore, the case is closed. Otherwise, it is checked whether the customer wished adjustments to the offer. If this is the case, a new offer is created and the subprocess begins from scratch. If no modifications are desired, the clerk checks after some time whether the signed offer has been received.
+
+
+
 ## Service Integration
 
 
