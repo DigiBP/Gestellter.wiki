@@ -203,7 +203,6 @@ If the offer request was approved by the pension fund manager, the respective is
 4.	If the signed offer was received, the affiliation contract is created by the clerk and sent to the customer.
 5.	If no signed offer was received, the customer is contacted in his or her preferred way (e-mail or phone). Accordingly, the customer is called, or an email is sent to the customer. For the latter mode, a service task has been set up (“send Email to customer”) which automatically sends a message to the customer via mail. Then, it is check whether the customer is still interested in receiving an offer. If this is not the case anymore, the case is closed. Otherwise, it is checked whether the customer wished adjustments to the offer. If this is the case, a new offer is created and the subprocess begins from scratch. If no modifications are desired, the clerk checks after some time whether the signed offer has been received.
 
-![Subprocess](https://github.com/DigiBP/Gestellter/blob/1a182bf8644013690a8b82476f929a65d04c52a4/To_be_subprocess.PNG)
 
 
 ## Service Integration
@@ -239,6 +238,15 @@ In the Acceptance Guideline 2nd Check sub-scenario, the process is again automat
 ### Send negative decision to customer
 
 ![](https://github.com/DigiBP/Gestellter/blob/master/Send%20negative%20decision%20to%20customer_NEW.JPG)
+
+
+### Subprocess
+
+![Subprocess Make scenario](https://github.com/DigiBP/Gestellter/blob/b32ffc88ef7b867530d3512657a3ab3a4df47279/subprocess_make.PNG)
+
+The scenario is almost the same as the one from the main process model.The only thing that is actually different is the content of the mail that is sent to the customer. The only thing that is actually different is the content of the mail that is sent to the customer.
+
+![mail_subprocess](https://github.com/DigiBP/Gestellter/blob/master/Send%20negative%20decision%20to%20customer_NEW.JPG)
 
 
 ## Further Comments
