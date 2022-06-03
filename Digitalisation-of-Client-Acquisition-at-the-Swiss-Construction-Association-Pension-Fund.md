@@ -246,7 +246,7 @@ In the Acceptance Guideline 2nd Check sub-scenario, the process is again automat
 
 The scenario is almost the same as the one from the main process model.The only thing that is actually different is the content of the mail that is sent to the customer. The only thing that is actually different is the content of the mail that is sent to the customer.
 
-![mail_subprocess](https://github.com/DigiBP/Gestellter/blob/master/Send%20negative%20decision%20to%20customer_NEW.JPG)
+![mail_subprocess](https://github.com/DigiBP/Gestellter/blob/c6a3720b34381c16ec63ac3a66feb053ba78b049/mail_subprocess.PNG)
 
 
 ## Further Comments
