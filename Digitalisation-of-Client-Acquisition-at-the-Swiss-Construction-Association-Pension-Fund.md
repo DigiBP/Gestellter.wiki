@@ -198,7 +198,7 @@ If the offer request was approved by the pension fund manager, the respective is
 1.	The clerk creates an offer according to the available information of the offer request.
 2.	The clerk sends the offer to customer.
 3.	After a certain period of time, the clerk checks whether the signed offer has been received.
-4.	If the signed offer was received, the affiliation contract is created by the clerk (“create affiliation contract”) and sent to the customer (“send affiliation contract”).
+4.	If the signed offer was received, the affiliation contract is created by the clerk and sent to the customer.
 5.	If no signed offer was received, the customer is contacted in his or her preferred way (e-mail or phone). Accordingly, the customer is called, or an email is sent to the customer. For the latter mode, a service task has been set up (“send Email to customer”) which automatically sends a message to the customer via mail. Then, it is check whether the customer is still interested in receiving an offer. If this is not the case anymore, the case is closed. Otherwise, it is checked whether the customer wished adjustments to the offer. If this is the case, a new offer is created and the subprocess begins from scratch. If no modifications are desired, the clerk checks after some time whether the signed offer has been received.
 
 
