@@ -92,7 +92,7 @@ This section deals with the left side of the value proposition canvas: the value
 * _Tailored, automated offer & advice_: Individualised offering and advisory based on profile of clients.
 * _Customer-friendly, convenient offering process_: Comfortable, hassle-free user experience and easy handling of requests.
 * _Easy contact_: Top customer service through smooth process.
-* _24/7 available_: Request can be placed online around the clock. The time restriction with regard to finding a suitable pension plan no longer applies.
+* _24/7 available_: Request can be placed online around the clock. The time restriction with regard to finding a suitable pension plan no longer applies. There is also no dependency on the previous insurer, which does not notice the "churn craving".
 
 ## Assumptions / Starting point
 As the whole client acquisition process is too comprehensive to cover in the context of this project, certain assumptions have been made.
