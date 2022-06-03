@@ -175,7 +175,7 @@ After filling in the requested information in the sheet employee details, the cu
 
 The receipt of the request is documented in the Google Sheet (time stamp, e-mail address, company name). This is to serve the pension fund as an overview list of the requests received.
 
-![button submit offer request](https://github.com/DigiBP/Gestellter/blob/master/employee%20details_leave%20us%20a%20message.JPG)
+![button submit offer request](https://github.com/DigiBP/Gestellter/blob/c4eef68cab4a8929bef7152ca9260e4cefdd708e/Message.PNG)
 
 As part of the data are sensitive (especially personal employee data such as the salary or retirement assets), a hint is made that the SCA pensions fund guarantees data security and a confidential handling of the data.
 
