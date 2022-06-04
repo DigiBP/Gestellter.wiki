@@ -218,6 +218,7 @@ The pension fund recieves notification that a new request has been received. Aft
 
 ### Send email to customer
 
+The 
 
 ### Get acceptance status
 
@@ -255,7 +256,7 @@ In the Acceptance Guideline 2nd Check sub-scenario, the process is again automat
 
 ![Subprocess Make scenario](https://github.com/DigiBP/Gestellter/blob/b32ffc88ef7b867530d3512657a3ab3a4df47279/subprocess_make.PNG)
 
-The scenario is almost the same as the one from the main process model.The only thing that is actually different is the content of the mail that is sent to the customer. The only thing that is actually different is the content of the mail that is sent to the customer.
+The scenario is almost the same as the one called "Send email to customer" from the main process model. The only thing that is actually different is the content of the mail that is sent to the customer. 
 
 ![mail_subprocess](https://github.com/DigiBP/Gestellter/blob/c6a3720b34381c16ec63ac3a66feb053ba78b049/mail_subprocess.PNG)
 
