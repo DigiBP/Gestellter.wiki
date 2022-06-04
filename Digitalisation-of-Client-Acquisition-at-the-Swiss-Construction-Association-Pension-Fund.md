@@ -216,6 +216,9 @@ The pension fund recieves notification that a new request has been received. Aft
 
 ![Starting process Make](https://github.com/DigiBP/Gestellter/blob/master/Starting%20Process_Make.png)
 
+### Send email to customer
+
+
 ### Get acceptance status
 
 The webhook triggers the process automatically and continuously checks whether new requests have been received in the e-mail account, which must be checked for acceptance status. As soon as the webhook recognizes a new email, the calculated status is extracted from cell A16 (status "green", "orange", "red") in the stored file "Acceptance Guidelines" and displayed as a user task in Camunda Engine "Show acceptance status".
@@ -227,32 +230,28 @@ HIER NOCH EINEN SCREENSHOT EINFÜGEN VOM USER TASK AUS CAMUNDA ENGINE "SHOW ACCE
 ![](https://github.com/DigiBP/Gestellter/blob/master/Get%20acceptance%20status.JPG)
 
 
-### Acceptance guidelines - 2nd check ("second acceptance rating")
+### Perform second acceptance rating
 
 In the Acceptance Guideline 2nd Check sub-scenario, the process is again automatically triggered if the first check produces the result "orange" or "red" status. Then, in the file "Acceptance Guideline", the calculation regarding the 2nd check is made (formulas are stored in the Excel sheet "Acceptance criteria"). The results are displayed in the Camunda Engine "Show acceptance status". For the second check, the lines A16 (result first check) and C16 (result second check) are taken from the Excel file "Acceptance Guidelines
 
 ![](https://github.com/DigiBP/Gestellter/blob/master/Acceptance%20Guidelines%202nd%20check.JPG)
 
-### Send negative decision to customer
 
 
-### Send acceptance documents ("send email to customer")
-
-
-### Send acceptance documents ("send email to customer")
+### Send acceptance documents
 
 
 
-### Managers decision ("send documentation to clerk")
+### Send documentation to clerk
 
 
 
-### Send negative decision to customer ("inform customer about negative decision")
+### Inform customer about negative decision
 
 ![](https://github.com/DigiBP/Gestellter/blob/master/Send%20negative%20decision%20to%20customer_NEW.JPG)
 
 
-### Subprocess
+### Subprocess (send email to customer)
 
 ![Subprocess Make scenario](https://github.com/DigiBP/Gestellter/blob/b32ffc88ef7b867530d3512657a3ab3a4df47279/subprocess_make.PNG)
 
