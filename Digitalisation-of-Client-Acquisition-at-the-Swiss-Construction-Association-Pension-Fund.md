@@ -242,7 +242,7 @@ HIER NOCH EINEN SCREENSHOT EINFÜGEN VOM USER TASK AUS CAMUNDA ENGINE "SHOW ACCE
 
 ![](https://github.com/DigiBP/Gestellter/blob/73aa1ab821825a879502ad26dedbe27845d98fdc/performsecondacceptancerating_make.PNG)
 
-In the Acceptance Guideline 2nd Check sub-scenario, the process is again automatically triggered if the first check produces the result "orange" or "red" status. Then, in the file "Acceptance Guideline", the calculation regarding the 2nd check is made (formulas are stored in the Excel sheet "Acceptance criteria"). The results are displayed in the Camunda Engine "Show acceptance status". For the second check, the lines A16 (result first check) and C16 (result second check) are taken from the Excel file "Acceptance Guidelines
+In the Acceptance Guideline 2nd Check sub-scenario, the process is again automatically triggered if the first check produces the result "orange" or "red" status. Then, in the file "Acceptance Guideline", the calculation regarding the 2nd check is made (formulas are stored in the Excel sheet "Acceptance criteria"). The results are displayed in the Camunda Engine "Show acceptance status". For the second check, the line C16 (result second check) is taken from the Excel file "Acceptance Guidelines".
 
 
 ### Send acceptance documents
