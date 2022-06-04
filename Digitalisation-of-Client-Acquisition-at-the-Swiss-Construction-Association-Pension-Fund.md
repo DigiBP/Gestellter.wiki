@@ -309,6 +309,7 @@ Sub-processes are not detailed further on.
 * Link to homepage: [Homepage](https://sites.google.com/d/17T7d9yWTEcHjgx9z0W_mvNM_6SzRd_8k/p/1Br9NP5OTh5-Ccfu2wCOR989GN19tVhEq/edit?authuser=1)
 * Link to chatbot (Voiceflow): [Chatbot](https://creator.voiceflow.com/prototype/628ec4efcd1de39bb6e5243e) 
 * Link to employee details (Google sheet): [Google sheet](https://docs.google.com/spreadsheets/d/1UbJIDbSVwGORuc2aGRxuiKVC9CMLmD1a2011K3id-RE/edit?usp=sharing)
+* Link to offer requests (Google sheet): [Google sheet](https://docs.google.com/spreadsheets/d/1bXkAe33YtTsxNop_JsTJp3HxmSBWpNskX34WGAUlPYE/edit#gid=0)
 * Link to Camunda engine: [Camunda](https://digibp.herokuapp.com/camunda/app/welcome/default/#!/login)
 * Link to Make scenarios: [Make](https://eu1.make.com/67672/scenarios?folder=26279&tab=all) (folder "FINALS")
 * Link to As-is process: [As-is process](https://github.com/DigiBP/Gestellter/blob/master/Final%20As%20is%20process.png)
