@@ -264,7 +264,7 @@ From the SCA pension fund manager's personal Outlook mail account, an e-mail is 
 
 ![](https://github.com/DigiBP/Gestellter/blob/master/Send%20negative%20decision%20to%20customer_NEW.JPG)
 
-In this scenario, the client is informed about the negative decision regarding his/her request to join the pension fund. As soon as the task "Document decision" is executed by the clerk, the scenario "inform customer about negative decision" is activated via webhook. The information whether the customer receives a positive or a negative decision is stored in the file "offer request" in the column "Justification" by the manager. The scenario pulls the columns E9-G3 and H10 which contains the title and the last name. Thus the decision email can be sent personalized. However, the content of the email is standardized and looks like this: 
+In this scenario, the client is informed about the negative decision regarding his/her request to join the pension fund. As soon as the task "Document decision" is executed by the clerk, the scenario "inform customer about negative decision" is activated via webhook. The information whether the customer receives a positive or a negative decision is stored in the file "offer request" in the column "Justification" by the manager. The scenario pulls the columns E9-G9 and H10 which contains the title and the last name. Further on that, the customers E-Mail address is also extracted from the file. Thus the decision email can be sent personalized. However, the content of the email is standardized and looks like this: 
 
 ![](https://github.com/DigiBP/Gestellter/blob/master/Absage.JPG)
 
