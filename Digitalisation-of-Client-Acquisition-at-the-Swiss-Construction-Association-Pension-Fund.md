@@ -204,6 +204,7 @@ If the offer request was approved by the pension fund manager, the respective is
 5.	If no signed offer was received, the customer is contacted in his or her preferred way (e-mail or phone). Accordingly, the customer is called, or an email is sent to the customer. For the latter mode, a service task has been set up (“send email to customer”) which automatically sends a message to the customer via mail. Then, it is check whether the customer is still interested in receiving an offer. If this is not the case anymore, the case is closed. Otherwise, it is checked whether the customer wished adjustments to the offer. If this is the case, a new offer is created and the subprocess begins from scratch. If no modifications are desired, the clerk checks after some time whether the signed offer has been received.
 
 
+![Demonstration subprocess](https://github.com/DigiBP/Gestellter/blob/c8b55fe262913870d38f37fb6573fb548f65f9e3/Subprocess_demonstration.webm)
 
 ## Service Integration
 
