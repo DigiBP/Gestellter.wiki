@@ -247,7 +247,7 @@ In the Acceptance Guideline 2nd Check sub-scenario, the process is again automat
 
 ### Send acceptance documents
 
-![](https://github.com/DigiBP/Gestellter/blob/73aa1ab821825a879502ad26dedbe27845d98fdc/sendacceptancedocumentation_make.PNG)
+![](https://github.com/DigiBP/Gestellter/blob/5f93b984f131ce20d14597ab59a24709aca2dddb/sendacceptancedocumentation_make.PNG)
 
 
 ### Send documentation to clerk
