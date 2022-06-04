@@ -294,9 +294,9 @@ Sub-processes are not detailed further on.
 * Link to chatbot (Voiceflow): [Chatbot](https://creator.voiceflow.com/prototype/628ec4efcd1de39bb6e5243e) 
 * Link to employee details (Google sheet): [Google sheet](https://docs.google.com/spreadsheets/d/1UbJIDbSVwGORuc2aGRxuiKVC9CMLmD1a2011K3id-RE/edit?usp=sharing)
 * Link to Camunda engine: [Camunda](https://digibp.herokuapp.com/camunda/app/welcome/default/#!/login)
-* Link to Make scenarios: [Make](https://eu1.make.com/67672/scenarios?folder=all&tab=all)
-* Link to As-is process:
-* Link to To-be process:
+* Link to Make scenarios: [Make](https://eu1.make.com/67672/scenarios?folder=26279&tab=all) (folder "FINALS")
+* Link to As-is process: [As-is process](https://github.com/DigiBP/Gestellter/blob/master/Final%20As%20is%20process.png)
+* Link to To-be process: [To-be process](https://github.com/DigiBP/Gestellter/blob/48389524abab1d05c2b99aa890f1549c3ac3293f/To-be%20process.PNG)
 * Link to Value proposition canvas: [VPC](https://github.com/DigiBP/Gestellter/blob/c50058826d712b9c8d5b921f218efbddd9ce96f1/VPC.PNG)
 * Link to presentation slides:
 * ...
