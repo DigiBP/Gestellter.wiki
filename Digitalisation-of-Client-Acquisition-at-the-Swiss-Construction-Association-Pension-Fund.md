@@ -123,7 +123,7 @@ Through the integration of the chatbot, the customer can find out about the pens
 ### Website
 The created [website](https://sites.google.com/d/17T7d9yWTEcHjgx9z0W_mvNM_6SzRd_8k/p/1Br9NP5OTh5-Ccfu2wCOR989GN19tVhEq/edit?authuser=1) only contains one single tab which is directly related to the main purpose of the outlined project: the chatbot functionality which triggers the subsequent process steps.
 
-Interested customers can get a first impression on the website. In addition, they have the opportunity to find the right product for them directly with the integrated chatbot.
+Interested customers can get a first impression of the different pension plan offered by the SCA pension fund on the website. In addition, they have the opportunity to find the right product for them directly with the integrated chatbot at the bottom of the page.
 
 On the website, nine different pension plans are presented. For the sake of simplicity, two pension plans (construction cadre 1 & 2) were not considered because they are exceptional plans for which a lot of additional adjustments would have been necessary. The nine plans are divided into three sections: "Basic insurance" (BVG 1 to 3), "Extended basic insurance" (U-BVG 1 to 3) and "Supplementary insurance" (Z-Plan 1 to 3). The respective tables allow a direct comparison between the different pension plans based on their specifications.
 
