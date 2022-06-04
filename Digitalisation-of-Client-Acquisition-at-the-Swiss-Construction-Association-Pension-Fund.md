@@ -228,13 +228,13 @@ If some of the required information in the employee details sheet is missing and
 
 ### Get acceptance status
 
+![](https://github.com/DigiBP/Gestellter/blob/master/Get%20acceptance%20status.JPG)
+
 The webhook triggers the process automatically and continuously checks whether new requests have been received in the e-mail account, which must be checked for acceptance status. As soon as the webhook recognizes a new email, the calculated status is extracted from cell A16 (status "green", "orange", "red") in the stored file "Acceptance Guidelines" and displayed as a user task in Camunda Engine "Show acceptance status".
 
 ![](https://github.com/DigiBP/Gestellter/blob/master/acceptance%20status1.JPG)
 
 HIER NOCH EINEN SCREENSHOT EINFÜGEN VOM USER TASK AUS CAMUNDA ENGINE "SHOW ACCEPTANCE STATUS"
-
-![](https://github.com/DigiBP/Gestellter/blob/master/Get%20acceptance%20status.JPG)
 
 
 ### Perform second acceptance rating
