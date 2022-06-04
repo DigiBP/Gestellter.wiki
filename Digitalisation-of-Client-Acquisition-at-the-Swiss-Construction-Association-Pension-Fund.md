@@ -106,7 +106,7 @@ In order to have an executable end-to-end process, different settings were made 
 
 The future state process can be described as follows:
 
-![](https://github.com/DigiBP/Gestellter/blob/master/IS%20process%20offer%20creation_FINAL%20FERTIG_v3.bpmn)
+![To-be process](https://github.com/DigiBP/Gestellter/blob/48389524abab1d05c2b99aa890f1549c3ac3293f/To-be%20process.PNG)
 
 It can be mentioned that the to-be-process has been completely redesigned and therefore cannot be compared 1:1 with the as-is-process.
 
