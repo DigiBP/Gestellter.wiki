@@ -254,6 +254,11 @@ In the Acceptance Guideline 2nd Check sub-scenario, the process is again automat
 
 ![](https://github.com/DigiBP/Gestellter/blob/73aa1ab821825a879502ad26dedbe27845d98fdc/senddocumentationtoclerk_make.PNG)
 
+From the SCA pension fund manager's personal Outlook mail account, an e-mail is sent to the clerk indicating that he or she checked the offer request, and noted the decision and the respective justification in the corresponding sheet.
+
+![](https://github.com/DigiBP/Gestellter/blob/73aa1ab821825a879502ad26dedbe27845d98fdc/senddocumentationtoclerk_make.PNG)
+
+
 
 ### Inform customer about negative decision
 
