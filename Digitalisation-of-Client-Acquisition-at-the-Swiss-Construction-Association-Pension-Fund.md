@@ -210,11 +210,12 @@ If the offer request was approved by the pension fund manager, the respective is
 
 ### Start process ("Offer request received")
 
+![Starting process Make](https://github.com/DigiBP/Gestellter/blob/master/Starting%20Process_Make.png)
+
 The pension fund recieves notification that a new request has been received. After clicking the button, the potential customer will receive a confirmation of receipt to the e-mail address he/she provided in the employee detail sheet. The receipt of the request is documented in the Google Sheet (time stamp, e-mail address, company name, text).This is to serve the pension fund as an overview list of the requests received.
 
 ![](https://github.com/DigiBP/Gestellter/blob/master/screenshot%20offer%20request.JPG)
 
-![Starting process Make](https://github.com/DigiBP/Gestellter/blob/master/Starting%20Process_Make.png)
 
 ### Send email to customer
 
@@ -238,18 +239,19 @@ HIER NOCH EINEN SCREENSHOT EINFÜGEN VOM USER TASK AUS CAMUNDA ENGINE "SHOW ACCE
 
 ### Perform second acceptance rating
 
+![](https://github.com/DigiBP/Gestellter/blob/73aa1ab821825a879502ad26dedbe27845d98fdc/performsecondacceptancerating_make.PNG)
+
 In the Acceptance Guideline 2nd Check sub-scenario, the process is again automatically triggered if the first check produces the result "orange" or "red" status. Then, in the file "Acceptance Guideline", the calculation regarding the 2nd check is made (formulas are stored in the Excel sheet "Acceptance criteria"). The results are displayed in the Camunda Engine "Show acceptance status". For the second check, the lines A16 (result first check) and C16 (result second check) are taken from the Excel file "Acceptance Guidelines
-
-![](https://github.com/DigiBP/Gestellter/blob/master/Acceptance%20Guidelines%202nd%20check.JPG)
-
 
 
 ### Send acceptance documents
 
+![](https://github.com/DigiBP/Gestellter/blob/73aa1ab821825a879502ad26dedbe27845d98fdc/sendacceptancedocumentation_make.PNG)
 
 
 ### Send documentation to clerk
 
+![](https://github.com/DigiBP/Gestellter/blob/73aa1ab821825a879502ad26dedbe27845d98fdc/senddocumentationtoclerk_make.PNG)
 
 
 ### Inform customer about negative decision
