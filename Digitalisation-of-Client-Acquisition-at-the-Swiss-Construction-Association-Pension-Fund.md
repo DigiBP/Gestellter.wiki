@@ -130,23 +130,23 @@ On the website, nine different pension plans are presented. For the sake of simp
 It is conceivable that the created website would replace the [pension plans tab](https://www.pensionskasse-sbv.ch/de/vorsorgeplaene.html) on the current homepage.
 
 ### Chatbot
-Mainly for the purpose of assisting the user in the determination of the suitable pension plan, a [conversational interface](https://creator.voiceflow.com/prototype/628ec4efcd1de39bb6e5243e) was used. First, we thought of using a DMN decision table to do so, but a Chatbot seemed to be more appropriate because of the dynamic user-machine interaction. There exist three main branches: 1. the customer likes to get the help in finding the suitable pension plus and consequently a list of questions is asked; 2. the customer already knows the pension plan for which he/she would like an offer and is transferred directly to the employee details sheet; and 3. the customer has a different type of request and thus reference is made to an [existing contact form](https://www.pensionskasse-sbv.ch/de/kontakt.html) for questions, messages and suggestions and other contact options.
+Mainly for the purpose of assisting the user in the determination of the suitable pension plan, a [conversational interface](https://creator.voiceflow.com/prototype/628ec4efcd1de39bb6e5243e) was used. First, we thought of using a DMN decision table to do so, but a Chatbot seemed to be more appropriate because of the dynamic user-machine interaction. There exist three main branches: 1. the customer likes to get help in finding the suitable pension plans and consequently a list of questions is asked; 2. the customer already knows the pension plan for which he/she would like an offer and is transferred directly to the employee details sheet; and 3. the customer has a different type of request and thus reference is made to the [existing contact form](https://www.pensionskasse-sbv.ch/de/kontakt.html) for questions, messages and suggestions and other contact options (phone or mail).
 
-For the used showcase, we mainly shed light on the second path where an interaction takes place with the chatbot to assist the user in finding the suitable pension plan.
+For the showcase used in the context of this project, we mainly shed light on the second path where an interaction takes place with the chatbot to assist the user in finding the suitable pension plan.
 
-The first question asked of the client is whether he/she is interested in a solution that does not cover more than the legal minimum. If he/she answers yes, the offer "BVG 1" is recommended directly, including the form where all required information can be filled in. The client will be contacted by the pension fund after the data has been submitted (according to the to-be process).
+The first question asks the client whether he/she is interested in a solution that does not cover more than the legal minimum. If he/she answers yes, the plan "BVG 1" is recommended, including the link to the form in which all required information can be filled in. The client will be contacted by the pension fund after the data has been submitted (according to the to-be process).
 
-If the question is answered with no, the question is asked whether the maximum insurable basic salary should be greater than the BVG minimum of CHF 86,040. If clicked yes, should the survivors benefits be insured? When this is clicked again by the button yes, the question is asked whether there are employees working in the company who earn more than the UVG maximum of CHF 148'200.-. If this is the case, then the U-BVG 3 plan is recommended.
+If the question is answered with no, the question is asked whether the maximum insurable basic salary should be greater than the BVG minimum of CHF 86'040. If clicked yes, should the survivors benefits be insured? When this is affirmed too, the question is asked whether there are employees working in the company who earn more than the UVG maximum of CHF 148'200. If this is the case, the U-BVG 3 plan is recommended.
 
-If the potential client indicates that the maximum insurable basic salary should be greater than CHF 86'040.-, but the survivors benefits should not be insured, the question is asked whether the entire basic salary should be insured. If this is the case, Z-Plan 3 is recommended.
+If the potential client indicates that the maximum insurable basic salary should be greater than CHF 86'040, but the survivors benefits should not be insured, the question is asked whether the entire basic salary should be insured. If this is the case, Z-Plan 3 is recommended.
 
-If, on the other hand, the survivors benefits should be insured and employees earn less than the UVG maximum of CHF 148'200, the question is asked whether do you wish to insure higher retirement credits than 7%, 10%, 15%, 18% and thus provide purchasing potential for the employees. If so, the Chatbot recommends the U-BVG 2 plan. If the last question regarding higher retirement credits is answered with no, the pension fund recommends the U-BVG 1 plan.
+If, on the other hand, the survivors benefits should be insured and employees earn less than the UVG maximum of CHF 148'200, the question is asked whether it is wished to insure higher retirement credits than 7%, 10%, 15%, 18% and thus provide purchasing potential for the employees. If so, the Chatbot recommends the U-BVG 2 plan. If the last question regarding higher retirement credits is answered with no, the pension fund recommends the U-BVG 1 plan.
 
-If the basic solution should cover more than the minimum legal requirement, it asks whether the basic salary should be greater than the BVG minimum of CHF 86'040.- If this is also the case, the question is asked again whether survivors benefits should be insured. In this case, however, the answer is no, so that the next question clarifies whether the entire basic salary should be insured. Here, unlike for Z-Plan 3, the answer is no. This raises the question, if you wish to receive retirement credits in the amount of 5% or 10%. At 5%, Z-Plan 1 is recommended. For 10%, Z-Plan 2 is recommended.
+If the basic solution should cover more than the minimum legal requirement, it is asked whether the basic salary should be greater than the BVG minimum of CHF 86'040. If this is also the case, the question is asked again whether survivors benefits should be insured. In this case, however, the answer is no, so that the next question clarifies whether the entire basic salary should be insured. Here, unlike for Z-Plan 3, the answer is no. This raises the question, if you wish to receive retirement credits in the amount of 5% or 10%. At 5%, Z-Plan 1 is recommended. For 10%, Z-Plan 2 is recommended.
 
-The last two plans recommended are BVG 2 and BVG 3. If the client is not interested in a basic solution that does not go beyond the minimum legal requirements and the maximum insurable basic salary should not be greater than the BVG minimum of CHF 86'040, the next question occurs. The potential customer wish that the survivors benefits should be insured. The next and last question as whether the entire basic salary must be insured. If yes, the BVG 3 plan is recommended. If no, the BVG 2 plan is the most suitable.
+The last two plans recommended are BVG 2 and BVG 3. If the client is not interested in a basic solution that does not go beyond the minimum legal requirements and the maximum insurable basic salary should not be greater than the BVG minimum of CHF 86'040, the next question occurs. The potential customer wishes that the survivors benefits should be insured. The next and last question is whether the entire basic salary must be insured. If yes, the BVG 3 plan is recommended. If no, the BVG 2 plan is most suitable.
 
-At the end of this conservation with the customer through the chatbot, a link to the Google sheet is provided. The customer is then asked to enter all the required data. These data are needed for internal processes of the SCA pension fund (such as the check of acceptance guidelines and finally the creation of an offer). These internal processes have no direct connection to the pension plan determination and thus take place asynchronously. The customer is requested to transfer the output of the chatbot - the recommended pension plan - to the respective field in the referenced employee details sheet.
+At the end of this conservation with the customer through the chatbot, a link to the employee details sheet is provided. The customer is then asked to enter all the required data. These data are needed for internal processes of the SCA pension fund (such as the check of acceptance guidelines and finally the creation of an offer). These internal processes have no direct connection to the pension plan determination and thus take place asynchronously. The customer is requested to transfer the output of the chatbot - the recommended pension plan - to the respective field in the referenced employee details sheet.
 
 ![Chatbot](https://github.com/DigiBP/Gestellter/blob/0eabfc65216b77a046effd9093747f507a721472/Chatbot.PNG)
 
@@ -154,7 +154,7 @@ We decided to create a chat assistant using Voiceflow. Voiceflow offers conversa
 
 The structure of Voiceflow described above is shown below. It is clear that the text is not readable. The point is rather to show how the structure was represented in Voiceflow.
 
-![Structure Voice Flow](https://github.com/DigiBP/Gestellter/blob/master/Structure%20Voice%20Flow.JPG)
+![Structure Voiceflow](https://github.com/DigiBP/Gestellter/blob/master/Structure%20Voice%20Flow.JPG)
 
 
 ### Employee details sheet
@@ -162,34 +162,34 @@ A [Google sheet](https://docs.google.com/spreadsheets/d/1UbJIDbSVwGORuc2aGRxuiKV
 
 **Worksheet "Employee detail for quotation"**
 
-The first part of the sheet ("Questions about the company") is about the data from the customer that is needed for contacting. These are different fields respectively variables such as the company name and its address, the employee name and his/her contact details, questions whether the company is founded newly, the desired insurance start data as well as for which pension plan the quotation is for.
+The first part of the sheet ("Questions about the company") is about the data from the customer that is needed for contacting. These are different fields respectively variables such as the company name and its address, the employee name and his/her contact details, questions whether the company is founded newly, the desired insurance start data as well as for which pension plan the quotation is about.
 
 ![employee detail sheet header](https://github.com/DigiBP/Gestellter/blob/e6d7c68e915e6cd4970439808978ea768fbe1458/Employeedetailsforquotationrequest.PNG)
 
-In addition to the fields described above, the sheet contains further parameters that must be filled in so that the SCA pension fund can check the offer request. The section "employee details" contains all the relevant information about the workforce - from the data of birth to their annual salary. If there are any current absences due to illness, a separate table is forseen. The same applies for existing pension cases, for which a separate table is provided for each, so disability pension cases as well as old-age pension cases.
+In addition to the fields described above, the sheet contains further parameters that must be filled in so that the SCA pension fund can check the offer request. The section "employee details" contains all the relevant information about the workforce - from the data of birth to their annual salary. If there are any current absences due to illness, a separate table is foreseen. The same applies for existing pension cases, for which a separate table is provided for each, so disability pension cases as well as old-age pension cases.
 
 ![employee detail sheet part below](https://github.com/DigiBP/Gestellter/blob/master/employee%20details_part%20below.JPG)
 
-After filling in the requested information in the sheet employee details, the customer has the possibility to submit the form directly by pressing the button "submit offer request". By pressing the button an e-mail will be sent to offers.pksbv@outlook.com. The pension fund will then receive notification that a new request has been received. After clicking the button, the potential customer will receive a confirmation of receipt to the e-mail address he/she provided in the employee detail sheet. The text is as follows:
+After filling in the requested information in the sheet employee details, the customer has the possibility to submit the form directly by pressing the button "submit offer request". By clicking on this button, an e-mail is sent to the Outlook mail account of the pension fund which notifies the pension fund will that a new request has been received. After pressing the button, the potential customer receives a confirmation of receipt to the e-mail address he/she provided in the employee detail sheet. The text is as follows:
 
-![](https://github.com/DigiBP/Gestellter/blob/master/Screenshot%20new%20quotation%20request.JPG)
+![mail transmission confirmation to customer](https://github.com/DigiBP/Gestellter/blob/master/Screenshot%20new%20quotation%20request.JPG)
 
 The receipt of the request is documented in the Google Sheet (time stamp, e-mail address, company name). This is to serve the pension fund as an overview list of the requests received.
 
 ![button submit offer request](https://github.com/DigiBP/Gestellter/blob/c4eef68cab4a8929bef7152ca9260e4cefdd708e/Message.PNG)
 
-As part of the data are sensitive (especially personal employee data such as the salary or retirement assets), a hint is made that the SCA pensions fund guarantees data security and a confidential handling of the data.
+As part of the data are sensitive (especially personal employee data such as the salary or retirement assets), a hint is made that the SCA pension fund guarantees data security and a confidential handling of the data.
 
 
 **Worksheet "Acceptance_guidelines"**
 
-The second worksheet, containing several transformation calculations, is used in order to check the acceptance guidelines based on the employee data entered on the previous worksheet and helps interpreting the data. The centrepiece is the calculation of the proportion regarding the age structure. 
+The second worksheet, containing several transformation calculations, is used in order to check the acceptance guidelines based on the employee data entered on the previous worksheet and helps interpreting the data. The centrepiece is the calculation of the proportion regarding the age structure. As the acceptance  guidelines are not meant for the client, this sheet is normally hidden.
 
 The acceptance guidelines check whether a request for admission to the pension fund can be accepted or not. There are the categories "green", "orange" and "red". The ratio of pensioners and employees over 55 years of age to the remaining employees of a company is examined. The ratio of 1:4 (1 person to 4 active employees) must not be exceeded. So if less than 20% of the employees of a company are pensioners or 55+, the status "green" is assigned. If it is exactly 20%, the status changes to "orange" and if it is more than 20% of the workforce, the status is "red".
 
-Despite the "orange" or "red" status, employers have the option of being included in the pension fund. However, this requires a review by the manager, who can override the decision according to the acceptance criteria.
+Despite the "orange" or "red" status, employers have the option of being included in the pension fund. However, this requires a review by the manager who can override the decision according to the acceptance criteria.
 
-Inititally, we intended to create a DMN decision table to do so, but because of the complex calculation logic based on defined fields, we opted to incorporate the decision logic with the possible outcomes in a separare worksheet of the Google sheet and to transmit these colours (green, orange, red) by creating a Make scenario to the Camunda engine. Thereby, the check of the acceptance guidelines also takes place automatically.
+Inititally, we intended to create a DMN decision table to do so, but because of the complex calculation logic based on the defined fields, we opted to incorporate the decision logic with the possible outcomes in a separare worksheet of the Google sheet and to transmit these colours (green, orange or red) by creating a Make scenario to the Camunda engine. Thereby, the check of the acceptance guidelines takes place automatically.
 
 
 ### Sub-process "create and submit offer"
