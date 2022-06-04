@@ -201,7 +201,7 @@ If the offer request was approved by the pension fund manager, the respective is
 2.	The clerk sends the offer to customer.
 3.	After a certain period of time, the clerk checks whether the signed offer has been received.
 4.	If the signed offer was received, the affiliation contract is created by the clerk and sent to the customer.
-5.	If no signed offer was received, the customer is contacted in his or her preferred way (e-mail or phone). Accordingly, the customer is called, or an email is sent to the customer. For the latter mode, a service task has been set up (“send Email to customer”) which automatically sends a message to the customer via mail. Then, it is check whether the customer is still interested in receiving an offer. If this is not the case anymore, the case is closed. Otherwise, it is checked whether the customer wished adjustments to the offer. If this is the case, a new offer is created and the subprocess begins from scratch. If no modifications are desired, the clerk checks after some time whether the signed offer has been received.
+5.	If no signed offer was received, the customer is contacted in his or her preferred way (e-mail or phone). Accordingly, the customer is called, or an email is sent to the customer. For the latter mode, a service task has been set up (“send email to customer”) which automatically sends a message to the customer via mail. Then, it is check whether the customer is still interested in receiving an offer. If this is not the case anymore, the case is closed. Otherwise, it is checked whether the customer wished adjustments to the offer. If this is the case, a new offer is created and the subprocess begins from scratch. If no modifications are desired, the clerk checks after some time whether the signed offer has been received.
 
 
 
@@ -218,7 +218,12 @@ The pension fund recieves notification that a new request has been received. Aft
 
 ### Send email to customer
 
-The 
+![Sendemailtocustomer Make](https://github.com/DigiBP/Gestellter/blob/37a97da0ee758a14efc46de5fee24ae273b6f1d7/sendemailtocustomer_make.PNG)
+
+If some of the required information in the employee details sheet is missing and the preferred mode of contract from the customer is email, a make scenario that sends an email to the customer is automatically sent out. In order to personalise the email to a certain extent, the make scenario accesses the submitted Google sheet and takes from the entered email address of the customer as well as his or her title and name. Then an email is sent out informing the client that the sheet as submitted incomplete and additional information is required.
+
+![Sendemailtocustomer Make Mail](https://github.com/DigiBP/Gestellter/blob/37a97da0ee758a14efc46de5fee24ae273b6f1d7/sendemailtocustomer_make.PNG)
+
 
 ### Get acceptance status
 
