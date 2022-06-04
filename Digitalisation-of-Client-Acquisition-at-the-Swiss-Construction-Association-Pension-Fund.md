@@ -249,6 +249,10 @@ In the Acceptance Guideline 2nd Check sub-scenario, the process is again automat
 
 ![](https://github.com/DigiBP/Gestellter/blob/5f93b984f131ce20d14597ab59a24709aca2dddb/sendacceptancedocumentation_make.PNG)
 
+In the course of the "send acceptance documents" scenario, an email is automatically generated from the clerk to the manager, informing the latter about the new offer request which was received. In this mail, a link is provided to the respective sheet.
+
+Additionally, the result of both acceptance guidelines Checks are entered in the offer request sheet so that manager can access the most Important aspects at a glace in order to be able to finally check of the request can be approved or rejected
+
 
 ### Send documentation to clerk
 
