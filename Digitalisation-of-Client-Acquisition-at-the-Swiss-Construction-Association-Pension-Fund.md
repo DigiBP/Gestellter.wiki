@@ -306,16 +306,17 @@ This should result in an increase of process efficiency and in higher sales of t
 
 
 ## Artefacts, Applications and Accesses
-* Link to homepage: [Homepage](https://sites.google.com/d/17T7d9yWTEcHjgx9z0W_mvNM_6SzRd_8k/p/1Br9NP5OTh5-Ccfu2wCOR989GN19tVhEq/edit?authuser=1)
-* Link to chatbot (Voiceflow): [Chatbot](https://creator.voiceflow.com/prototype/628ec4efcd1de39bb6e5243e) 
-* Link to employee details (Google sheet): [Google sheet](https://docs.google.com/spreadsheets/d/1UbJIDbSVwGORuc2aGRxuiKVC9CMLmD1a2011K3id-RE/edit?usp=sharing)
-* Link to offer requests (Google sheet): [Google sheet](https://docs.google.com/spreadsheets/d/1bXkAe33YtTsxNop_JsTJp3HxmSBWpNskX34WGAUlPYE/edit#gid=0)
+* Link to Homepage: [Homepage](https://sites.google.com/d/17T7d9yWTEcHjgx9z0W_mvNM_6SzRd_8k/p/1Br9NP5OTh5-Ccfu2wCOR989GN19tVhEq/edit?authuser=1)
+* Link to Chatbot (Voiceflow): [Chatbot](https://creator.voiceflow.com/prototype/628ec4efcd1de39bb6e5243e) 
+* Link to Employee details (Google sheet): [Google sheet](https://docs.google.com/spreadsheets/d/1UbJIDbSVwGORuc2aGRxuiKVC9CMLmD1a2011K3id-RE/edit?usp=sharing)
+* Link to Offer requests (Google sheet): [Google sheet](https://docs.google.com/spreadsheets/d/1bXkAe33YtTsxNop_JsTJp3HxmSBWpNskX34WGAUlPYE/edit#gid=0)
 * Link to Camunda engine: [Camunda](https://digibp.herokuapp.com/camunda/app/welcome/default/#!/login)
 * Link to Make scenarios: [Make](https://eu1.make.com/67672/scenarios?folder=26279&tab=all) (folder "FINALS")
 * Link to As-is process: [As-is process](https://github.com/DigiBP/Gestellter/blob/master/Final%20As%20is%20process.png)
 * Link to To-be process: [To-be process](https://github.com/DigiBP/Gestellter/blob/48389524abab1d05c2b99aa890f1549c3ac3293f/To-be%20process.PNG)
 * Link to To-be process: [To-be sub-process](https://github.com/DigiBP/Gestellter/blob/05a9b8ae7fea351d925de51ed888f93d46f50982/To_be_subprocess.PNG)
 * Link to Value proposition canvas: [VPC](https://github.com/DigiBP/Gestellter/blob/c50058826d712b9c8d5b921f218efbddd9ce96f1/VPC.PNG)
+* Link to Account logins and Links: [Account logins and Links](https://github.com/DigiBP/Gestellter/blob/698a1d5bfbac392568243529c58a0b059c2086c2/Account%20Logins_Links.txt)
 * Link to presentation slides:
 * ...
 
