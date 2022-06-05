@@ -319,5 +319,5 @@ This should result in an increase of process efficiency and in higher sales of t
 * Link to Account logins and Links: [Account logins and Links](https://github.com/DigiBP/Gestellter/blob/698a1d5bfbac392568243529c58a0b059c2086c2/Account%20Logins_Links.txt)
 * Link to presentation slides:
 * ...
-
+3 Final BPMN models
 
