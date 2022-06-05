@@ -281,7 +281,7 @@ In this scenario, the client is informed about the negative decision regarding h
 
 The scenario is almost the same as the one called "Send email to customer" from the main process model. The only thing that is actually different is the content of the mail that is sent to the customer. 
 
-![mail_subprocess](https://github.com/DigiBP/Gestellter/blob/c6a3720b34381c16ec63ac3a66feb053ba78b049/mail_subprocess.PNG)
+![mail_subprocess](https://github.com/DigiBP/Gestellter/blob/d809602c6cf8fff6ffd3c32a59a18d3223e13cd5/mailtocustomer_subprocess.PNG)
 
 
 ## Further Comments
