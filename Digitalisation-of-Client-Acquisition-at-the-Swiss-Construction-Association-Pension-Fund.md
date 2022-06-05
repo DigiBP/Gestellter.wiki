@@ -213,7 +213,7 @@ If the offer request has been approved by the pension fund manager, a correspond
 
 ![Starting process Make](https://github.com/DigiBP/Gestellter/blob/master/Starting%20Process_Make.png)
 
-The pension fund recieves notification that a new request has been received. After clicking the button, the potential customer will receive a confirmation of receipt to the e-mail address he/she provided in the employee detail sheet. The receipt of the request is documented in the Google Sheet (time stamp, e-mail address, company name, text).This is to serve the pension fund as an overview list of the requests received.
+The pension fund recieves a notification that a new request has been received as soon as a user has clicked on the button "submit offer request" in the employee details sheet. At the same time, the potential customer receives a confirmation of receipt to the e-mail address he/she provided in the employee detail sheet. The receipt of request is documented in the Google Sheet (time stamp, e-mail address, company name, text). This is to serve the pension fund as an overview list of the requests received.
 
 ![](https://github.com/DigiBP/Gestellter/blob/master/screenshot%20offer%20request.JPG)
 
