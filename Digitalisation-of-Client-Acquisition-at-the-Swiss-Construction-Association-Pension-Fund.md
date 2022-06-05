@@ -314,6 +314,7 @@ This should result in an increase of process efficiency and in higher sales of t
 * Link to Make scenarios: [Make](https://eu1.make.com/67672/scenarios?folder=26279&tab=all) (folder "FINALS")
 * Link to As-is process: [As-is process](https://github.com/DigiBP/Gestellter/blob/master/Final%20As%20is%20process.png)
 * Link to To-be process: [To-be process](https://github.com/DigiBP/Gestellter/blob/48389524abab1d05c2b99aa890f1549c3ac3293f/To-be%20process.PNG)
+* Link to To-be process: [To-be sub-process](https://github.com/DigiBP/Gestellter/blob/05a9b8ae7fea351d925de51ed888f93d46f50982/To_be_subprocess.PNG)
 * Link to Value proposition canvas: [VPC](https://github.com/DigiBP/Gestellter/blob/c50058826d712b9c8d5b921f218efbddd9ce96f1/VPC.PNG)
 * Link to presentation slides:
 * ...
