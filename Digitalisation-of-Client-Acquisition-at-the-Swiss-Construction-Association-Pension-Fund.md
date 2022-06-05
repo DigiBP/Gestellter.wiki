@@ -273,7 +273,7 @@ From the SCA pension fund manager's personal Outlook mail account, an e-mail is 
 
 In this scenario, the client is informed about the negative decision regarding his/her request to join the pension fund. As soon as the task "Document decision" is executed by the clerk, the scenario "inform customer about negative decision" is activated via webhook. The information whether the customer receives a positive or a negative decision is stored in the file "offer request" in the column "Justification" by the manager. The scenario pulls the columns E9-G9 and H10 which contains the title and the last name. Further on that, the customers e-Mail address is also extracted from the file. Thus, the decision e-mail can be sent personalised. However, the content of the e-mail is standardised and looks like this: 
 
-![](https://github.com/DigiBP/Gestellter/blob/master/Absage.JPG)
+![Rejection](https://github.com/DigiBP/Gestellter/blob/master/Absage.JPG)
 
 
 ### Sub-process (send email to customer)
