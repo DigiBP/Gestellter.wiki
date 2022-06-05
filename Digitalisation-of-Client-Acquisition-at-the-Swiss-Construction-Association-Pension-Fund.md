@@ -312,7 +312,7 @@ This should result in an increase of process efficiency and in higher sales of t
 ## Conclusion
 By changing the customer acquisition process, not only the customer experience and service will be improved, but also the efficiency and the potential for new customer acquisition will be increased. In addition, error potentials in the calculation of the acceptance guidelines will be eliminated, which means that no more customers will be wrongly rejected. As a result, the pension fund's income is increased. 
 
-The next step in improving the customer acquisition process would be to set up an online calculator and create online offers in the new customer portal. 
+Besides the aspects mentioned in the chapters "Accompanying Measures" and "Limatation and ideas for further development", the next step for improvement would be the implementation of an online calculator and the online offer creation in a "New Customer Web Portal".  
 
 ## Artefacts, Applications and Accesses
 * Link to Homepage: [Homepage](https://sites.google.com/d/17T7d9yWTEcHjgx9z0W_mvNM_6SzRd_8k/p/1Br9NP5OTh5-Ccfu2wCOR989GN19tVhEq/edit?authuser=1)
