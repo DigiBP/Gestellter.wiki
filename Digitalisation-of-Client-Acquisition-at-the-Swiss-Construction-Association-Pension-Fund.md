@@ -158,11 +158,11 @@ The structure of Voiceflow described above is shown below. It is clear that the 
 
 
 ### Employee details sheet
-A [Google sheet](https://docs.google.com/spreadsheets/d/1UbJIDbSVwGORuc2aGRxuiKVC9CMLmD1a2011K3id-RE/edit#gid=0) for entering the employee details for a quotation request has been set up.
+A [Google sheet](https://docs.google.com/spreadsheets/d/1UbJIDbSVwGORuc2aGRxuiKVC9CMLmD1a2011K3id-RE/edit#gid=0) for entering the employee details for a quotation request has been set up
 
 **Worksheet "Employee detail for quotation"**
 
-The first part of the sheet ("Questions about the company") is about the data from the customer that is needed for contacting. These are different fields respectively variables such as the company name and its address, the employee name and his/her contact details, questions whether the company is founded newly, the desired insurance start data as well as for which pension plan the quotation is about.
+The first part of the sheet ("Questions about the company") is about the data from the customer that is needed for contacting. The customer is asked to fill in all boxes marked in light green. These are different fields respectively variables such as the company name and its address, the employee name and his/her contact details, questions whether the company is founded newly, the desired insurance start data as well as for which pension plan the quotation is about.
 
 ![employee detail sheet header](https://github.com/DigiBP/Gestellter/blob/e6d7c68e915e6cd4970439808978ea768fbe1458/Employeedetailsforquotationrequest.PNG)
 
