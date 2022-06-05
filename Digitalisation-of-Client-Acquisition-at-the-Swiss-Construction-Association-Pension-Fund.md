@@ -303,7 +303,6 @@ This should result in an increase of process efficiency and in higher sales of t
 * Due to restrictions with Voiceflow, the presentation of the chatbot on the homepage does not appear in a very user-friendly form. In the future, it could be developed further so that the chatbot sign pops up automatically at the bottom right and so it is not anymore the customer who has to initialise the conversation.
 
 ## Conclusion
-Sub-processes are not detailed further on.
 
 
 ## Artefacts, Applications and Accesses
