@@ -228,7 +228,7 @@ At the same time, the potential customer receives a confirmation of receipt to t
 
 If some of the required information in the employee details sheet is missing and the preferred mode of contact from the customer is e-mail, a Make scenario that sends an e-mail to the customer is automatically executed. In order to personalise the e-mail to a certain extent, the Make scenario accesses the submitted Google sheet and takes from there the entered e-mail address of the customer as well as his or her title and name. Then, an e-mail is sent out informing the client that the sheet submitted is incomplete and additional information are required.
 
-![Sendemailtocustomer Make Mail](https://github.com/DigiBP/Gestellter/blob/10a5f94adbabc183dd0a09b70a475f6c73957463/sendemailtocustomer_makemail.PNG)
+![Sendemailtocustomer Make Mail](https://github.com/DigiBP/Gestellter/blob/e912efcb35d225a73d98299b53a864c9da4e1685/InfoIncomplete.PNG)
 
 
 ### Get acceptance status
