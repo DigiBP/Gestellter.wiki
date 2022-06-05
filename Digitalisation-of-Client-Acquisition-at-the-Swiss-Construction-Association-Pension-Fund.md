@@ -222,7 +222,7 @@ The pension fund recieves notification that a new request has been received. Aft
 
 ![Sendemailtocustomer Make](https://github.com/DigiBP/Gestellter/blob/37a97da0ee758a14efc46de5fee24ae273b6f1d7/sendemailtocustomer_make.PNG)
 
-If some of the required information in the employee details sheet is missing and the preferred mode of contract from the customer is email, a make scenario that sends an email to the customer is automatically sent out. In order to personalise the email to a certain extent, the make scenario accesses the submitted Google sheet and takes from the entered email address of the customer as well as his or her title and name. Then an email is sent out informing the client that the sheet as submitted incomplete and additional information is required.
+If some of the required information in the employee details sheet is missing and the preferred mode of contact from the customer is email, a make scenario that sends an email to the customer is automatically sent out. In order to personalise the email to a certain extent, the make scenario accesses the submitted Google sheet and takes from the entered email address of the customer as well as his or her title and name. Then an email is sent out informing the client that the sheet as submitted incomplete and additional information is required.
 
 ![Sendemailtocustomer Make Mail](https://github.com/DigiBP/Gestellter/blob/10a5f94adbabc183dd0a09b70a475f6c73957463/sendemailtocustomer_makemail.PNG)
 
@@ -279,7 +279,7 @@ In this scenario, the client is informed about the negative decision regarding h
 
 ![Subprocess Make scenario](https://github.com/DigiBP/Gestellter/blob/b32ffc88ef7b867530d3512657a3ab3a4df47279/subprocess_make.PNG)
 
-The scenario is almost the same as the one called "Send email to customer" from the main process model. The only thing that is actually different is the content of the mail that is sent to the customer. 
+The scenario is almost the same as the one called "Send email to customer" from the main process model (see above). The only thing that is actually different is the content of the mail that is sent to the customer. A follow-up e-mail is sent out after a certain time if no signed offer has been received and his or her preferred mode contact is e-mail.
 
 ![mail_subprocess](https://github.com/DigiBP/Gestellter/blob/d809602c6cf8fff6ffd3c32a59a18d3223e13cd5/mailtocustomer_subprocess.PNG)
 
