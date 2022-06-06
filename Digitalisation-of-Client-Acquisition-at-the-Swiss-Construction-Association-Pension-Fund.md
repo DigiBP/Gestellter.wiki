@@ -222,6 +222,7 @@ If the offer request has been approved by the pension fund manager, a correspond
 The pension fund recieves a notification that a new request has been received as soon as a user has clicked on the button "submit offer request" in the employee details sheet. This e-mail is generated since behind the button, the following app script is executed:
 
 ![Starting process Make](https://github.com/DigiBP/Gestellter/blob/7f5cb9271d2aef90ceb970ab91d2055d49a31bed/Excelscript.PNG)
+![New quotation request](https://github.com/DigiBP/Gestellter/blob/fbabbd74908124f994ccd9ff191a9f82e3ea8d92/Newquotationrequest.PNG)
 
 At the same time, the potential customer receives a confirmation of receipt to the e-mail address he/she provided in the employee detail sheet.
 
