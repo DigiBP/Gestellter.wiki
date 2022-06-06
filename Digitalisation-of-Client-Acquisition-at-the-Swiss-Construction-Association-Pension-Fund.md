@@ -246,7 +246,7 @@ If some of the required information in the employee details sheet is missing and
 
 ![](https://github.com/DigiBP/Gestellter/blob/master/Get%20acceptance%20status.JPG)
 
-The webhook triggers the process automatically and continuously checks whether new requests have been received in the e-mail account, which must be checked for acceptance status. As soon as the webhook recognizes a new email, the calculated status is extracted from cell A16 (status "green", "orange", "red") in the stored file "Acceptance Guidelines" for the first check. When the first check results in a status "orange" or "red", a second check must be fullfilled. Regardless of whether a second check has to be performed or not, the statuses are sent to the manager for the final check.
+The webhook triggers the process automatically and continuously checks whether new requests have been received in the e-mail account, which must be checked for acceptance status. As soon as the webhook recognizes a new email, the calculated status is extracted from cell A16 (status "green", "orange", "red") in the stored file "Acceptance Guidelines" for the first check. When the first check results in a status "orange" or "red", a second check must be fullfilled.
 
 ![](https://github.com/DigiBP/Gestellter/blob/master/acceptance%20status1.JPG)
 
@@ -256,7 +256,7 @@ The webhook triggers the process automatically and continuously checks whether n
 
 ![](https://github.com/DigiBP/Gestellter/blob/73aa1ab821825a879502ad26dedbe27845d98fdc/performsecondacceptancerating_make.PNG)
 
-In the Acceptance Guideline 2nd Check sub-scenario, the process is again automatically triggered if the first check produces the result "orange" or "red" status. Then, in the file "Acceptance Guideline", the calculation regarding the 2nd check is made (formulas are stored in the Excel sheet "Acceptance criteria"). The results are displayed in the Camunda Engine "Show acceptance status". For the second check, the line C16 (result second check) is taken from the Excel file "Acceptance Guidelines".
+In the Acceptance Guideline 2nd Check sub-scenario, the process is again automatically triggered if the first check produces the result "orange" or "red" status. Then, in the file "Acceptance Guideline", the calculation regarding the 2nd check is made (formulas are stored in the Excel sheet "Acceptance criteria"). For the second check, the result is displayed in the line C16 (result second check) in the Excel file "Acceptance Guidelines". Regardless of whether a second check has to be performed or not, the statuses are sent to the manager for the final check.
 
 
 ### Send acceptance documents
