@@ -289,6 +289,7 @@ In this scenario, the client is informed about the negative decision regarding h
 
 ![Rejection](https://github.com/DigiBP/Gestellter/blob/master/Absage.JPG)
 
+If the decision is positive, the sub-process "create and submit offer" is initiated.
 
 ### Sub-process (send email to customer)
 
