@@ -225,7 +225,7 @@ At the same time, the potential customer receives a confirmation of receipt to t
 
 The receipt of request is documented in the Google Sheet (time stamp, e-mail address, company name, text). This is to serve the pension fund as an overview list of the requests received.
 
-![](https://github.com/DigiBP/Gestellter/blob/master/screenshot%20offer%20request.JPG)
+![screenshot offer request](https://github.com/DigiBP/Gestellter/blob/master/Offer%20request_original.JPG)
 
 
 ### Send email to customer
