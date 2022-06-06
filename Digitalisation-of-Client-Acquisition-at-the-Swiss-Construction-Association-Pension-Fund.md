@@ -45,14 +45,14 @@ However, if the acceptance guidelines are not met (“orange” or “red” lig
 ### Potential for digitalisation
 Based on the practical experience and the modelled as-is process, some digitalisation potential has been identified. These digitalisation opportunities can be roughly described as follows:
 
-* _Chatbot_: An assistant in the form of a chatbot is to be set up (at the beginning of the process as a trigger for all the subsequent steps) in order to address the website visitor directly and help him/her find information. This should lead to an interactive dialogue (effective, proactive customer communication). It also includes questions regarding the determination of the appropriate pension plan for the client - a central element in the offering process. The chatbot is based on a branched question catalogue with predefined answer options for automated decision-making and the finding of a suitable pension plan. With the chatbot, we seek to automate the process of client acquisation.
+* _Chatbot_: An assistant in the form of a chatbot is to be set up (at the beginning of the process as a trigger for all the subsequent steps) in order to address the website visitor directly and help him/her find information. This should lead to an interactive dialogue (effective, proactive customer communication). It includes questions regarding the determination of the appropriate pension plan for the client - a central element in the offering process. The chatbot is based on a branched question catalogue with predefined answer options for automated decision-making and the finding of a suitable pension plan.
 * _Google sheet_: The relevant data from the interaction with the client via the chatbot (customer contact details, pension plan, policy inception, etc.) is to be stored in a Google sheet which is linked to the company's own database for the further process around the preparation of the offer. This also applies to the employee data, which is entered in a form.
-* _Decision tables_: The pension fund has defined certain acceptance guidelines under which criteria and conditions the company is willing to submit an offer to a potential new policyholder. This logic is going to be depicted in a corresponding decision table for an automatic processing and decision-making if these criteria are fulfilled. The processing of the data entered in the form is calculated in the background and converted into the required format.
+* _Decision tables_: The pension fund has defined certain acceptance guidelines under which criteria and conditions the company is willing to submit an offer to a potential new policyholder. This logic is going to be depicted in a corresponding decision table for an automatic processing and decision-making if these criteria are fulfilled. The processing of the data entered in the sheet is calculated in the background and converted into the required format.
 
 The above mentioned improvements have resulted in the following:
-*The customer experience and service have been improved. 
-*Lead times are shortened and the risk of errors is reduced.
-*The potential for acquiring new customers is increased. 
+* The customer experience and service have been improved. 
+* Lead times are shortened and the risk of errors is reduced.
+* The potential for acquiring new customers is increased. 
 
 
 ## Value Proposition Canvas
@@ -315,9 +315,9 @@ This should result in an increase of process efficiency and in higher sales of t
 * Due to restrictions with Voiceflow, the presentation of the chatbot on the homepage does not appear in a very user-friendly form. In the future, it could be developed further so that the chatbot sign pops up automatically at the bottom right and so it is not anymore the customer who has to initialise the conversation.
 
 ## Conclusion
-By changing the customer acquisition process, not only the customer experience and service will be improved, but also the efficiency and the potential for new customer acquisition will be increased. In addition, error potentials in the calculation of the acceptance guidelines will be eliminated, which means that no more customers will be wrongly rejected. As a result, the pension fund's income is increased. 
+By modifying the customer acquisition process, not only the customer experience and service will be improved, but also the efficiency and the potential for new customer acquisition will be increased. In addition, error potentials in the calculation of the acceptance guidelines will be eliminated, which means that customers will be no more wrongly rejected. As a result, the pension fund's income will increase. 
 
-Besides the aspects mentioned in the chapters "Accompanying Measures" and "Limatation and ideas for further development", the next step for improvement would be the implementation of an online calculator and the online offer creation in a "New Customer Web Portal".  
+Besides the aspects mentioned in the sections "Accompanying Measures" and "Limitations  and ideas for further development", the next step for improvement would be the implementation of an online calculator and the online offer creation in a "New Customer Web Portal".
 
 ## Artefacts, Applications and Accesses
 * Link to Homepage: [Homepage](https://sites.google.com/d/17T7d9yWTEcHjgx9z0W_mvNM_6SzRd_8k/p/1Br9NP5OTh5-Ccfu2wCOR989GN19tVhEq/edit?authuser=1)
