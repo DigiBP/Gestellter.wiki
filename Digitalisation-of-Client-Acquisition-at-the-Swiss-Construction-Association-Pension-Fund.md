@@ -125,7 +125,20 @@ From an economic perspective, the to-beprocess created brings several advantages
 
 Through the integration of the chatbot, the customer can find out about the pension fund offers that are suitable for him or her whenever he or she has time. The opening hours of the pension fund from 08:00 to 11:45 and 13:30 to 16:30 o'clock in the evening overlap with the working hours of the construction companies. With the newly implemented possibility, enquiries can also be made easily and conveniently in the evening or at the weekend.
 
-### Additional platforms
+### Sub-process "Create and submit offer"
+
+![Subprocess](https://github.com/DigiBP/Gestellter/blob/1a182bf8644013690a8b82476f929a65d04c52a4/To_be_subprocess.PNG)
+
+If the offer request has been approved by the pension fund manager, a corresponding offer is created and submitted to the customer. The «create and submit offer» task is a sub-process which is modelled as call activity. As soon as the instance (i.e. token) reaches this task, the sub-process is called. The different activities are all performed by the clerk. The sub-process is mainly of exemplary character and presented in an abstracted form. It is assumed that the sending of the offer as well as the affiliation contract takes place physhically via post which is why no service task is foreseen for these two work steps. Coarsely described, the sub-process consists of the following steps:
+1.	The clerk creates an individual offer for the customer according to the available information from the offer request.
+2.	The clerk sends the offer to the customer.
+3.	After a certain period of time, the clerk checks whether the signed offer has been received.
+4.	If the signed offer has been received, the affiliation contract is created by the clerk and sent to the customer. Then, the client acquisiton process ends.
+5.	If no signed offer has been received, the customer is contacted in his or her preferred way (e-mail or phone). Accordingly, the customer is called or an e-mail is sent to the customer. The phone number respectively e-mail address from the offer request is used for this. For the latter mode, a service task has been set up (“send email to customer”) which automatically sends a message to the customer via mail (for further details, see description of corresponding Make scenario below). Then, it is checked whether the customer is still interested in receiving an offer. If this is not the case anymore, the case is closed. Otherwise, it is checked whether the customer wishes adjustments to be made to the offer. If this is the case, a new offer is created and the sub-process begins again from scratch. If no modifications are desired, the clerk checks after some time whether the signed offer has been received and the process starts again as described (beginning of work step 5).
+
+[Demonstration sub-process (uncommented video)](https://github.com/DigiBP/Gestellter/blob/c8b55fe262913870d38f37fb6573fb548f65f9e3/Subprocess_demonstration.webm)
+
+### Platforms
 #### Website
 The created [website](https://sites.google.com/d/17T7d9yWTEcHjgx9z0W_mvNM_6SzRd_8k/p/1Br9NP5OTh5-Ccfu2wCOR989GN19tVhEq/edit?authuser=1) only contains one single tab which is directly related to the main purpose of the outlined project: the chatbot functionality which triggers the subsequent process steps.
 
@@ -198,23 +211,7 @@ Despite the "orange" or "red" status, employers have the option of being include
 Inititally, we intended to create a DMN decision table to do so, but because of the complex calculation logic based on the defined fields, we opted to incorporate the decision logic with the possible outcomes in a separare worksheet of the Google sheet and to transmit these colours (green, orange or red) by creating a Make scenario to the Camunda engine. Thereby, the check of the acceptance guidelines takes place automatically.
 
 
-### Sub-process "Create and submit offer"
-
-![Subprocess](https://github.com/DigiBP/Gestellter/blob/1a182bf8644013690a8b82476f929a65d04c52a4/To_be_subprocess.PNG)
-
-If the offer request has been approved by the pension fund manager, a corresponding offer is created and submitted to the customer. The «create and submit offer» task is a sub-process which is modelled as call activity. As soon as the instance (i.e. token) reaches this task, the sub-process is called. The different activities are all performed by the clerk. The sub-process is mainly of exemplary character and presented in an abstracted form. It is assumed that the sending of the offer as well as the affiliation contract takes place physhically via post which is why no service task is foreseen for these two work steps. Coarsely described, the sub-process consists of the following steps:
-1.	The clerk creates an individual offer for the customer according to the available information from the offer request.
-2.	The clerk sends the offer to the customer.
-3.	After a certain period of time, the clerk checks whether the signed offer has been received.
-4.	If the signed offer has been received, the affiliation contract is created by the clerk and sent to the customer. Then, the client acquisiton process ends.
-5.	If no signed offer has been received, the customer is contacted in his or her preferred way (e-mail or phone). Accordingly, the customer is called or an e-mail is sent to the customer. The phone number respectively e-mail address from the offer request is used for this. For the latter mode, a service task has been set up (“send email to customer”) which automatically sends a message to the customer via mail (for further details, see description of corresponding Make scenario below). Then, it is checked whether the customer is still interested in receiving an offer. If this is not the case anymore, the case is closed. Otherwise, it is checked whether the customer wishes adjustments to be made to the offer. If this is the case, a new offer is created and the sub-process begins again from scratch. If no modifications are desired, the clerk checks after some time whether the signed offer has been received and the process starts again as described (beginning of work step 5).
-
-[Demonstration sub-process (uncommented video)](https://github.com/DigiBP/Gestellter/blob/c8b55fe262913870d38f37fb6573fb548f65f9e3/Subprocess_demonstration.webm)
-
-
 ## Service Integration
-
-
 ### Start process ("Offer request received")
 
 ![Starting process Make](https://github.com/DigiBP/Gestellter/blob/master/Starting%20Process_Make.png)
