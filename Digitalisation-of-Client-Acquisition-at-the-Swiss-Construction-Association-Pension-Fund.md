@@ -202,9 +202,9 @@ As part of the data are sensitive (especially personal employee data such as the
 
 The second worksheet, containing several transformation calculations, is used in order to check the acceptance guidelines based on the employee data entered on the previous worksheet and helps interpreting the data. The centrepiece is the calculation of the proportion regarding the age structure. As the acceptance  guidelines are not meant for the client, this sheet is normally hidden.
 
-The acceptance guidelines check whether a request for admission to the pension fund can be accepted or not. There are the categories "green", "orange" and "red". For the first acceptance check, the ratio of pensioners and employees over 55 years of age to the remaining employees of a company is examined. The ratio of 1:5 (1 person to 5 active employees) must not be exceeded. So if less than 20% of the employees of a company are pensioners or 55+, the status "green" is assigned. If it is exactly 20%, the status changes to "orange" and if it is more than 20% of the workforce, the status is "red".
-
-The second check examines how many employees are between 30 and 45 years old. If it is more than 25%, the status "green" is assigned. If it is exactly 25%, then the second check is set to the status "orange". If it is less than 25%, then the status is "red".
+The acceptance guidelines check whether a request for admission to the pension fund can be accepted or not. There are the categories "green", "orange" and "red".
+* For the first acceptance check, the ratio of pensioners and employees over 55 years of age to the remaining employees of a company is examined. The ratio of 1:5 (1 person to 5 active employees) must not be exceeded. So if less than 20% of the employees of a company are pensioners or 55+, the status "green" is assigned. If it is exactly 20%, the status changes to "orange" and if it is more than 20% of the workforce, the status is "red".
+* The second check examines how many employees are between 30 and 45 years old. If it is more than 25%, the status "green" is assigned. If it is exactly 25%, then the second check is set to the status "orange". If it is less than 25%, the status is "red".
 
 Despite the "orange" or "red" status, employers have the option of being included in the pension fund. However, this requires a review by the manager who can override the decision according to the acceptance criteria.
 
