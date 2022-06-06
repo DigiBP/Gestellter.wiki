@@ -139,6 +139,9 @@ If the offer request has been approved by the pension fund manager, a correspond
 [Demonstration sub-process (uncommented video)](https://github.com/DigiBP/Gestellter/blob/c8b55fe262913870d38f37fb6573fb548f65f9e3/Subprocess_demonstration.webm)
 
 ### Platforms
+
+In this section, the different platforms used in the context of our project are shortly described. Additionally, we created different form fields in the Camunda Modeler which are then displayed for the respective actor in the Camunda Engine. These form fields are consequently also specified in the different Make scenarios. We do not elaborate on these at this point, but make reference to the demonstration video.
+
 #### Website
 The created [website](https://sites.google.com/d/17T7d9yWTEcHjgx9z0W_mvNM_6SzRd_8k/p/1Br9NP5OTh5-Ccfu2wCOR989GN19tVhEq/edit?authuser=1) only contains one single tab which is directly related to the main purpose of the outlined project: the chatbot functionality which triggers the subsequent process steps.
 
