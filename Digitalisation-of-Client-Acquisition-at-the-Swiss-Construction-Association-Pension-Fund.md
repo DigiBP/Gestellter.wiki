@@ -331,7 +331,7 @@ Besides the aspects mentioned in the sections "Accompanying Measures" and "Limit
 * Link to To-be process: [To-be sub-process](https://github.com/DigiBP/Gestellter/blob/05a9b8ae7fea351d925de51ed888f93d46f50982/To_be_subprocess.PNG)
 * Link to Value proposition canvas: [VPC](https://github.com/DigiBP/Gestellter/blob/c50058826d712b9c8d5b921f218efbddd9ce96f1/VPC.PNG)
 * Link to Account logins and Links: [Account logins and Links](https://github.com/DigiBP/Gestellter/blob/698a1d5bfbac392568243529c58a0b059c2086c2/Account%20Logins_Links.txt)
-* Link to presentation slides: [presentation slides] (https://github.com/DigiBP/Gestellter/blob/d578c4a5999483f4c452068ae0a607cc20303311)/DigiBP_GroupProject_TeamGestellter_Final1.2.pptx
+* Link to presentation slides: [presentation slides](https://github.com/DigiBP/Gestellter/blob/d578c4a5999483f4c452068ae0a607cc20303311/DigiBP_GroupProject_TeamGestellter_Final1.2.pptx)
 * Link to demonstration videos: [Main Process](https://github.com/DigiBP/Gestellter/blob/8649ed4a15c285d05097935f9ac65060e3d39941/videopresentation2_hJKsbZcA.mp4), [Sub-process](https://github.com/DigiBP/Gestellter/blob/c8b55fe262913870d38f37fb6573fb548f65f9e3/Subprocess_demonstration.webm)
 * Link to BPMN models: [As-is model](https://github.com/DigiBP/Gestellter/blob/8fb43a140f4e5a49c8c8356a2390cfa7e1a7e60f/IS%20process%20offer%20creation_FINAL_05.06.2022.bpmn), [To-be model main process](https://github.com/DigiBP/Gestellter/blob/cafac1071a8e9e262b2133e2184a3cb1d0daa558/To-be_process_final_version%20(1).bpmn), [To-be model sub-process](https://github.com/DigiBP/Gestellter/blob/cafac1071a8e9e262b2133e2184a3cb1d0daa558/Subprocess_finalversion1.bpmn)
 
