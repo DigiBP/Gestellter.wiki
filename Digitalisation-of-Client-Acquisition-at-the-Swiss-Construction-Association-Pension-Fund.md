@@ -54,7 +54,6 @@ The above mentioned improvements have resulted in the following:
 * Lead times are shortened and the risk of errors is reduced.
 * The potential for acquiring new customers is increased. 
 
-
 ## Value Proposition Canvas
 The value proposition canvas is a tool for the definition of the solutions to be offered to customers. It consists of two parts: on the right side, the customer profile – customer segment – with the customer jobs, pains and gains; and on the left side, the value map – value proposition – with the products and services, gain creators and pain relievers.
 
@@ -335,7 +334,6 @@ Besides the aspects mentioned in the sections "Accompanying Measures" and "Limit
 * Link to Value proposition canvas: [VPC](https://github.com/DigiBP/Gestellter/blob/c50058826d712b9c8d5b921f218efbddd9ce96f1/VPC.PNG)
 * Link to Account logins and Links: [Account logins and Links](https://github.com/DigiBP/Gestellter/blob/698a1d5bfbac392568243529c58a0b059c2086c2/Account%20Logins_Links.txt)
 * Link to presentation slides:
-* Link to demonstration videos: [Main process](), [Sub-process](https://github.com/DigiBP/Gestellter/blob/c8b55fe262913870d38f37fb6573fb548f65f9e3/Subprocess_demonstration.webm)
-**
+* Link to demonstration videos: EINFÜGEN[Main process](), [Sub-process](https://github.com/DigiBP/Gestellter/blob/c8b55fe262913870d38f37fb6573fb548f65f9e3/Subprocess_demonstration.webm)
 * Link to BPMN models: [As-is model](https://github.com/DigiBP/Gestellter/blob/8fb43a140f4e5a49c8c8356a2390cfa7e1a7e60f/IS%20process%20offer%20creation_FINAL_05.06.2022.bpmn), [To-be model main process](https://github.com/DigiBP/Gestellter/blob/cafac1071a8e9e262b2133e2184a3cb1d0daa558/To-be_process_final_version%20(1).bpmn), [To-be model sub-process](https://github.com/DigiBP/Gestellter/blob/cafac1071a8e9e262b2133e2184a3cb1d0daa558/Subprocess_finalversion1.bpmn)
 
