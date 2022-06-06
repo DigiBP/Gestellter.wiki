@@ -322,7 +322,7 @@ Besides the aspects mentioned in the chapters "Accompanying Measures" and "Limat
 * Link to Offer requests (Google sheet): [Google sheet](https://docs.google.com/spreadsheets/d/1bXkAe33YtTsxNop_JsTJp3HxmSBWpNskX34WGAUlPYE/edit#gid=0)
 * Link to Camunda engine: [Camunda](https://digibp.herokuapp.com/camunda/app/welcome/default/#!/login)
 * Link to Make scenarios: [Make](https://eu1.make.com/67672/scenarios?folder=26279&tab=all) (folder "FINALS")
-* Link to As-is process: [As is process](https://github.com/DigiBP/Gestellter/blob/master/AS_IS_Final_06.06.2022.JPG)
+* Link to As-is process: [As is process](https://github.com/DigiBP/Gestellter/blob/7968cce87946ea81b7d04a51e89ff23f14f25edf/AS_IS_Final_06.06.2022.JPG)
 * Link to To-be process: [To-be process](https://github.com/DigiBP/Gestellter/blob/48389524abab1d05c2b99aa890f1549c3ac3293f/To-be%20process.PNG)
 * Link to To-be process: [To-be sub-process](https://github.com/DigiBP/Gestellter/blob/05a9b8ae7fea351d925de51ed888f93d46f50982/To_be_subprocess.PNG)
 * Link to Value proposition canvas: [VPC](https://github.com/DigiBP/Gestellter/blob/c50058826d712b9c8d5b921f218efbddd9ce96f1/VPC.PNG)
