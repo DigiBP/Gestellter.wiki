@@ -30,7 +30,6 @@ Two parties are involved in the outlined process: on the one hand the customer w
 
 ![As is process](https://github.com/DigiBP/Gestellter/blob/master/AS_IS_Final_06.06.2022.JPG)
 
-
 Currently, the process starts with a request for a quote from the customer, which can be made via different channels (email, telephone, contact form on the website, post). Mainly the e-mail channel is used. An employee of the SCA pension fund then contacts the customer and presents the range of pension plans. If the customer does not show interest in an offer afterwards, the feedback cycle takes place and the acquisation process is closed. In the optimal case, however, interest in an offer can be aroused. Then, various documents are requested from the customer in order to continue the process (e.g. claims experience with previous insurer, employee details such as national insurance number, salary and age, etc.). In most cases, these documents must be requested by the customer from their previous insurer or downloaded from a customer portal, which takes some time. The SCA employee therefore enters a pending item to track the reception of the required documents (deadline of 14 days).
 
 After this period, when the requirements have not been provided, the customer is contacted where he/she is asked about the status and the interest is clarified. If this is no longer the case, the feedback cycle takes place. If, however, the customer is still interested, the business case is rescheduled with a deadline of 10 days.
@@ -126,7 +125,8 @@ From an economic perspective, the to-beprocess created brings several advantages
 
 Through the integration of the chatbot, the customer can find out about the pension fund offers that are suitable for him or her whenever he or she has time. The opening hours of the pension fund from 08:00 to 11:45 and 13:30 to 16:30 o'clock in the evening overlap with the working hours of the construction companies. With the newly implemented possibility, enquiries can also be made easily and conveniently in the evening or at the weekend.
 
-### Website
+### Additional platforms
+#### Website
 The created [website](https://sites.google.com/d/17T7d9yWTEcHjgx9z0W_mvNM_6SzRd_8k/p/1Br9NP5OTh5-Ccfu2wCOR989GN19tVhEq/edit?authuser=1) only contains one single tab which is directly related to the main purpose of the outlined project: the chatbot functionality which triggers the subsequent process steps.
 
 Interested customers can get a first impression of the different pension plan offered by the SCA pension fund on the website. In addition, they have the opportunity to find the right product for them directly with the integrated chatbot at the bottom of the page.
@@ -135,7 +135,7 @@ On the website, nine different pension plans are presented. For the sake of simp
 
 It is conceivable that the created website would replace the [pension plans tab](https://www.pensionskasse-sbv.ch/de/vorsorgeplaene.html) on the current homepage.
 
-### Chatbot
+#### Chatbot
 Mainly for the purpose of assisting the user in the determination of the suitable pension plan, a [conversational interface](https://creator.voiceflow.com/prototype/628ec4efcd1de39bb6e5243e) was used. First, we thought of using a DMN decision table to do so, but a Chatbot seemed to be more appropriate because of the dynamic user-machine interaction. There exist three main branches: 1. the customer likes to get help in finding the suitable pension plans and consequently a list of questions is asked; 2. the customer already knows the pension plan for which he/she would like an offer and is transferred directly to the employee details sheet; and 3. the customer has a different type of request and thus reference is made to the [existing contact form](https://www.pensionskasse-sbv.ch/de/kontakt.html) for questions, messages and suggestions and other contact options (phone or mail).
 
 For the showcase used in the context of this project, we mainly shed light on the second path where an interaction takes place with the chatbot to assist the user in finding the suitable pension plan.
@@ -163,7 +163,7 @@ The structure of Voiceflow described above is shown below. It is clear that the 
 ![Structure Voiceflow](https://github.com/DigiBP/Gestellter/blob/master/Structure%20Voice%20Flow.JPG)
 
 
-### Employee details sheet
+#### Employee details sheet
 A [Google sheet](https://docs.google.com/spreadsheets/d/1UbJIDbSVwGORuc2aGRxuiKVC9CMLmD1a2011K3id-RE/edit#gid=0) for entering the employee details for a quotation request has been set up
 
 **Worksheet "Employee detail for quotation"**
