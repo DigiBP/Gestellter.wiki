@@ -332,6 +332,9 @@ Besides the aspects mentioned in the chapters "Accompanying Measures" and "Limat
 * Link to Value proposition canvas: [VPC](https://github.com/DigiBP/Gestellter/blob/c50058826d712b9c8d5b921f218efbddd9ce96f1/VPC.PNG)
 * Link to Account logins and Links: [Account logins and Links](https://github.com/DigiBP/Gestellter/blob/698a1d5bfbac392568243529c58a0b059c2086c2/Account%20Logins_Links.txt)
 * Link to presentation slides:
-* ...
-3 Final BPMN models: [As-is model](https://github.com/DigiBP/Gestellter/blob/8fb43a140f4e5a49c8c8356a2390cfa7e1a7e60f/IS%20process%20offer%20creation_FINAL_05.06.2022.bpmn)
+* Link to demonstration videos:
+**
+**
+* Link to BPMN models:
+**[As-is model](https://github.com/DigiBP/Gestellter/blob/8fb43a140f4e5a49c8c8356a2390cfa7e1a7e60f/IS%20process%20offer%20creation_FINAL_05.06.2022.bpmn)
 
