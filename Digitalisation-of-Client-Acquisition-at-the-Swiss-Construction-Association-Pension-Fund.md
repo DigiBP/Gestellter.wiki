@@ -272,7 +272,11 @@ In the course of the "send acceptance documents" scenario, an e-mail is automati
 
 ![](https://github.com/DigiBP/Gestellter/blob/73aa1ab821825a879502ad26dedbe27845d98fdc/senddocumentationtoclerk_make.PNG)
 
-From the SCA pension fund manager's personal Outlook mail account, an e-mail is sent to the clerk indicating that he or she checked the offer request, and noted the decision and the respective justification in the corresponding sheet. In this mail, the link to the offer request sheet with the information stored is provided. Finally, the decision and the respective justification are displayed in the user task "check documentation".
+From the SCA pension fund manager's personal Outlook mail account, an e-mail is sent to the clerk indicating that he or she checked the offer request, and noted the decision and the respective justification in the corresponding sheet.
+
+![information for clerk](https://github.com/DigiBP/Gestellter/blob/master/first%20and%20second%20check.JPG)
+
+In this mail, the link to the offer request sheet with the information stored is provided. Finally, the decision and the respective justification are displayed in the user task "check documentation".
 
 ![](https://github.com/DigiBP/Gestellter/blob/e8daf983041b55de1480b2460dc72c6585b0c322/senddocumentationtoclerk_mail.PNG)
 
