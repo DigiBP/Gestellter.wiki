@@ -193,10 +193,6 @@ In addition to the fields described above, the sheet contains further parameters
 
 After filling in the requested information in the sheet employee details, the customer has the possibility to submit the form directly by pressing the button "submit offer request". By clicking on this button, an e-mail is sent to the Outlook mail account of the pension fund which notifies the pension fund will that a new request has been received. After pressing the button, the potential customer receives a confirmation of receipt to the e-mail address he/she provided in the employee detail sheet (see Make scenario "Start process" below).
 
-The receipt of the request is documented in the Google Sheet (time stamp, e-mail address, company name, text). This is to serve the pension fund as an overview list of the requests received.
-
-![screenshot offer request](https://github.com/DigiBP/Gestellter/blob/master/Offer%20request_original.JPG)
-
 As part of the data are sensitive (especially personal employee data such as the salary or retirement assets), a hint is made that the SCA pension fund guarantees data security and a confidential handling of the data.
 
 
