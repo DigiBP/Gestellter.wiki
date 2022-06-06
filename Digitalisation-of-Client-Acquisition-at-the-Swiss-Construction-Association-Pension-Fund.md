@@ -334,5 +334,5 @@ Besides the aspects mentioned in the chapters "Accompanying Measures" and "Limat
 * Link to presentation slides:
 * Link to demonstration videos: [Main process](), [Sub-process](https://github.com/DigiBP/Gestellter/blob/c8b55fe262913870d38f37fb6573fb548f65f9e3/Subprocess_demonstration.webm)
 **
-* Link to BPMN models: [As-is model](https://github.com/DigiBP/Gestellter/blob/8fb43a140f4e5a49c8c8356a2390cfa7e1a7e60f/IS%20process%20offer%20creation_FINAL_05.06.2022.bpmn), 
+* Link to BPMN models: [As-is model](https://github.com/DigiBP/Gestellter/blob/8fb43a140f4e5a49c8c8356a2390cfa7e1a7e60f/IS%20process%20offer%20creation_FINAL_05.06.2022.bpmn), [To-be model main process](https://github.com/DigiBP/Gestellter/blob/cafac1071a8e9e262b2133e2184a3cb1d0daa558/To-be_process_final_version%20(1).bpmn), [To-be model sub-process](https://github.com/DigiBP/Gestellter/blob/cafac1071a8e9e262b2133e2184a3cb1d0daa558/Subprocess_finalversion1.bpmn)
 
